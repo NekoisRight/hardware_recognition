@@ -13,6 +13,8 @@
 
 ## 1. 页面预览
 
+> 根目录 [`README.md`](../README.md) 的「Web 页面展示」已合并全部 19 张页面截图；本节保留精简预览，详细文档继续见下文。
+
 | 登录 / 角色分流 | 用户端 · 图像检测 |
 |---|---|
 | ![登录页](screenshots/01-login.png) | ![图像检测](screenshots/07-user-detect.png) |

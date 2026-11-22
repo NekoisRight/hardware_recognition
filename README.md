@@ -6,11 +6,14 @@
 
 ## Web 版（前后端分离）
 
-在原有 Tkinter 桌面版之外，新增了 FastAPI + Vue 3 的 Web 版本，视觉为「古典测绘档案 × 硬朗终端粗野主义」：
+- **系统名**：`OPTIC-ARCHIVE // 视觉识别评测终端`
+- **用户端**：`视觉识别评测终端`（`/detect`）——图像检测、硬件知识、段位测试、我的记录
+- **管理端**：`后台管理控制台 // ADMIN CONSOLE`（`/admin/overview`）——数据概览、用户管理、成绩记录
+- **技术栈**：FastAPI + SQLite + PyTorch（复用 `hw_common.py` 与 `models/hardware_classification_model.pth`） / Vue 3 + Vite + Vue Router + Tailwind CSS
+- **视觉**：古典测绘档案 × 硬朗终端粗野主义；亮色羊皮纸 / 暗色暗房双主题
+- **功能**：图片上传 / 摄像头实时识别、置信度与识别框、OCR 候选区域、轮廓分割、四模型对比、硬件 Wiki、5 题段位测试、按角色登录分流、后台用户与成绩管理
 
-- 用户端：图片上传 / 摄像头实时识别、置信度与识别框、OCR 候选区域、轮廓分割、四模型对比、硬件知识库、硬件辨识段位测试与个人成绩；
-- 管理端：醒目的后台界面、数据概览、用户增删改查、全部测试成绩查看与删除；
-- 同一登录页按角色分流：`admin / admin123` → 后台，`user / user123` → 用户端。
+### 快速启动
 
 ```powershell
 python -m pip install -r web\backend\requirements.txt
@@ -18,7 +21,69 @@ cd web\frontend; npm install; npm run build; cd ..\..
 python web\start_all.py --open      # 后端 :8000 + 前端 :5173
 ```
 
-详见 [`web/README.md`](web/README.md)，设计规范与任务计划见 [`web_plan.md`](web_plan.md)。
+| 账号 | 密码 | 角色 | 登录后进入 |
+|---|---|---|---|
+| `admin` | `admin123` | 管理员 | 后台管理控制台 |
+| `user` | `user123` | 普通用户 | 用户端图像检测 |
+| `guest` | `guest123` | 普通用户 | 用户端图像检测 |
+
+### Web 页面展示
+
+> 截图由真实 Chrome（headless + CDP）在本地运行的页面上生成：`web/ui_check.py`（38 项）与 `web/upload_check.py`（上传链路），全部 0 失败、0 控制台错误。
+
+| 登录与角色分流 | 用户端 · 图像检测 |
+|---|---|
+| ![登录与角色分流](web/screenshots/01-login.png) | ![用户端图像检测](web/screenshots/07-user-detect.png) |
+
+| 用户上传识别实测（内存条 64.9%） | 模型对比（四 checkpoint 真实推理） |
+|---|---|
+| ![上传识别实测](web/screenshots/16-upload-check.png) | ![模型对比](web/screenshots/08-user-compare.png) |
+
+| OCR 文本候选区域 | 轮廓分割 |
+|---|---|
+| ![OCR 候选区域](web/screenshots/08b-user-ocr.png) | ![轮廓分割](web/screenshots/08c-user-segment.png) |
+
+| 硬件知识档案 | 知识库关键词检索 |
+|---|---|
+| ![硬件知识档案](web/screenshots/12-knowledge.png) | ![知识库检索](web/screenshots/12b-knowledge-search.png) |
+
+| 段位测试说明 | 成绩单 · 段位评定 |
+|---|---|
+| ![段位测试说明](web/screenshots/09-quiz-intro.png) | ![成绩单](web/screenshots/10-quiz-result.png) |
+
+| 我的测试记录 | 暗房模式（暗色主题） |
+|---|---|
+| ![我的测试记录](web/screenshots/11-history.png) | ![暗房模式](web/screenshots/13-dark-detect.png) |
+
+| 管理端 · 数据概览 | 管理端 · 用户管理 |
+|---|---|
+| ![后台数据概览](web/screenshots/02-admin-overview.png) | ![用户管理](web/screenshots/03-admin-users.png) |
+
+| 新建用户弹窗 | 管理端 · 成绩记录 |
+|---|---|
+| ![新建用户弹窗](web/screenshots/04-admin-user-modal.png) | ![成绩记录](web/screenshots/05-admin-scores.png) |
+
+| 成绩明细弹窗 | 移动端 · 登录 |
+|---|---|
+| ![成绩明细弹窗](web/screenshots/06-admin-score-detail.png) | ![移动端登录](web/screenshots/14-mobile-login.png) |
+
+| 移动端 · 图像检测 | |
+|---|---|
+| ![移动端图像检测](web/screenshots/15-mobile-detect.png) | |
+
+### 项目功能需求分析
+
+| 需求（`web_goal.md`） | 落地实现 |
+|---|---|
+| 核心图形识别 | 复用 5 类 KD-MobileNetV3 分类器；上传 / 3 个预设样本 / 摄像头抽帧识别，展示类别、置信度、识别框、bbox、耗时与 Top-5 分布 |
+| 硬件知识科普 | 置信率下方展示当前硬件摘要；独立知识库 5 类 × 4 条 = 20 条 wiki，支持分类切换与关键词检索 |
+| 测试小游戏 | 随机 5 题（每类一张）四选一；交卷显示分数、S/A/B/C/D 等级、等级阶梯、随机极客评价与逐题复盘，成绩落库 |
+| 用户 / 管理员双端 | 同一登录页按角色分流；普通用户仅用识别与测试，管理员可增删改查用户、查看/删除/清空全部成绩；未授权接口返回 403 |
+| 前后端分离 | FastAPI REST API + Vue 3 SPA，独立端口启动，Bearer Token 鉴权，SQLite 持久化 |
+| 视觉规范 | 零圆角、1px 精密网格、`4px 4px 0` 硬阴影、机械按压、十字准星与取景器角标、零蓝紫渐变 / 零毛玻璃 |
+| 诚实标注 | OCR 未部署引擎，仅输出文本候选区域；识别框为“分类器 + 启发式区域提议”，非检测头 |
+
+> 完整技术文档、接口表、数据表、限制与测试说明见 [`web/README.md`](web/README.md)；设计规范与任务计划见 [`web_plan.md`](web_plan.md)、[`web_goal.md`](web_goal.md)。
 
 ## 类别
 
@@ -56,6 +121,23 @@ hardware_recognition/
     ├── comparison_table.md         # 上面结果的 Markdown 表格
     ├── audit.json / clean_manifest.json
     └── figures/                    # 混淆矩阵、训练曲线、准确率-延迟散点
+
+web/                              # ★ 前后端分离 Web 版（FastAPI + Vue 3）
+├── backend/
+│   ├── app/                        # 路由 / 模型服务 / 知识库 / 测试 / 管理
+│   ├── data/                       # SQLite / 密钥 / 样本与题目图片（可删除重建）
+│   ├── prepare_assets.py           # 样本图 / 类别缩略图
+│   ├── smoke_test.py               # 后端端到端测试（45 项）
+│   └── run.py                      # 单独启动 API（:8000）
+├── frontend/                       # Vue 3 + Vite + Vue Router + Tailwind
+│   └── src/                        # views / components / lib / style.css
+├── screenshots/                    # 19 张 Web 页面截图 + report.json
+├── start_all.py                    # 一键启动前后端（:8000 + :5173）
+├── ui_check.py                     # 无头 Chrome UI 验证（38 项）
+├── upload_check.py                 # 上传识别链路验证
+└── README.md                       # Web 版完整技术文档
+
+web_plan.md                       # Web 任务计划书与执行结果
 ```
 
 ## 环境准备
