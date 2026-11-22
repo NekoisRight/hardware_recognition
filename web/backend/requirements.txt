@@ -1,0 +1,4 @@
+fastapi>=0.110,<0.116
+uvicorn[standard]>=0.30,<0.34
+python-multipart>=0.0.9
+# 模型推理依赖项目根目录 requirements.txt（torch / torchvision / opencv-python / pillow / numpy）

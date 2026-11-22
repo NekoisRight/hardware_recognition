@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-11-22 10:37:52",
+  "frontend": "http://127.0.0.1:5173",
+  "checks": [
+    {
+      "name": "登录页渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "登录页字体/主题",
+      "ok": true,
+      "detail": "light"
+    },
+    {
+      "name": "登录表单填入并提交",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "管理员路由跳转 /admin",
+      "ok": true,
+      "detail": "#/admin/overview"
+    },
+    {
+      "name": "后台概览 KPI 渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "可见后台标识",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "用户表格渲染",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "新建用户弹窗",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "成绩表格渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "成绩明细弹窗",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "退出后回到登录页",
+      "ok": true,
+      "detail": "#/login"
+    },
+    {
+      "name": "普通用户登录提交",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "普通用户跳转 /detect",
+      "ok": true,
+      "detail": "#/detect"
+    },
+    {
+      "name": "识别样本自动推理",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "识别结果类别",
+      "ok": true,
+      "detail": "CPU\n中央处理器"
+    },
+    {
+      "name": "识别表格有行",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "识别框已绘制",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "模型对比切换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "OCR 模式提示与候选区域",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "轮廓分割多边形绘制",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "阈值滑块过滤",
+      "ok": true,
+      "detail": "bbox 1 -> 0"
+    },
+    {
+      "name": "测试介绍页",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "出题成功",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "交卷并显示成绩",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "成绩单要素完整",
+      "ok": true,
+      "detail": "01 / 5 / D"
+    },
+    {
+      "name": "历史记录页",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "知识库渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "知识条目 >= 3",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "知识检索命中",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "暗色主题切换",
+      "ok": true,
+      "detail": "dark"
+    },
+    {
+      "name": "暗色主题持久化",
+      "ok": true,
+      "detail": "dark"
+    },
+    {
+      "name": "退出登录回到登录页",
+      "ok": true,
+      "detail": "#/login"
+    },
+    {
+      "name": "未登录访问后台被拦截",
+      "ok": true,
+      "detail": "#/login?redirect=/admin/users"
+    },
+    {
+      "name": "移动端登录页渲染",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端登录页无横向溢出",
+      "ok": true,
+      "detail": "{\"sw\":390,\"iw\":390}"
+    },
+    {
+      "name": "移动端登录提交",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端用户端识别",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端用户端无横向溢出",
+      "ok": true,
+      "detail": "{\"sw\":390,\"iw\":390}"
+    }
+  ],
+  "passed": 38,
+  "failed": 0,
+  "console_errors": []
+}

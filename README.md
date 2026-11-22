@@ -4,6 +4,22 @@
 
 当前部署模型：**MobileNetV3-Small + 知识蒸馏**，清洗后无泄漏测试集 **87.50%**，1.52M 参数，CPU 单张约 4.3 ms。
 
+## Web 版（前后端分离）
+
+在原有 Tkinter 桌面版之外，新增了 FastAPI + Vue 3 的 Web 版本，视觉为「古典测绘档案 × 硬朗终端粗野主义」：
+
+- 用户端：图片上传 / 摄像头实时识别、置信度与识别框、OCR 候选区域、轮廓分割、四模型对比、硬件知识库、硬件辨识段位测试与个人成绩；
+- 管理端：醒目的后台界面、数据概览、用户增删改查、全部测试成绩查看与删除；
+- 同一登录页按角色分流：`admin / admin123` → 后台，`user / user123` → 用户端。
+
+```powershell
+python -m pip install -r web\backend\requirements.txt
+cd web\frontend; npm install; npm run build; cd ..\..
+python web\start_all.py --open      # 后端 :8000 + 前端 :5173
+```
+
+详见 [`web/README.md`](web/README.md)，设计规范与任务计划见 [`web_plan.md`](web_plan.md)。
+
 ## 类别
 
 `CPU`、`GPU`、`内存条`、`水冷`、`风冷`
