@@ -1,0 +1,816 @@
+{
+  "source_dir": "./hardware_images",
+  "total_images": 930,
+  "class_names": [
+    "CPU",
+    "GPU",
+    "内存条",
+    "水冷",
+    "风冷"
+  ],
+  "thresholds": {
+    "dhash_dist": 6,
+    "ahash_dist": 8,
+    "mad": 0.035,
+    "aspect_tol": 0.08
+  },
+  "per_class": {
+    "CPU": {
+      "count": 210,
+      "unique_md5": 180,
+      "tiny_images": 0,
+      "area_median": 328500,
+      "sharpness_median": 2228.6,
+      "sharpness_p10": 728.5,
+      "aspect_median": 1.25
+    },
+    "GPU": {
+      "count": 180,
+      "unique_md5": 180,
+      "tiny_images": 0,
+      "area_median": 311500,
+      "sharpness_median": 2541.7,
+      "sharpness_p10": 1180.2,
+      "aspect_median": 1.334
+    },
+    "内存条": {
+      "count": 180,
+      "unique_md5": 180,
+      "tiny_images": 0,
+      "area_median": 250000,
+      "sharpness_median": 1956.5,
+      "sharpness_p10": 948.9,
+      "aspect_median": 1.0
+    },
+    "水冷": {
+      "count": 180,
+      "unique_md5": 180,
+      "tiny_images": 0,
+      "area_median": 333500,
+      "sharpness_median": 2089.9,
+      "sharpness_p10": 984.3,
+      "aspect_median": 1.5
+    },
+    "风冷": {
+      "count": 180,
+      "unique_md5": 180,
+      "tiny_images": 0,
+      "area_median": 250000,
+      "sharpness_median": 2765.4,
+      "sharpness_p10": 1078.3,
+      "aspect_median": 1.0
+    }
+  },
+  "exact_duplicate_groups": 30,
+  "exact_duplicate_redundant": 30,
+  "exact_cross_class_groups": [],
+  "near_dup_pairs": 35,
+  "near_dup_clusters": 35,
+  "cross_class_clusters": [],
+  "kept_after_dedupe": {
+    "CPU": 180,
+    "GPU": 180,
+    "内存条": 180,
+    "水冷": 175,
+    "风冷": 180
+  },
+  "dropped_after_dedupe": {
+    "CPU": 30,
+    "GPU": 0,
+    "内存条": 0,
+    "水冷": 5,
+    "风冷": 0
+  },
+  "legacy_split_leakage": {
+    "train_count": 744,
+    "test_count": 186,
+    "leaked_test_images": 12,
+    "leak_rate": 0.0645,
+    "leaked_by_class": {
+      "CPU": 10,
+      "GPU": 0,
+      "内存条": 0,
+      "水冷": 2,
+      "风冷": 0
+    },
+    "leaked_paths": [
+      "hardware_images/CPU/CPU_10.jpg",
+      "hardware_images/CPU/CPU_12.jpg",
+      "hardware_images/CPU/CPU_26.jpg",
+      "hardware_images/CPU/CPU_35.jpg",
+      "hardware_images/CPU/CPU_39.jpg",
+      "hardware_images/CPU/CPU_46.jpg",
+      "hardware_images/CPU/CPU_49.jpg",
+      "hardware_images/CPU/CPU_57.jpg",
+      "hardware_images/CPU/CPU_6.jpg",
+      "hardware_images/CPU/CPU_8.jpg",
+      "hardware_images/水冷/水冷_150.jpg",
+      "hardware_images/水冷/水冷_76.jpg"
+    ]
+  },
+  "low_resolution_count": 1,
+  "blurry_count": 0,
+  "dup_clusters": [
+    {
+      "cluster_id": 0,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 0,
+          "path": "./hardware_images/CPU/CPU_1.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 135,
+          "path": "./hardware_images/CPU/CPU_31.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 0
+    },
+    {
+      "cluster_id": 1,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 1,
+          "path": "./hardware_images/CPU/CPU_10.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 145,
+          "path": "./hardware_images/CPU/CPU_40.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 1
+    },
+    {
+      "cluster_id": 2,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 12,
+          "path": "./hardware_images/CPU/CPU_11.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 146,
+          "path": "./hardware_images/CPU/CPU_41.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 12
+    },
+    {
+      "cluster_id": 3,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 23,
+          "path": "./hardware_images/CPU/CPU_12.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 147,
+          "path": "./hardware_images/CPU/CPU_42.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 23
+    },
+    {
+      "cluster_id": 4,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 34,
+          "path": "./hardware_images/CPU/CPU_13.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 148,
+          "path": "./hardware_images/CPU/CPU_43.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 34
+    },
+    {
+      "cluster_id": 5,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 45,
+          "path": "./hardware_images/CPU/CPU_14.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 149,
+          "path": "./hardware_images/CPU/CPU_44.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 45
+    },
+    {
+      "cluster_id": 6,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 56,
+          "path": "./hardware_images/CPU/CPU_15.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 150,
+          "path": "./hardware_images/CPU/CPU_45.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 56
+    },
+    {
+      "cluster_id": 7,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 67,
+          "path": "./hardware_images/CPU/CPU_16.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 151,
+          "path": "./hardware_images/CPU/CPU_46.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 67
+    },
+    {
+      "cluster_id": 8,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 78,
+          "path": "./hardware_images/CPU/CPU_17.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 152,
+          "path": "./hardware_images/CPU/CPU_47.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 78
+    },
+    {
+      "cluster_id": 9,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 89,
+          "path": "./hardware_images/CPU/CPU_18.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 153,
+          "path": "./hardware_images/CPU/CPU_48.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 89
+    },
+    {
+      "cluster_id": 10,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 100,
+          "path": "./hardware_images/CPU/CPU_19.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 154,
+          "path": "./hardware_images/CPU/CPU_49.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 100
+    },
+    {
+      "cluster_id": 11,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 111,
+          "path": "./hardware_images/CPU/CPU_2.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 136,
+          "path": "./hardware_images/CPU/CPU_32.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 111
+    },
+    {
+      "cluster_id": 12,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 112,
+          "path": "./hardware_images/CPU/CPU_20.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 156,
+          "path": "./hardware_images/CPU/CPU_50.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 112
+    },
+    {
+      "cluster_id": 13,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 123,
+          "path": "./hardware_images/CPU/CPU_21.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 157,
+          "path": "./hardware_images/CPU/CPU_51.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 123
+    },
+    {
+      "cluster_id": 14,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 125,
+          "path": "./hardware_images/CPU/CPU_22.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 158,
+          "path": "./hardware_images/CPU/CPU_52.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 125
+    },
+    {
+      "cluster_id": 15,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 126,
+          "path": "./hardware_images/CPU/CPU_23.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 159,
+          "path": "./hardware_images/CPU/CPU_53.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 126
+    },
+    {
+      "cluster_id": 16,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 127,
+          "path": "./hardware_images/CPU/CPU_24.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 160,
+          "path": "./hardware_images/CPU/CPU_54.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 127
+    },
+    {
+      "cluster_id": 17,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 128,
+          "path": "./hardware_images/CPU/CPU_25.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 161,
+          "path": "./hardware_images/CPU/CPU_55.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 128
+    },
+    {
+      "cluster_id": 18,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 129,
+          "path": "./hardware_images/CPU/CPU_26.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 162,
+          "path": "./hardware_images/CPU/CPU_56.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 129
+    },
+    {
+      "cluster_id": 19,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 130,
+          "path": "./hardware_images/CPU/CPU_27.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 163,
+          "path": "./hardware_images/CPU/CPU_57.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 130
+    },
+    {
+      "cluster_id": 20,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 131,
+          "path": "./hardware_images/CPU/CPU_28.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 164,
+          "path": "./hardware_images/CPU/CPU_58.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 131
+    },
+    {
+      "cluster_id": 21,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 132,
+          "path": "./hardware_images/CPU/CPU_29.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 165,
+          "path": "./hardware_images/CPU/CPU_59.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 132
+    },
+    {
+      "cluster_id": 22,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 133,
+          "path": "./hardware_images/CPU/CPU_3.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 137,
+          "path": "./hardware_images/CPU/CPU_33.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 133
+    },
+    {
+      "cluster_id": 23,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 134,
+          "path": "./hardware_images/CPU/CPU_30.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 167,
+          "path": "./hardware_images/CPU/CPU_60.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 134
+    },
+    {
+      "cluster_id": 24,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 138,
+          "path": "./hardware_images/CPU/CPU_34.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 144,
+          "path": "./hardware_images/CPU/CPU_4.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 138
+    },
+    {
+      "cluster_id": 25,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 139,
+          "path": "./hardware_images/CPU/CPU_35.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 155,
+          "path": "./hardware_images/CPU/CPU_5.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 139
+    },
+    {
+      "cluster_id": 26,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 140,
+          "path": "./hardware_images/CPU/CPU_36.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 166,
+          "path": "./hardware_images/CPU/CPU_6.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 140
+    },
+    {
+      "cluster_id": 27,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 141,
+          "path": "./hardware_images/CPU/CPU_37.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 177,
+          "path": "./hardware_images/CPU/CPU_7.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 141
+    },
+    {
+      "cluster_id": 28,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 142,
+          "path": "./hardware_images/CPU/CPU_38.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 188,
+          "path": "./hardware_images/CPU/CPU_8.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 142
+    },
+    {
+      "cluster_id": 29,
+      "size": 2,
+      "classes": [
+        "CPU"
+      ],
+      "members": [
+        {
+          "index": 143,
+          "path": "./hardware_images/CPU/CPU_39.jpg",
+          "class": "CPU"
+        },
+        {
+          "index": 199,
+          "path": "./hardware_images/CPU/CPU_9.jpg",
+          "class": "CPU"
+        }
+      ],
+      "keep_index": 143
+    },
+    {
+      "cluster_id": 30,
+      "size": 2,
+      "classes": [
+        "水冷"
+      ],
+      "members": [
+        {
+          "index": 590,
+          "path": "./hardware_images/水冷/水冷_117.jpg",
+          "class": "水冷"
+        },
+        {
+          "index": 608,
+          "path": "./hardware_images/水冷/水冷_133.jpg",
+          "class": "水冷"
+        }
+      ],
+      "keep_index": 608
+    },
+    {
+      "cluster_id": 31,
+      "size": 2,
+      "classes": [
+        "水冷"
+      ],
+      "members": [
+        {
+          "index": 595,
+          "path": "./hardware_images/水冷/水冷_121.jpg",
+          "class": "水冷"
+        },
+        {
+          "index": 724,
+          "path": "./hardware_images/水冷/水冷_76.jpg",
+          "class": "水冷"
+        }
+      ],
+      "keep_index": 724
+    },
+    {
+      "cluster_id": 32,
+      "size": 2,
+      "classes": [
+        "水冷"
+      ],
+      "members": [
+        {
+          "index": 599,
+          "path": "./hardware_images/水冷/水冷_125.jpg",
+          "class": "水冷"
+        },
+        {
+          "index": 654,
+          "path": "./hardware_images/水冷/水冷_175.jpg",
+          "class": "水冷"
+        }
+      ],
+      "keep_index": 599
+    },
+    {
+      "cluster_id": 33,
+      "size": 2,
+      "classes": [
+        "水冷"
+      ],
+      "members": [
+        {
+          "index": 613,
+          "path": "./hardware_images/水冷/水冷_138.jpg",
+          "class": "水冷"
+        },
+        {
+          "index": 644,
+          "path": "./hardware_images/水冷/水冷_166.jpg",
+          "class": "水冷"
+        }
+      ],
+      "keep_index": 613
+    },
+    {
+      "cluster_id": 34,
+      "size": 2,
+      "classes": [
+        "水冷"
+      ],
+      "members": [
+        {
+          "index": 627,
+          "path": "./hardware_images/水冷/水冷_150.jpg",
+          "class": "水冷"
+        },
+        {
+          "index": 636,
+          "path": "./hardware_images/水冷/水冷_159.jpg",
+          "class": "水冷"
+        }
+      ],
+      "keep_index": 636
+    }
+  ],
+  "suspicious_cross_class_redundant": 0
+}

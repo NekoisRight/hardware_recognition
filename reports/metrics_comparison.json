@@ -1,0 +1,607 @@
+{
+  "test_dir": "./hardware_images_split_v2\\test",
+  "legacy_protocol": {
+    "accuracy": 0.6452,
+    "correct": 120,
+    "total": 186,
+    "saved_final_accuracy": 0.6451612903225806,
+    "match_saved": true,
+    "per_class": [
+      {
+        "class": "CPU",
+        "precision": 0.6757,
+        "recall": 0.5952,
+        "f1": 0.6329,
+        "support": 42
+      },
+      {
+        "class": "GPU",
+        "precision": 0.6667,
+        "recall": 0.6667,
+        "f1": 0.6667,
+        "support": 36
+      },
+      {
+        "class": "内存条",
+        "precision": 0.6774,
+        "recall": 0.5833,
+        "f1": 0.6269,
+        "support": 36
+      },
+      {
+        "class": "水冷",
+        "precision": 0.5435,
+        "recall": 0.6944,
+        "f1": 0.6098,
+        "support": 36
+      },
+      {
+        "class": "风冷",
+        "precision": 0.6944,
+        "recall": 0.6944,
+        "f1": 0.6944,
+        "support": 36
+      }
+    ]
+  },
+  "results": [
+    {
+      "name": "旧模型（原数据/128px 挤压）",
+      "key": "legacy_baseline",
+      "path": "./models/legacy_baseline.pth",
+      "img_size": 128,
+      "params": 2339525,
+      "latency_ms": 1.21,
+      "accuracy": 0.8889,
+      "macro_f1": 0.8903,
+      "ece": 0.1254,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.8519,
+          "recall": 0.92,
+          "f1": 0.8846,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.8387,
+          "recall": 0.8387,
+          "f1": 0.8387,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.9677,
+          "recall": 0.9677,
+          "f1": 0.9677,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.8438,
+          "recall": 0.8438,
+          "f1": 0.8438,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.9565,
+          "recall": 0.88,
+          "f1": 0.9167,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          26,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          27,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          22
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    },
+    {
+      "name": "教师 ResNet18（224px）",
+      "key": "teacher_resnet18",
+      "path": "./models/teacher_resnet18.pth",
+      "img_size": 224,
+      "params": 11179077,
+      "latency_ms": 7.18,
+      "accuracy": 0.8542,
+      "macro_f1": 0.8606,
+      "ece": 0.0941,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.92,
+          "recall": 0.92,
+          "f1": 0.92,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.7667,
+          "recall": 0.7419,
+          "f1": 0.7541,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.8,
+          "recall": 0.9032,
+          "f1": 0.8485,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.8571,
+          "recall": 0.75,
+          "f1": 0.8,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.9615,
+          "recall": 1.0,
+          "f1": 0.9804,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          23,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          28,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          2,
+          24,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          25
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    },
+    {
+      "name": "学生 CE·原架构（128px）",
+      "key": "student_ce128",
+      "path": "./models/student_ce128.pth",
+      "img_size": 128,
+      "params": 2339525,
+      "latency_ms": 1.27,
+      "accuracy": 0.6042,
+      "macro_f1": 0.6085,
+      "ece": 0.1023,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.6207,
+          "recall": 0.72,
+          "f1": 0.6667,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.4516,
+          "recall": 0.4516,
+          "f1": 0.4516,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.7097,
+          "recall": 0.7097,
+          "f1": 0.7097,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.5625,
+          "recall": 0.5625,
+          "f1": 0.5625,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.7143,
+          "recall": 0.6,
+          "f1": 0.6522,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          18,
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          14,
+          6,
+          6,
+          1
+        ],
+        [
+          3,
+          2,
+          22,
+          2,
+          2
+        ],
+        [
+          2,
+          9,
+          0,
+          18,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          5,
+          15
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    },
+    {
+      "name": "学生 KD·原架构（128px）",
+      "key": "student_kd128",
+      "path": "./models/student_kd128.pth",
+      "img_size": 128,
+      "params": 2339525,
+      "latency_ms": 1.27,
+      "accuracy": 0.5625,
+      "macro_f1": 0.554,
+      "ece": 0.0849,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.5862,
+          "recall": 0.68,
+          "f1": 0.6296,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.6,
+          "recall": 0.2903,
+          "f1": 0.3913,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.6667,
+          "recall": 0.7742,
+          "f1": 0.7164,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.4545,
+          "recall": 0.4688,
+          "f1": 0.4615,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.5161,
+          "recall": 0.64,
+          "f1": 0.5714,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          17,
+          0,
+          5,
+          3,
+          0
+        ],
+        [
+          4,
+          9,
+          6,
+          8,
+          4
+        ],
+        [
+          1,
+          0,
+          24,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          1,
+          15,
+          9
+        ],
+        [
+          4,
+          2,
+          0,
+          3,
+          16
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    },
+    {
+      "name": "学生 CE·MobileNetV3（224px）",
+      "key": "student_ce_mnv3",
+      "path": "./models/student_ce_mnv3.pth",
+      "img_size": 224,
+      "params": 1522981,
+      "latency_ms": 4.35,
+      "accuracy": 0.8611,
+      "macro_f1": 0.8656,
+      "ece": 0.0915,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.8889,
+          "recall": 0.96,
+          "f1": 0.9231,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.7667,
+          "recall": 0.7419,
+          "f1": 0.7541,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.8529,
+          "recall": 0.9355,
+          "f1": 0.8923,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.8621,
+          "recall": 0.7812,
+          "f1": 0.8197,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.9583,
+          "recall": 0.92,
+          "f1": 0.9388,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          23,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          29,
+          1,
+          1
+        ],
+        [
+          0,
+          6,
+          1,
+          25,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          23
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    },
+    {
+      "name": "学生 KD·MobileNetV3（224px·部署）",
+      "key": "student_kd_mnv3",
+      "path": "./models/student_kd_mnv3.pth",
+      "img_size": 224,
+      "params": 1522981,
+      "latency_ms": 4.35,
+      "accuracy": 0.875,
+      "macro_f1": 0.8764,
+      "ece": 0.1389,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.92,
+          "recall": 0.92,
+          "f1": 0.92,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.8125,
+          "recall": 0.8387,
+          "f1": 0.8254,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.9062,
+          "recall": 0.9355,
+          "f1": 0.9206,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.92,
+          "recall": 0.7188,
+          "f1": 0.807,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          26,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          29,
+          0,
+          2
+        ],
+        [
+          0,
+          6,
+          0,
+          23,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          25
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    }
+  ]
+}

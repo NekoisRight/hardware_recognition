@@ -1,0 +1,5842 @@
+[
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_100.jpg",
+    "source": "hardware_images/CPU/CPU_100.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 2,
+    "md5": "651caa3c9e26d61c4bcfeab0eb2d61d3"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_103.jpg",
+    "source": "hardware_images/CPU/CPU_103.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 5,
+    "md5": "7abb319366157eabae11eb76ea65ec53"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_11.jpg",
+    "source": "hardware_images/CPU/CPU_11.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 2,
+    "md5": "5df6be7817674a6daaf52adab2d8de27"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_110.jpg",
+    "source": "hardware_images/CPU/CPU_110.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 13,
+    "md5": "913e2cb9984d5c239da38a8378279eae"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_13.jpg",
+    "source": "hardware_images/CPU/CPU_13.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 4,
+    "md5": "0f5552f254e380bf8437e00b04054058"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_137.jpg",
+    "source": "hardware_images/CPU/CPU_137.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 42,
+    "md5": "dd2ed4d176701136be1f516fb2b9c285"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_14.jpg",
+    "source": "hardware_images/CPU/CPU_14.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 5,
+    "md5": "4ff6a093631b3eb7a96268e6513fb4cf"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_146.jpg",
+    "source": "hardware_images/CPU/CPU_146.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 52,
+    "md5": "56d3807b8d7df1427ff8f643372cde7b"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_151.jpg",
+    "source": "hardware_images/CPU/CPU_151.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 58,
+    "md5": "ea64853738639d93e6952e9fe9b8fa61"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_153.jpg",
+    "source": "hardware_images/CPU/CPU_153.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 60,
+    "md5": "f05e279db8a789a0c1c4cbc0404f60be"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_159.jpg",
+    "source": "hardware_images/CPU/CPU_159.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 66,
+    "md5": "c4c730edc02b5b407da821ebfc54ef03"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_161.jpg",
+    "source": "hardware_images/CPU/CPU_161.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 69,
+    "md5": "8035c9401704f2a4378b83ae4b908004"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_162.jpg",
+    "source": "hardware_images/CPU/CPU_162.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 70,
+    "md5": "298581f81b2d1def3d13808b33fb1d02"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_170.jpg",
+    "source": "hardware_images/CPU/CPU_170.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 79,
+    "md5": "f86feaabf6ae1b6e2c2a62bf4f1e71c8"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_189.jpg",
+    "source": "hardware_images/CPU/CPU_189.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 99,
+    "md5": "f60434dde27ac6dc7777badd5ce3e6c1"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_19.jpg",
+    "source": "hardware_images/CPU/CPU_19.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 10,
+    "md5": "4ebf977f75e9127a883c2e7d5cd2c21d"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_190.jpg",
+    "source": "hardware_images/CPU/CPU_190.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 101,
+    "md5": "cd1cf20fa2ef9765dfbb182922f91832"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_2.jpg",
+    "source": "hardware_images/CPU/CPU_2.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 11,
+    "md5": "3adaa0b9a67f461457d937cd2457ad70"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_205.jpg",
+    "source": "hardware_images/CPU/CPU_205.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 118,
+    "md5": "8c87ffabdb690a34e2f629cc75709aaf"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_209.jpg",
+    "source": "hardware_images/CPU/CPU_209.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 122,
+    "md5": "f04e7eba671d5e5f50fdcf3b0f6a7f3d"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_26.jpg",
+    "source": "hardware_images/CPU/CPU_26.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 18,
+    "md5": "7fa305b99f52b547fe6c6355578bd93f"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_51.jpg",
+    "source": "hardware_images/CPU/CPU_51.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 13,
+    "md5": "730af41e32d51f806c2deadba2251d06"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_61.jpg",
+    "source": "hardware_images/CPU/CPU_61.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 168,
+    "md5": "9f52c1ee95b32089df3236421927051c"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_69.jpg",
+    "source": "hardware_images/CPU/CPU_69.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 176,
+    "md5": "d2ae53f355fc8a97f08c899d1cf1d923"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/CPU/CPU_90.jpg",
+    "source": "hardware_images/CPU/CPU_90.jpg",
+    "class": "CPU",
+    "split": "test",
+    "group": 200,
+    "md5": "6a073c4ba913be5c2a1c25f0ee0ed719"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/CPU_115.jpg",
+    "source": "hardware_images/CPU/CPU_115.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 18,
+    "md5": "a5d0413c9383eab30065656d38defb3e"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_100.jpg",
+    "source": "hardware_images/GPU/GPU_100.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 212,
+    "md5": "9ab6656abb1e3c5ae1fc206ff743ca9f"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_106.jpg",
+    "source": "hardware_images/GPU/GPU_106.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 218,
+    "md5": "18cd5763b1a595eefe1bee41e62c8e0a"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_108.jpg",
+    "source": "hardware_images/GPU/GPU_108.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 220,
+    "md5": "4a07aa3582a8576d25cbeaa7856743b0"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_11.jpg",
+    "source": "hardware_images/GPU/GPU_11.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 222,
+    "md5": "c2233bbaf83d8db7928ddd472e23fd53"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_111.jpg",
+    "source": "hardware_images/GPU/GPU_111.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 224,
+    "md5": "59cd8f892ff08f9fe65c66e1da315fa2"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_112.jpg",
+    "source": "hardware_images/GPU/GPU_112.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 225,
+    "md5": "6bb5acc5aa28058b72c976bd95d98921"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_137.jpg",
+    "source": "hardware_images/GPU/GPU_137.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 252,
+    "md5": "21e736cd22f02c5bd7b892ae0243a2fe"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_15.jpg",
+    "source": "hardware_images/GPU/GPU_15.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 266,
+    "md5": "101ba281b4b60dcd98de22438557e6a7"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_151.jpg",
+    "source": "hardware_images/GPU/GPU_151.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 268,
+    "md5": "9bd08243baba377996062d9d6b103ab5"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_165.jpg",
+    "source": "hardware_images/GPU/GPU_165.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 283,
+    "md5": "d169efe0161eccbd51b8cdae5d52d55f"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_171.jpg",
+    "source": "hardware_images/GPU/GPU_171.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 290,
+    "md5": "f0169fa0c0a1f09a318004c9160a43c5"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_174.jpg",
+    "source": "hardware_images/GPU/GPU_174.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 293,
+    "md5": "8c70af3846dc8545d456655771114562"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_2.jpg",
+    "source": "hardware_images/GPU/GPU_2.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 302,
+    "md5": "0cb31e00f7500ce43a89670ee1dffd67"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_20.jpg",
+    "source": "hardware_images/GPU/GPU_20.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 303,
+    "md5": "8d2eec3ecd8d120d6df8d77a7e7583ba"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_25.jpg",
+    "source": "hardware_images/GPU/GPU_25.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 308,
+    "md5": "32c8b6760aa883fca6b322da9b96d466"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_30.jpg",
+    "source": "hardware_images/GPU/GPU_30.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 314,
+    "md5": "754baf0d9d584599d8c34531ef466a2e"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_32.jpg",
+    "source": "hardware_images/GPU/GPU_32.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 316,
+    "md5": "0fa91a8e2341727d6d38d888bc57fcde"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_36.jpg",
+    "source": "hardware_images/GPU/GPU_36.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 320,
+    "md5": "c187f922b04177f3715d3b598f62d980"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_37.jpg",
+    "source": "hardware_images/GPU/GPU_37.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 321,
+    "md5": "797e6b6676b808d2eb0e1fe6a907e5de"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_41.jpg",
+    "source": "hardware_images/GPU/GPU_41.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 326,
+    "md5": "2055199de9bbc3718a00a03ec8e59959"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_47.jpg",
+    "source": "hardware_images/GPU/GPU_47.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 332,
+    "md5": "4a0087d34fc34ec105bff2e506f6c9a5"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_61.jpg",
+    "source": "hardware_images/GPU/GPU_61.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 348,
+    "md5": "395596f8411a2661d7d6c79f1e4db755"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_65.jpg",
+    "source": "hardware_images/GPU/GPU_65.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 352,
+    "md5": "0c71ad4767de0d12deb690e85ad146fa"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_66.jpg",
+    "source": "hardware_images/GPU/GPU_66.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 353,
+    "md5": "74e37e1f8d4ddda7a2f100940480acb1"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_78.jpg",
+    "source": "hardware_images/GPU/GPU_78.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 366,
+    "md5": "ba31e2db585ba5717abe1d35e7f43fad"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_85.jpg",
+    "source": "hardware_images/GPU/GPU_85.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 374,
+    "md5": "d5a51373a7a0acab803f92caa47baf17"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_92.jpg",
+    "source": "hardware_images/GPU/GPU_92.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 382,
+    "md5": "b2e2e33b1af778d5df963927e728f7ff"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_93.jpg",
+    "source": "hardware_images/GPU/GPU_93.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 383,
+    "md5": "621f4a292d144c9f6845f6870be265c7"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_95.jpg",
+    "source": "hardware_images/GPU/GPU_95.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 385,
+    "md5": "43c9307382f29f69a0fa5a6f036446d5"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/GPU/GPU_98.jpg",
+    "source": "hardware_images/GPU/GPU_98.jpg",
+    "class": "GPU",
+    "split": "test",
+    "group": 388,
+    "md5": "04c4b98f979d07a64a6cd770e566e8da"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_107.jpg",
+    "source": "hardware_images/内存条/内存条_107.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 399,
+    "md5": "1930df94dad9f6d71ac2e233e9962a1e"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_111.jpg",
+    "source": "hardware_images/内存条/内存条_111.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 404,
+    "md5": "a6a992135a76df14d0481f38e584bf26"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_116.jpg",
+    "source": "hardware_images/内存条/内存条_116.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 409,
+    "md5": "8ffc00107abc418a58c4edcbbae2ca5c"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_12.jpg",
+    "source": "hardware_images/内存条/内存条_12.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 413,
+    "md5": "cb69d62fe829762f334273726e8a6f41"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_122.jpg",
+    "source": "hardware_images/内存条/内存条_122.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 416,
+    "md5": "bbfaf62319930c9be660114e372abdd6"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_127.jpg",
+    "source": "hardware_images/内存条/内存条_127.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 421,
+    "md5": "3956f4ab4f763d3c742de14c6ccdffb3"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_13.jpg",
+    "source": "hardware_images/内存条/内存条_13.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 424,
+    "md5": "ee84e0b388f53feaf285444ba0f33379"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_132.jpg",
+    "source": "hardware_images/内存条/内存条_132.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 427,
+    "md5": "1b277d1bb21790d4fe856be41b91b04d"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_139.jpg",
+    "source": "hardware_images/内存条/内存条_139.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 434,
+    "md5": "66d927212fec81410645f3b06ff35a85"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_141.jpg",
+    "source": "hardware_images/内存条/内存条_141.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 437,
+    "md5": "803856cf5e3944148c3cf54a2da1259b"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_144.jpg",
+    "source": "hardware_images/内存条/内存条_144.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 440,
+    "md5": "92565313a0be50adea88bf0f263d99f3"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_146.jpg",
+    "source": "hardware_images/内存条/内存条_146.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 442,
+    "md5": "edd76660fde53f71fa6a51bfe89e0750"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_15.jpg",
+    "source": "hardware_images/内存条/内存条_15.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 446,
+    "md5": "e8f3c24d7879a88fa7df8a097328ef61"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_161.jpg",
+    "source": "hardware_images/内存条/内存条_161.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 459,
+    "md5": "4085bed1ebcad9e70e14d2cf2abf8e37"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_171.jpg",
+    "source": "hardware_images/内存条/内存条_171.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 470,
+    "md5": "718667864afea76d1d2c3b3c0153dc16"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_175.jpg",
+    "source": "hardware_images/内存条/内存条_175.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 474,
+    "md5": "f154c5076207cb72f840aa22ccc7a2c3"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_18.jpg",
+    "source": "hardware_images/内存条/内存条_18.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 479,
+    "md5": "1f8e98681810d8e461a18535214898b0"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_19.jpg",
+    "source": "hardware_images/内存条/内存条_19.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 481,
+    "md5": "81c9eeb656c25e092d8de4999a4aaf9c"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_24.jpg",
+    "source": "hardware_images/内存条/内存条_24.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 487,
+    "md5": "555a84622b4c28a19670abed98d98a58"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_3.jpg",
+    "source": "hardware_images/内存条/内存条_3.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 493,
+    "md5": "29398ae132fcb63d52549b5675c7b1e1"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_46.jpg",
+    "source": "hardware_images/内存条/内存条_46.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 511,
+    "md5": "ca882bbea14b65cb3f08a26475818440"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_66.jpg",
+    "source": "hardware_images/内存条/内存条_66.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 533,
+    "md5": "d1437419070375ba44b809930b75cfe3"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_7.jpg",
+    "source": "hardware_images/内存条/内存条_7.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 537,
+    "md5": "682e7f46d485395298b09a41891aefd1"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_73.jpg",
+    "source": "hardware_images/内存条/内存条_73.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 541,
+    "md5": "7e679633b3b85430e9c344a6499fec81"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_8.jpg",
+    "source": "hardware_images/内存条/内存条_8.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 548,
+    "md5": "a24909563d20f8d5094a4ad3c628668d"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_84.jpg",
+    "source": "hardware_images/内存条/内存条_84.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 553,
+    "md5": "125a73bf82277cfe144d104e93ad85ee"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_86.jpg",
+    "source": "hardware_images/内存条/内存条_86.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 555,
+    "md5": "7615502fd9686571704d5d5b00e4601f"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_88.jpg",
+    "source": "hardware_images/内存条/内存条_88.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 557,
+    "md5": "48406b05b3dab2f9e3c725d62a2dc60e"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_93.jpg",
+    "source": "hardware_images/内存条/内存条_93.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 563,
+    "md5": "1544fd4a7f203f15f078ab32d5bcebbe"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_94.jpg",
+    "source": "hardware_images/内存条/内存条_94.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 564,
+    "md5": "ac5b0a906609bc50fd35ca8a2a47dde9"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/内存条/内存条_98.jpg",
+    "source": "hardware_images/内存条/内存条_98.jpg",
+    "class": "内存条",
+    "split": "test",
+    "group": 568,
+    "md5": "389444bbc788253e8f5561dc7346ef4f"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_114.jpg",
+    "source": "hardware_images/水冷/水冷_114.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 587,
+    "md5": "2c7d91fda7fc79a1d45f48b641b998af"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_116.jpg",
+    "source": "hardware_images/水冷/水冷_116.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 589,
+    "md5": "4a087a094842ae9e3d531baede1882ea"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_119.jpg",
+    "source": "hardware_images/水冷/水冷_119.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 592,
+    "md5": "d759ed901867f48474c42f2bbdc73a11"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_128.jpg",
+    "source": "hardware_images/水冷/水冷_128.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 602,
+    "md5": "b59b0032fdec10074ffe472b1522d654"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_139.jpg",
+    "source": "hardware_images/水冷/水冷_139.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 614,
+    "md5": "f9a3c24d94baa87dd35d21a076c78d21"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_144.jpg",
+    "source": "hardware_images/水冷/水冷_144.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 620,
+    "md5": "bc7b8b48ad31eb2681b163e6c446a092"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_145.jpg",
+    "source": "hardware_images/水冷/水冷_145.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 621,
+    "md5": "225c6266486f42ad3bd0c34005a0b80f"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_147.jpg",
+    "source": "hardware_images/水冷/水冷_147.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 623,
+    "md5": "f4b59fbb47163e3eafc220aa956cb724"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_151.jpg",
+    "source": "hardware_images/水冷/水冷_151.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 628,
+    "md5": "d0afa56d4e63fd180aca1ff5f441d2ea"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_157.jpg",
+    "source": "hardware_images/水冷/水冷_157.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 634,
+    "md5": "16cecb8d2fd1f762488ae13a9501d6a5"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_178.jpg",
+    "source": "hardware_images/水冷/水冷_178.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 657,
+    "md5": "5cdb4a7e3919ae6d6dff7123647e7e8a"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_18.jpg",
+    "source": "hardware_images/水冷/水冷_18.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 659,
+    "md5": "1606af8804f2c4ebd358181bf976ec51"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_26.jpg",
+    "source": "hardware_images/水冷/水冷_26.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 669,
+    "md5": "4de893ea3325ac4deaa6bd6bd25ae592"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_3.jpg",
+    "source": "hardware_images/水冷/水冷_3.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 673,
+    "md5": "6a753e450f2e542636157a4e08d42ab4"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_33.jpg",
+    "source": "hardware_images/水冷/水冷_33.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 677,
+    "md5": "349a7f037317939b8b532fcec16e44ae"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_35.jpg",
+    "source": "hardware_images/水冷/水冷_35.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 679,
+    "md5": "f31f6f3f365feb9c3609c861630dcf7a"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_4.jpg",
+    "source": "hardware_images/水冷/水冷_4.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 684,
+    "md5": "8aeadba6fdb66b54ba7df96c4a83f724"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_40.jpg",
+    "source": "hardware_images/水冷/水冷_40.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 685,
+    "md5": "09a8b344d7e572bd5db449f0786a4723"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_43.jpg",
+    "source": "hardware_images/水冷/水冷_43.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 688,
+    "md5": "4c69bb376bd6f736f540afc808e24772"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_52.jpg",
+    "source": "hardware_images/水冷/水冷_52.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 698,
+    "md5": "9e39fa9173ac6969505e42c712f32256"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_60.jpg",
+    "source": "hardware_images/水冷/水冷_60.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 707,
+    "md5": "ebecb12e5d1e99fa09ed8353ebb6a866"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_69.jpg",
+    "source": "hardware_images/水冷/水冷_69.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 716,
+    "md5": "827ae2ebfa3ca20d03ea7c5a51015997"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_71.jpg",
+    "source": "hardware_images/水冷/水冷_71.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 719,
+    "md5": "9b59f5457393623a24f88bc6324bd0c0"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_75.jpg",
+    "source": "hardware_images/水冷/水冷_75.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 723,
+    "md5": "9ab2c45af5ab5df22dcba980cc3f4ef1"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_76.jpg",
+    "source": "hardware_images/水冷/水冷_76.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 31,
+    "md5": "09f2d63d5eaae3907ffd894119b3ac41"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_8.jpg",
+    "source": "hardware_images/水冷/水冷_8.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 728,
+    "md5": "195619d056c84f4a50f1e193453bee0c"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_82.jpg",
+    "source": "hardware_images/水冷/水冷_82.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 731,
+    "md5": "bcaa28d8dc58d521068a1b8d73188eaf"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_90.jpg",
+    "source": "hardware_images/水冷/水冷_90.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 740,
+    "md5": "326de025d6178e6fc482d668379af1e1"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_91.jpg",
+    "source": "hardware_images/水冷/水冷_91.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 741,
+    "md5": "518555f3f6dfc14b0dfdab61fb7050a8"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_93.jpg",
+    "source": "hardware_images/水冷/水冷_93.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 743,
+    "md5": "8cd8a3048739f06328e26307bcf74ea4"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_95.jpg",
+    "source": "hardware_images/水冷/水冷_95.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 745,
+    "md5": "1d13572d8b198d979d0b68bc6aab437a"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/水冷/水冷_96.jpg",
+    "source": "hardware_images/水冷/水冷_96.jpg",
+    "class": "水冷",
+    "split": "test",
+    "group": 746,
+    "md5": "7fefa740cc87f2805c3530346b5ed07b"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_106.jpg",
+    "source": "hardware_images/风冷/风冷_106.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 758,
+    "md5": "72f5df871c6c19531b02206e4ddf24a0"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_107.jpg",
+    "source": "hardware_images/风冷/风冷_107.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 759,
+    "md5": "6e3e1984fcf606e317467142923da393"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_117.jpg",
+    "source": "hardware_images/风冷/风冷_117.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 770,
+    "md5": "ac23de946af0995dfdd1e5f613ca0e3a"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_12.jpg",
+    "source": "hardware_images/风冷/风冷_12.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 773,
+    "md5": "f2457a02bbcafa697adc8e7c894ad3f2"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_122.jpg",
+    "source": "hardware_images/风冷/风冷_122.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 776,
+    "md5": "fbbe7ba4fda59c055cd054dd974fa009"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_127.jpg",
+    "source": "hardware_images/风冷/风冷_127.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 781,
+    "md5": "092c6d10fb24e239332a7592ee49cb89"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_130.jpg",
+    "source": "hardware_images/风冷/风冷_130.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 785,
+    "md5": "8a977ef71bf5d97b064990f4540d571f"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_132.jpg",
+    "source": "hardware_images/风冷/风冷_132.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 787,
+    "md5": "a83a29587eaa2366db987f91f7480229"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_156.jpg",
+    "source": "hardware_images/风冷/风冷_156.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 813,
+    "md5": "082c81b83b45286aab9f4cfa08132ab8"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_171.jpg",
+    "source": "hardware_images/风冷/风冷_171.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 830,
+    "md5": "66641129ae5356a02b1082bdf1be5cea"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_18.jpg",
+    "source": "hardware_images/风冷/风冷_18.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 839,
+    "md5": "4fef937e26f6d04962433f5fd9f033f1"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_180.jpg",
+    "source": "hardware_images/风冷/风冷_180.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 840,
+    "md5": "8ba761b53df63ff572e271a762438212"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_2.jpg",
+    "source": "hardware_images/风冷/风冷_2.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 842,
+    "md5": "deb4a62f00eb60d117247ff0549bcd07"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_24.jpg",
+    "source": "hardware_images/风冷/风冷_24.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 847,
+    "md5": "d8cfee7e911760ba3b625262849f2f60"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_28.jpg",
+    "source": "hardware_images/风冷/风冷_28.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 851,
+    "md5": "b97f4f2407d456b5c09349f03c4e9114"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_32.jpg",
+    "source": "hardware_images/风冷/风冷_32.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 856,
+    "md5": "08b6d11a03dad5af4943f863e952ab66"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_4.jpg",
+    "source": "hardware_images/风冷/风冷_4.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 864,
+    "md5": "9e9ce11741776d7141fef4ce1f72be83"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_5.jpg",
+    "source": "hardware_images/风冷/风冷_5.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 875,
+    "md5": "1d6bb0445ecde04a44bfa83cc8edfa9c"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_53.jpg",
+    "source": "hardware_images/风冷/风冷_53.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 879,
+    "md5": "142bee6606276f67c7e6b784a08f80c5"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_67.jpg",
+    "source": "hardware_images/风冷/风冷_67.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 894,
+    "md5": "750d6885e5027a7589b362ba695dfdcf"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_73.jpg",
+    "source": "hardware_images/风冷/风冷_73.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 901,
+    "md5": "2ed5c4512cc3abea685a17ef2a043d1e"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_78.jpg",
+    "source": "hardware_images/风冷/风冷_78.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 906,
+    "md5": "67aa2f22d51239ed0fa78245905ebbdd"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_79.jpg",
+    "source": "hardware_images/风冷/风冷_79.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 907,
+    "md5": "3799d6e9747680cd7af4740561070303"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_91.jpg",
+    "source": "hardware_images/风冷/风冷_91.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 921,
+    "md5": "3b3b45bb04508ae122ca61b1b45d3960"
+  },
+  {
+    "path": "./hardware_images_split_v2/test/风冷/风冷_97.jpg",
+    "source": "hardware_images/风冷/风冷_97.jpg",
+    "class": "风冷",
+    "split": "test",
+    "group": 927,
+    "md5": "4c87d0f6f5c560426089b2fe04baa93d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_10.jpg",
+    "source": "hardware_images/CPU/CPU_10.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 1,
+    "md5": "a9a15e3c223464605e1f0a99797dbc7d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_12.jpg",
+    "source": "hardware_images/CPU/CPU_12.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 3,
+    "md5": "e083582da2b193893ce96ac1b719ebe2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_136.jpg",
+    "source": "hardware_images/CPU/CPU_136.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 41,
+    "md5": "68aa9a1f2641b14e7a7beb0fefa0ec3f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_138.jpg",
+    "source": "hardware_images/CPU/CPU_138.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 43,
+    "md5": "bb5166b1f622519f25f972a099ab30ee"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_139.jpg",
+    "source": "hardware_images/CPU/CPU_139.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 44,
+    "md5": "426725d84f4e6f24e47fb25dafa60239"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_140.jpg",
+    "source": "hardware_images/CPU/CPU_140.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 46,
+    "md5": "3f88671228ac829883c168ba6f0bb276"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_141.jpg",
+    "source": "hardware_images/CPU/CPU_141.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 47,
+    "md5": "24942050356629d8dbd0393bb22bfc77"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_143.jpg",
+    "source": "hardware_images/CPU/CPU_143.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 49,
+    "md5": "bb5db4276982237236d7f03c70c58aa7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_144.jpg",
+    "source": "hardware_images/CPU/CPU_144.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 50,
+    "md5": "0974d0a82cd2af940772586cda390e75"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_145.jpg",
+    "source": "hardware_images/CPU/CPU_145.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 51,
+    "md5": "0a82efe2e1249049166e2506a39a3852"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_147.jpg",
+    "source": "hardware_images/CPU/CPU_147.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 53,
+    "md5": "61034c42d2978c63c28ccc5090a655dd"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_149.jpg",
+    "source": "hardware_images/CPU/CPU_149.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 55,
+    "md5": "a9e1fa04459dc56a28398f10d02be104"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_15.jpg",
+    "source": "hardware_images/CPU/CPU_15.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 6,
+    "md5": "2cc4ed9837da2bf08d99999e81b79841"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_152.jpg",
+    "source": "hardware_images/CPU/CPU_152.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 59,
+    "md5": "f9697610a95405a1e095835b458b1fea"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_154.jpg",
+    "source": "hardware_images/CPU/CPU_154.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 61,
+    "md5": "eb30109cb5ccbe69addb5c174d0f7b31"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_155.jpg",
+    "source": "hardware_images/CPU/CPU_155.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 62,
+    "md5": "b65fa8ad12b1659cbe78ac04842b7959"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_156.jpg",
+    "source": "hardware_images/CPU/CPU_156.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 63,
+    "md5": "071778c9e66a522ed138f08271cf7f16"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_157.jpg",
+    "source": "hardware_images/CPU/CPU_157.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 64,
+    "md5": "38da1044f37b077703a38f954c369278"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_158.jpg",
+    "source": "hardware_images/CPU/CPU_158.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 65,
+    "md5": "2dd211852e28087758e70f4b9193a974"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_16.jpg",
+    "source": "hardware_images/CPU/CPU_16.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 7,
+    "md5": "b18c964f01527292d627132802b1e709"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_160.jpg",
+    "source": "hardware_images/CPU/CPU_160.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 68,
+    "md5": "4d15d27979bb45af7dacf43098fd9321"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_163.jpg",
+    "source": "hardware_images/CPU/CPU_163.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 71,
+    "md5": "51cd89436bdb9f27e9d6f02a9f330bee"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_164.jpg",
+    "source": "hardware_images/CPU/CPU_164.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 72,
+    "md5": "920a3edc4ce6930f30bd04d42cc522e9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_166.jpg",
+    "source": "hardware_images/CPU/CPU_166.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 74,
+    "md5": "8819da544a6f987f7d394285a962dadf"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_168.jpg",
+    "source": "hardware_images/CPU/CPU_168.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 76,
+    "md5": "351b9a39917858916ef969e78ade88b8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_169.jpg",
+    "source": "hardware_images/CPU/CPU_169.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 77,
+    "md5": "b5578e6cb62de82f120ab9e02b02d92b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_17.jpg",
+    "source": "hardware_images/CPU/CPU_17.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 8,
+    "md5": "6eabc4297339c021feef269748554125"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_171.jpg",
+    "source": "hardware_images/CPU/CPU_171.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 80,
+    "md5": "29e39daeecbc809fabb81fddbb745804"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_172.jpg",
+    "source": "hardware_images/CPU/CPU_172.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 81,
+    "md5": "78219d444d170af2a58e67a580703322"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_173.jpg",
+    "source": "hardware_images/CPU/CPU_173.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 82,
+    "md5": "0b9aa4ed5b4500ebc835a75e5e1e2773"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_175.jpg",
+    "source": "hardware_images/CPU/CPU_175.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 84,
+    "md5": "2612e794264e90ef1042944e92f6f98e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_177.jpg",
+    "source": "hardware_images/CPU/CPU_177.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 86,
+    "md5": "c6882da798234e01aab6b25fc8776bed"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_18.jpg",
+    "source": "hardware_images/CPU/CPU_18.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 9,
+    "md5": "d21599477e9d213d082d62de5c115a80"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_180.jpg",
+    "source": "hardware_images/CPU/CPU_180.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 90,
+    "md5": "e18946b5dc1cf0588f229f991633b375"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_181.jpg",
+    "source": "hardware_images/CPU/CPU_181.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 91,
+    "md5": "3ccc72cb46f6c350a53164efc50727c0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_182.jpg",
+    "source": "hardware_images/CPU/CPU_182.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 92,
+    "md5": "d6f3657ad3aafdb38d1a307d9d52536e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_183.jpg",
+    "source": "hardware_images/CPU/CPU_183.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 93,
+    "md5": "e3cda418dfc437e4e489e07d3ca8a86c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_185.jpg",
+    "source": "hardware_images/CPU/CPU_185.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 95,
+    "md5": "22a74a5d7865fb098cd07393b5c12ebe"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_186.jpg",
+    "source": "hardware_images/CPU/CPU_186.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 96,
+    "md5": "a2e56d648f10f97b9452cbabd8a48fa1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_188.jpg",
+    "source": "hardware_images/CPU/CPU_188.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 98,
+    "md5": "b7518c6591da511bbc0230ea7a1b4057"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_191.jpg",
+    "source": "hardware_images/CPU/CPU_191.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 102,
+    "md5": "72fd50388d42c9efefcc36a3e477498d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_192.jpg",
+    "source": "hardware_images/CPU/CPU_192.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 103,
+    "md5": "895c92d9d5b2fc42c3fd796bf9f4dd60"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_194.jpg",
+    "source": "hardware_images/CPU/CPU_194.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 105,
+    "md5": "c69da04666dd8b95c9f8d2cfc3d1a5e2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_195.jpg",
+    "source": "hardware_images/CPU/CPU_195.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 106,
+    "md5": "c271ce260035d35c9529496f31a92299"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_196.jpg",
+    "source": "hardware_images/CPU/CPU_196.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 107,
+    "md5": "caeef9a71247f64c281959029c0dbf3b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_197.jpg",
+    "source": "hardware_images/CPU/CPU_197.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 108,
+    "md5": "082ac531e9ca4c52d4f60eb9f2bd62af"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_198.jpg",
+    "source": "hardware_images/CPU/CPU_198.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 109,
+    "md5": "846fb6d28fa5990cf32e0428dfa4dc1c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_199.jpg",
+    "source": "hardware_images/CPU/CPU_199.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 110,
+    "md5": "e376f7228f69e47ea1c142e66876f059"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_200.jpg",
+    "source": "hardware_images/CPU/CPU_200.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 113,
+    "md5": "285a0d8912f46d9b8db277271a1165a3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_201.jpg",
+    "source": "hardware_images/CPU/CPU_201.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 114,
+    "md5": "a4cf7d962fe028f9f15830ac029ae7de"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_204.jpg",
+    "source": "hardware_images/CPU/CPU_204.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 117,
+    "md5": "a8e092aba13ff97ae483738187165a31"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_210.jpg",
+    "source": "hardware_images/CPU/CPU_210.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 124,
+    "md5": "0627c5d7a560190ffc83e86652471f70"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_22.jpg",
+    "source": "hardware_images/CPU/CPU_22.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 14,
+    "md5": "3805b50cfa9fd89d01c4755129b3dcf8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_23.jpg",
+    "source": "hardware_images/CPU/CPU_23.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 15,
+    "md5": "ad4b7a4432215a4dd9d038803a68c615"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_24.jpg",
+    "source": "hardware_images/CPU/CPU_24.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 16,
+    "md5": "8d683a0d51d112a5f2dd9fcf618d135b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_25.jpg",
+    "source": "hardware_images/CPU/CPU_25.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 17,
+    "md5": "70214a6ff843a6f450cd837f1fed6874"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_27.jpg",
+    "source": "hardware_images/CPU/CPU_27.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 19,
+    "md5": "52a04540e08ad19e50d4e04124085696"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_28.jpg",
+    "source": "hardware_images/CPU/CPU_28.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 20,
+    "md5": "c18b3f61fb090d37ba963dd9b0ea4182"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_29.jpg",
+    "source": "hardware_images/CPU/CPU_29.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 21,
+    "md5": "d4a62c6f27ba91be5c00890ead649aaf"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_3.jpg",
+    "source": "hardware_images/CPU/CPU_3.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 22,
+    "md5": "9c6b1f4af97d313490c83d24f2b3d4de"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_30.jpg",
+    "source": "hardware_images/CPU/CPU_30.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 23,
+    "md5": "4da57ec6e4babee3776a8278a01ba764"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_35.jpg",
+    "source": "hardware_images/CPU/CPU_35.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 25,
+    "md5": "9588e3d42084f87739dc2cee8af33c4f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_37.jpg",
+    "source": "hardware_images/CPU/CPU_37.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 27,
+    "md5": "35d6269a93286f00d1b8026726bbf282"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_38.jpg",
+    "source": "hardware_images/CPU/CPU_38.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 28,
+    "md5": "7dfae4fb20e7002f6006dcfcd20802c6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_39.jpg",
+    "source": "hardware_images/CPU/CPU_39.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 29,
+    "md5": "1d917cd20d88decf5e0bc4676236d37b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_63.jpg",
+    "source": "hardware_images/CPU/CPU_63.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 170,
+    "md5": "cbbe2e3654e89631fdc7db8ab12a75cd"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_64.jpg",
+    "source": "hardware_images/CPU/CPU_64.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 171,
+    "md5": "00594ba3fb02501984f1c345c36c0f32"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_66.jpg",
+    "source": "hardware_images/CPU/CPU_66.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 173,
+    "md5": "180b93dfc30068791f37247021e4ead0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_67.jpg",
+    "source": "hardware_images/CPU/CPU_67.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 174,
+    "md5": "81075e6650caed3cef6ff87e8a93d869"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_68.jpg",
+    "source": "hardware_images/CPU/CPU_68.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 175,
+    "md5": "627fa5c03b782b828817f399a87541c6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_70.jpg",
+    "source": "hardware_images/CPU/CPU_70.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 178,
+    "md5": "ec88350dba342478c86124c2e22a1276"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_71.jpg",
+    "source": "hardware_images/CPU/CPU_71.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 179,
+    "md5": "e827dd9d089b6c20d472cf4e81517381"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_72.jpg",
+    "source": "hardware_images/CPU/CPU_72.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 180,
+    "md5": "25e626da83ceb0ba839633b7776656fe"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_74.jpg",
+    "source": "hardware_images/CPU/CPU_74.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 182,
+    "md5": "8edb605275c2bd119b7937bc59a6afcb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_75.jpg",
+    "source": "hardware_images/CPU/CPU_75.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 183,
+    "md5": "264638cab9512b4c98f1ccabf99252e1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_76.jpg",
+    "source": "hardware_images/CPU/CPU_76.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 184,
+    "md5": "137534437afa6b2a9be5ee43c43a20a3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_77.jpg",
+    "source": "hardware_images/CPU/CPU_77.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 185,
+    "md5": "194984fe6efc7b5bf908d4ebba760ca9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_79.jpg",
+    "source": "hardware_images/CPU/CPU_79.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 187,
+    "md5": "4ced7501099fb981ba36a33104df8c60"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_80.jpg",
+    "source": "hardware_images/CPU/CPU_80.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 189,
+    "md5": "58ff20e752d3cea5d578f1b1316d9750"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_81.jpg",
+    "source": "hardware_images/CPU/CPU_81.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 190,
+    "md5": "6f35031353450648cb9e8ef43e2cacf5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_82.jpg",
+    "source": "hardware_images/CPU/CPU_82.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 191,
+    "md5": "84f8d919d27beb5fd118d2e3d7f1e92f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_84.jpg",
+    "source": "hardware_images/CPU/CPU_84.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 193,
+    "md5": "a6cd53dc26b17a5eee657a6113adc975"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_85.jpg",
+    "source": "hardware_images/CPU/CPU_85.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 194,
+    "md5": "71c00f3a878f9bc96fcfdc6987168725"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_86.jpg",
+    "source": "hardware_images/CPU/CPU_86.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 195,
+    "md5": "8bc32af96aab727af740c5e4beff13cb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_91.jpg",
+    "source": "hardware_images/CPU/CPU_91.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 201,
+    "md5": "4fb945d1f9bb3a5d65ac7e9f52fdcfdb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_94.jpg",
+    "source": "hardware_images/CPU/CPU_94.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 204,
+    "md5": "262abad61ed77160eedb643d29455e45"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_95.jpg",
+    "source": "hardware_images/CPU/CPU_95.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 205,
+    "md5": "61c305baf5eca2bb3cc9d1bcf8f6b3d7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_96.jpg",
+    "source": "hardware_images/CPU/CPU_96.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 206,
+    "md5": "51cb2aa2f4519cecb79748f58ed61662"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/CPU/CPU_99.jpg",
+    "source": "hardware_images/CPU/CPU_99.jpg",
+    "class": "CPU",
+    "split": "train",
+    "group": 209,
+    "md5": "a34bf0ade84872e3a03a269e6f191ee2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/CPU_165.jpg",
+    "source": "hardware_images/CPU/CPU_165.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 73,
+    "md5": "535ffd0a1ab1d141dd7e15d67bf652b6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_1.jpg",
+    "source": "hardware_images/GPU/GPU_1.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 210,
+    "md5": "6111ceb7c1f1e5176d04c458ab0b8f84"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_10.jpg",
+    "source": "hardware_images/GPU/GPU_10.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 211,
+    "md5": "a728adfca42b4d9c1cae6c5f4a948a49"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_101.jpg",
+    "source": "hardware_images/GPU/GPU_101.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 213,
+    "md5": "e6b5926ef9b1d6b692586594ed111fae"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_102.jpg",
+    "source": "hardware_images/GPU/GPU_102.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 214,
+    "md5": "94a01b2ce25bbdba9289439bda4bae03"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_104.jpg",
+    "source": "hardware_images/GPU/GPU_104.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 216,
+    "md5": "90fa0c8d9195f0204fb511e3ec01ce1d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_105.jpg",
+    "source": "hardware_images/GPU/GPU_105.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 217,
+    "md5": "8d1d37b01c25a9ea29b74d9ceb663b6f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_107.jpg",
+    "source": "hardware_images/GPU/GPU_107.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 219,
+    "md5": "278783d89e3da479a0a42e1e9f179f7d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_110.jpg",
+    "source": "hardware_images/GPU/GPU_110.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 223,
+    "md5": "dc2c3b5746722a01005045fb2bb9fd93"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_114.jpg",
+    "source": "hardware_images/GPU/GPU_114.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 227,
+    "md5": "9b81ca289c394baf27f05a85e6c0217b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_116.jpg",
+    "source": "hardware_images/GPU/GPU_116.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 229,
+    "md5": "dbb94f0be12df288b7c1149c42f0c37c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_117.jpg",
+    "source": "hardware_images/GPU/GPU_117.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 230,
+    "md5": "466f7e11e43132c5404be202ae230302"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_118.jpg",
+    "source": "hardware_images/GPU/GPU_118.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 231,
+    "md5": "b69a88d3743a5bd51fa50ded39699e2e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_12.jpg",
+    "source": "hardware_images/GPU/GPU_12.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 233,
+    "md5": "e8bf790273cb91f527d1a2f6d963ab6c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_121.jpg",
+    "source": "hardware_images/GPU/GPU_121.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 235,
+    "md5": "78fa1f090e97cf794917baa25104e9c0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_122.jpg",
+    "source": "hardware_images/GPU/GPU_122.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 236,
+    "md5": "3b9857f7afc0d24ba3640c325eadc00c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_123.jpg",
+    "source": "hardware_images/GPU/GPU_123.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 237,
+    "md5": "56e1e374471675add1e83093000411b0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_126.jpg",
+    "source": "hardware_images/GPU/GPU_126.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 240,
+    "md5": "70e246c1077168c5e33a6abb2ee35d99"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_128.jpg",
+    "source": "hardware_images/GPU/GPU_128.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 242,
+    "md5": "0c38ccb1dc45280b342cb6307424727c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_13.jpg",
+    "source": "hardware_images/GPU/GPU_13.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 244,
+    "md5": "59f869cc77e63414e22e44a86dc89fd3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_131.jpg",
+    "source": "hardware_images/GPU/GPU_131.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 246,
+    "md5": "f4e7be3878db9d36ec51e93b2785b692"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_132.jpg",
+    "source": "hardware_images/GPU/GPU_132.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 247,
+    "md5": "0eb4cf77d5dd5525af7fc2f25e28ae78"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_134.jpg",
+    "source": "hardware_images/GPU/GPU_134.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 249,
+    "md5": "32f05f78259bdf7dcdacfcaea6711f18"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_135.jpg",
+    "source": "hardware_images/GPU/GPU_135.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 250,
+    "md5": "96eeee64cffe4c38cf67f5596c771c4b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_136.jpg",
+    "source": "hardware_images/GPU/GPU_136.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 251,
+    "md5": "de172eeac09b119ca274916c0e9f9b04"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_138.jpg",
+    "source": "hardware_images/GPU/GPU_138.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 253,
+    "md5": "755a1c88fe89dd5efa1c5e3888de201e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_139.jpg",
+    "source": "hardware_images/GPU/GPU_139.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 254,
+    "md5": "308c1e4fbcea10cd6f0ef1d9789d4efb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_14.jpg",
+    "source": "hardware_images/GPU/GPU_14.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 255,
+    "md5": "5f5c3ae775f5a238dae10b59d08b5903"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_140.jpg",
+    "source": "hardware_images/GPU/GPU_140.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 256,
+    "md5": "0c447e097b8c74c19e858b4fdf5bc8c6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_141.jpg",
+    "source": "hardware_images/GPU/GPU_141.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 257,
+    "md5": "e2a8ac7fa14537e24d7120bb6a1bf621"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_147.jpg",
+    "source": "hardware_images/GPU/GPU_147.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 263,
+    "md5": "0eb475e6f5bf74d5531eae6569257151"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_148.jpg",
+    "source": "hardware_images/GPU/GPU_148.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 264,
+    "md5": "5aa121a46b90c6c320d82f3718138b78"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_150.jpg",
+    "source": "hardware_images/GPU/GPU_150.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 267,
+    "md5": "3712ba5f383dfc1b63334d029ffc62c6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_152.jpg",
+    "source": "hardware_images/GPU/GPU_152.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 269,
+    "md5": "a1182fdf80f878470238b89a84c92ffb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_154.jpg",
+    "source": "hardware_images/GPU/GPU_154.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 271,
+    "md5": "d1e3eb80a9ee45de1e65998bdb3c7bc6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_155.jpg",
+    "source": "hardware_images/GPU/GPU_155.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 272,
+    "md5": "50182067703f2331206161ec67b1f891"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_157.jpg",
+    "source": "hardware_images/GPU/GPU_157.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 274,
+    "md5": "75f60ea1c34457526bc5f83747c214ad"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_158.jpg",
+    "source": "hardware_images/GPU/GPU_158.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 275,
+    "md5": "89a374b214ab233e84d25b058180afe3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_16.jpg",
+    "source": "hardware_images/GPU/GPU_16.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 277,
+    "md5": "e11e4584b3534045e8cd16aba0e09dad"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_160.jpg",
+    "source": "hardware_images/GPU/GPU_160.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 278,
+    "md5": "9ed6b094dfb71c9398d5e892fcb1463e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_163.jpg",
+    "source": "hardware_images/GPU/GPU_163.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 281,
+    "md5": "9f52cc0a35972157b386526ea8773c19"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_168.jpg",
+    "source": "hardware_images/GPU/GPU_168.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 286,
+    "md5": "3563496bd4362a99991d704071a28b94"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_17.jpg",
+    "source": "hardware_images/GPU/GPU_17.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 288,
+    "md5": "6a61fbbef842a473f5e6b4a71cd2fc1c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_170.jpg",
+    "source": "hardware_images/GPU/GPU_170.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 289,
+    "md5": "d261c82eec2246b117d2c4ad0f412dec"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_173.jpg",
+    "source": "hardware_images/GPU/GPU_173.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 292,
+    "md5": "eb9364db6caef83b9541db3c62b8a78d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_175.jpg",
+    "source": "hardware_images/GPU/GPU_175.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 294,
+    "md5": "3f800043bcec42f23f7b94a6cf111d24"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_176.jpg",
+    "source": "hardware_images/GPU/GPU_176.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 295,
+    "md5": "5d8104cd3f020df16e3b61325bbc80f5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_177.jpg",
+    "source": "hardware_images/GPU/GPU_177.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 296,
+    "md5": "239a4249d613f1bcdda4152c2823b178"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_178.jpg",
+    "source": "hardware_images/GPU/GPU_178.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 297,
+    "md5": "764372b9e7d7dfc7ca505569bc622191"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_179.jpg",
+    "source": "hardware_images/GPU/GPU_179.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 298,
+    "md5": "fbf4d27fda406a90f09ea61af64265a5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_18.jpg",
+    "source": "hardware_images/GPU/GPU_18.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 299,
+    "md5": "c702cd80866687eaac9fa1207fb6234a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_19.jpg",
+    "source": "hardware_images/GPU/GPU_19.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 301,
+    "md5": "00b444bcc7255419fe43a0ef2ba882b5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_21.jpg",
+    "source": "hardware_images/GPU/GPU_21.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 304,
+    "md5": "e838ce22f0586abaad6232dddc603fd5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_22.jpg",
+    "source": "hardware_images/GPU/GPU_22.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 305,
+    "md5": "94c96e2e20de8b5e6ae710ec955213dc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_24.jpg",
+    "source": "hardware_images/GPU/GPU_24.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 307,
+    "md5": "e2dd15df2ace4908b6524b1cbdbc4264"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_26.jpg",
+    "source": "hardware_images/GPU/GPU_26.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 309,
+    "md5": "e0166b8b993b09541e0162292b190215"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_27.jpg",
+    "source": "hardware_images/GPU/GPU_27.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 310,
+    "md5": "423ff34eed1bfcb9295563e1f1e72949"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_28.jpg",
+    "source": "hardware_images/GPU/GPU_28.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 311,
+    "md5": "f7d4aa16f2b14978f9a3f7e01a9733c7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_29.jpg",
+    "source": "hardware_images/GPU/GPU_29.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 312,
+    "md5": "160fba78507bad2b44ab26c1eec21e2b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_3.jpg",
+    "source": "hardware_images/GPU/GPU_3.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 313,
+    "md5": "9572a76fc7b061aa44aa4f28502a70ce"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_31.jpg",
+    "source": "hardware_images/GPU/GPU_31.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 315,
+    "md5": "57afed22624774ed6f983c135c61a8fe"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_33.jpg",
+    "source": "hardware_images/GPU/GPU_33.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 317,
+    "md5": "7090fe36e410cbab8a964583da904aa7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_34.jpg",
+    "source": "hardware_images/GPU/GPU_34.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 318,
+    "md5": "351cf598f0b02239e934e011dd5f4863"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_35.jpg",
+    "source": "hardware_images/GPU/GPU_35.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 319,
+    "md5": "090e90f046e6b2961c82b5ef4d67661b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_38.jpg",
+    "source": "hardware_images/GPU/GPU_38.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 322,
+    "md5": "b533cc828fbe41a596236a57768f2b66"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_39.jpg",
+    "source": "hardware_images/GPU/GPU_39.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 323,
+    "md5": "a7725c3ac3ad4567eeabe25d42f5c7cb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_4.jpg",
+    "source": "hardware_images/GPU/GPU_4.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 324,
+    "md5": "4c3f7fd5fa23bcd9957c6b477ca0e0da"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_40.jpg",
+    "source": "hardware_images/GPU/GPU_40.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 325,
+    "md5": "3b08aeb8fa504cce274e0eb54529fa08"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_42.jpg",
+    "source": "hardware_images/GPU/GPU_42.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 327,
+    "md5": "0b55d559aee750acb83963f9b02e174d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_43.jpg",
+    "source": "hardware_images/GPU/GPU_43.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 328,
+    "md5": "acc8b87a4352567f857a7a2d0bc57b83"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_45.jpg",
+    "source": "hardware_images/GPU/GPU_45.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 330,
+    "md5": "5ba6102772e4d28925c9888ee3af60d2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_46.jpg",
+    "source": "hardware_images/GPU/GPU_46.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 331,
+    "md5": "a5846dcf99e6b98e8216da9cfff6e4de"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_48.jpg",
+    "source": "hardware_images/GPU/GPU_48.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 333,
+    "md5": "04f62f4bcde47c9e32607913976f0944"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_49.jpg",
+    "source": "hardware_images/GPU/GPU_49.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 334,
+    "md5": "c9b10c9a6bb24df924bc44ddf381ecb4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_5.jpg",
+    "source": "hardware_images/GPU/GPU_5.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 335,
+    "md5": "636922ab50f248a2ef526c1e39895beb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_50.jpg",
+    "source": "hardware_images/GPU/GPU_50.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 336,
+    "md5": "ca07cf4e7d1d7fd3a257ecd02a7c3f09"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_51.jpg",
+    "source": "hardware_images/GPU/GPU_51.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 337,
+    "md5": "993780cb65cda81cd2730d2f36e5205c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_52.jpg",
+    "source": "hardware_images/GPU/GPU_52.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 338,
+    "md5": "c1d77d8e455812faf30f7e89e993d5ef"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_53.jpg",
+    "source": "hardware_images/GPU/GPU_53.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 339,
+    "md5": "cedff074a0bdeaae76c8b1eda77bcdd7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_54.jpg",
+    "source": "hardware_images/GPU/GPU_54.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 340,
+    "md5": "78375e959cfad723b61952a15f6a80e4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_55.jpg",
+    "source": "hardware_images/GPU/GPU_55.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 341,
+    "md5": "e487f6f8b44f3e4d1bfbfc9140b1f5e6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_56.jpg",
+    "source": "hardware_images/GPU/GPU_56.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 342,
+    "md5": "eee279e36c60b5299c37a0000b9c9d96"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_57.jpg",
+    "source": "hardware_images/GPU/GPU_57.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 343,
+    "md5": "a3be3ceb7abcff1c4710fe98a441ccb1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_58.jpg",
+    "source": "hardware_images/GPU/GPU_58.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 344,
+    "md5": "37d06565c50b11faacce85407404454e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_6.jpg",
+    "source": "hardware_images/GPU/GPU_6.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 346,
+    "md5": "844498b5848833783659748263056dfc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_63.jpg",
+    "source": "hardware_images/GPU/GPU_63.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 350,
+    "md5": "23430fb2c54f427c23b8c66cb7a32449"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_64.jpg",
+    "source": "hardware_images/GPU/GPU_64.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 351,
+    "md5": "29b4fc6e716745225a71f3ae7024522b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_67.jpg",
+    "source": "hardware_images/GPU/GPU_67.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 354,
+    "md5": "b24870bd86c504fc28fef10dd0969626"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_69.jpg",
+    "source": "hardware_images/GPU/GPU_69.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 356,
+    "md5": "4814f6327b6a8f577cc99b3191327ec7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_70.jpg",
+    "source": "hardware_images/GPU/GPU_70.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 358,
+    "md5": "d026ca5f651a38d7bcf9922351636b87"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_71.jpg",
+    "source": "hardware_images/GPU/GPU_71.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 359,
+    "md5": "e29178514e3ca8086c2fa468a685af89"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_72.jpg",
+    "source": "hardware_images/GPU/GPU_72.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 360,
+    "md5": "af5ad58b107b1e66752a6f413e9d12a6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_73.jpg",
+    "source": "hardware_images/GPU/GPU_73.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 361,
+    "md5": "eccb6db843c5540f1cf58d56c6413dcd"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_74.jpg",
+    "source": "hardware_images/GPU/GPU_74.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 362,
+    "md5": "09a923d37fd7b2a2510e2675f4ebf8a7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_75.jpg",
+    "source": "hardware_images/GPU/GPU_75.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 363,
+    "md5": "45d48487ac54fee7fea05205d32ceac2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_76.jpg",
+    "source": "hardware_images/GPU/GPU_76.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 364,
+    "md5": "627432ed0c6369dfd0a1fc92706a0abb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_79.jpg",
+    "source": "hardware_images/GPU/GPU_79.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 367,
+    "md5": "0d3c35bc2a687a9ca0e1ea575aad0022"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_8.jpg",
+    "source": "hardware_images/GPU/GPU_8.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 368,
+    "md5": "e73ad0fcb300f00a3ce0dddc8134b7d7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_80.jpg",
+    "source": "hardware_images/GPU/GPU_80.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 369,
+    "md5": "5af6f3b9b7796a646aa79357427b8bf5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_82.jpg",
+    "source": "hardware_images/GPU/GPU_82.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 371,
+    "md5": "4831f4b92addc201b19944c8a16c0e1b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_83.jpg",
+    "source": "hardware_images/GPU/GPU_83.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 372,
+    "md5": "473bb86cdf20b434b23cb1c3158eca18"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_84.jpg",
+    "source": "hardware_images/GPU/GPU_84.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 373,
+    "md5": "7415e303d68c29cddd8d0bf4aea8407c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_86.jpg",
+    "source": "hardware_images/GPU/GPU_86.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 375,
+    "md5": "55e3ff9ffabd5a4edef59091424e8b28"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_87.jpg",
+    "source": "hardware_images/GPU/GPU_87.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 376,
+    "md5": "0a8272cdf05b66bbb57614f12066054a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_89.jpg",
+    "source": "hardware_images/GPU/GPU_89.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 378,
+    "md5": "6df4dc3e8e809cb3703d5c30d70551e7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_9.jpg",
+    "source": "hardware_images/GPU/GPU_9.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 379,
+    "md5": "676192ef8e71d267183545356bb03d45"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_90.jpg",
+    "source": "hardware_images/GPU/GPU_90.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 380,
+    "md5": "7d02e13f3e11d74b30943e254540cdd9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_91.jpg",
+    "source": "hardware_images/GPU/GPU_91.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 381,
+    "md5": "b3788eb73612634c1018f6a0a3180ae8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_94.jpg",
+    "source": "hardware_images/GPU/GPU_94.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 384,
+    "md5": "b9aa3b9819db1a1ce093782d45ca8a6f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/GPU/GPU_97.jpg",
+    "source": "hardware_images/GPU/GPU_97.jpg",
+    "class": "GPU",
+    "split": "train",
+    "group": 387,
+    "md5": "68fa69346493e8c216fd5081b01a50fc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_1.jpg",
+    "source": "hardware_images/内存条/内存条_1.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 390,
+    "md5": "309530b834d7fedbc7ee59bb7e266e36"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_10.jpg",
+    "source": "hardware_images/内存条/内存条_10.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 391,
+    "md5": "a23878e7f001e78576cc931d32a06060"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_100.jpg",
+    "source": "hardware_images/内存条/内存条_100.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 392,
+    "md5": "33e81bd0ea67a71c3fd3832434defb30"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_101.jpg",
+    "source": "hardware_images/内存条/内存条_101.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 393,
+    "md5": "55b86ab89086d63bfa1df35d814f8041"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_104.jpg",
+    "source": "hardware_images/内存条/内存条_104.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 396,
+    "md5": "66bde3804b8a4ce7ed33dfafce5f04f0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_106.jpg",
+    "source": "hardware_images/内存条/内存条_106.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 398,
+    "md5": "bb9ac0d9684b7ddd74b71b1cb56dd43a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_108.jpg",
+    "source": "hardware_images/内存条/内存条_108.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 400,
+    "md5": "f2f4544d80cdde87febbd7c9adfa62cf"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_11.jpg",
+    "source": "hardware_images/内存条/内存条_11.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 402,
+    "md5": "c84e57f70cdb9ca13d98ee4495be0595"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_110.jpg",
+    "source": "hardware_images/内存条/内存条_110.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 403,
+    "md5": "dd60ad0325f6fd4c0275e35be896aade"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_112.jpg",
+    "source": "hardware_images/内存条/内存条_112.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 405,
+    "md5": "69a528349a2820fe6bc067460f4b8b0c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_114.jpg",
+    "source": "hardware_images/内存条/内存条_114.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 407,
+    "md5": "2b4498b33468d7ff4b8270dd2adaef5b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_117.jpg",
+    "source": "hardware_images/内存条/内存条_117.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 410,
+    "md5": "8b531dc7a2de992058f40b0ba045ad19"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_118.jpg",
+    "source": "hardware_images/内存条/内存条_118.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 411,
+    "md5": "0aea4ace5e4781dae6e5559c24b9953f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_120.jpg",
+    "source": "hardware_images/内存条/内存条_120.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 414,
+    "md5": "951e731a5153031aa6bc16cf3c6cf4d1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_121.jpg",
+    "source": "hardware_images/内存条/内存条_121.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 415,
+    "md5": "fd75c60da8515cd4134046d1e19a1ee8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_123.jpg",
+    "source": "hardware_images/内存条/内存条_123.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 417,
+    "md5": "cdcfed9e435a9d3d5100a33fe09fadfc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_124.jpg",
+    "source": "hardware_images/内存条/内存条_124.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 418,
+    "md5": "c5f9c0c2e486717ccf81ad572e5ea291"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_125.jpg",
+    "source": "hardware_images/内存条/内存条_125.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 419,
+    "md5": "f67807eaae0cf4878a0828008822346a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_128.jpg",
+    "source": "hardware_images/内存条/内存条_128.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 422,
+    "md5": "4200966bca4ea348964866e28801fa33"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_129.jpg",
+    "source": "hardware_images/内存条/内存条_129.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 423,
+    "md5": "57a14929fa3e16d844e3134d00509107"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_130.jpg",
+    "source": "hardware_images/内存条/内存条_130.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 425,
+    "md5": "12f9c33fc8d2b477e2b4fd3bb95a2e3d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_134.jpg",
+    "source": "hardware_images/内存条/内存条_134.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 429,
+    "md5": "6935617047ef918ba955e5354f56654c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_135.jpg",
+    "source": "hardware_images/内存条/内存条_135.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 430,
+    "md5": "81af5cadbc6393ceaa139d59f7fcbca0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_137.jpg",
+    "source": "hardware_images/内存条/内存条_137.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 432,
+    "md5": "5f24282b49e2881cfdae1bde83e6ab71"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_138.jpg",
+    "source": "hardware_images/内存条/内存条_138.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 433,
+    "md5": "bfcea8f577c54279af3f3b5f3035a620"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_14.jpg",
+    "source": "hardware_images/内存条/内存条_14.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 435,
+    "md5": "89f590663871b1ffc5ab7f6ad5ce7f17"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_142.jpg",
+    "source": "hardware_images/内存条/内存条_142.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 438,
+    "md5": "6fc2fc0a72b1c05df92d7a82e7b363c2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_143.jpg",
+    "source": "hardware_images/内存条/内存条_143.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 439,
+    "md5": "36348b37c8c18f1175d472f48eebc6cf"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_147.jpg",
+    "source": "hardware_images/内存条/内存条_147.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 443,
+    "md5": "b157c07779fc0690a6ef5d78b6cb60fc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_150.jpg",
+    "source": "hardware_images/内存条/内存条_150.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 447,
+    "md5": "52f9527d002388d725d62d611cec32cb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_151.jpg",
+    "source": "hardware_images/内存条/内存条_151.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 448,
+    "md5": "33e0e8d414030b20a204fcba44031b7b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_152.jpg",
+    "source": "hardware_images/内存条/内存条_152.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 449,
+    "md5": "c8f5e1e8205280a70d1037c2cb9b3361"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_153.jpg",
+    "source": "hardware_images/内存条/内存条_153.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 450,
+    "md5": "bf32ac7a09b479846428646b80b3f977"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_156.jpg",
+    "source": "hardware_images/内存条/内存条_156.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 453,
+    "md5": "824111efed05d623cb2deb2262ce791d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_158.jpg",
+    "source": "hardware_images/内存条/内存条_158.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 455,
+    "md5": "02e91924d53e506bbfce9c4c7da2db4e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_159.jpg",
+    "source": "hardware_images/内存条/内存条_159.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 456,
+    "md5": "f32f3b5611114c333c6b88d36f0d1482"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_16.jpg",
+    "source": "hardware_images/内存条/内存条_16.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 457,
+    "md5": "d3f6612e634595d2472ce7262f31caa1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_160.jpg",
+    "source": "hardware_images/内存条/内存条_160.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 458,
+    "md5": "1684bb642f10582cc5a529e0a7c95278"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_162.jpg",
+    "source": "hardware_images/内存条/内存条_162.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 460,
+    "md5": "2ea92b0cc5c8f34ec7f9a609072f4fdf"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_164.jpg",
+    "source": "hardware_images/内存条/内存条_164.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 462,
+    "md5": "8f9e1110869f9f99ee4ea800f5c44b89"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_167.jpg",
+    "source": "hardware_images/内存条/内存条_167.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 465,
+    "md5": "73510ebbb6cbe1d9970dbc3f99283fa9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_168.jpg",
+    "source": "hardware_images/内存条/内存条_168.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 466,
+    "md5": "789b64ff0d0eaf7c09cda1a66182eeba"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_169.jpg",
+    "source": "hardware_images/内存条/内存条_169.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 467,
+    "md5": "367e05d382a41a68eef527e82f950da1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_17.jpg",
+    "source": "hardware_images/内存条/内存条_17.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 468,
+    "md5": "ff352d96d104481417c9eb361c3ccf77"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_170.jpg",
+    "source": "hardware_images/内存条/内存条_170.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 469,
+    "md5": "8fb6ed82f64db844969dea19b4dbbdd6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_174.jpg",
+    "source": "hardware_images/内存条/内存条_174.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 473,
+    "md5": "8b35037350f18fc308e33353228a7999"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_176.jpg",
+    "source": "hardware_images/内存条/内存条_176.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 475,
+    "md5": "4c4820294cb1247d4c402bfd2b41936c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_177.jpg",
+    "source": "hardware_images/内存条/内存条_177.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 476,
+    "md5": "1caa988452409ab237ed4fda070041bc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_178.jpg",
+    "source": "hardware_images/内存条/内存条_178.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 477,
+    "md5": "8289808b07803d2520eb7cf18c57a1b3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_179.jpg",
+    "source": "hardware_images/内存条/内存条_179.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 478,
+    "md5": "a5250d9feede4d6ee2d74b2054079592"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_180.jpg",
+    "source": "hardware_images/内存条/内存条_180.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 480,
+    "md5": "bc99dc0653c9450bff0ae8e7a5f91bd6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_2.jpg",
+    "source": "hardware_images/内存条/内存条_2.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 482,
+    "md5": "3cb4972390e67a5fd22ddc72a914fcc3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_20.jpg",
+    "source": "hardware_images/内存条/内存条_20.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 483,
+    "md5": "3bddcd3753bfa0ed7936d46f1812b4d1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_21.jpg",
+    "source": "hardware_images/内存条/内存条_21.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 484,
+    "md5": "e23255e1c322f162a44dc4cddf7ede87"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_23.jpg",
+    "source": "hardware_images/内存条/内存条_23.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 486,
+    "md5": "68aa8f6886b3731c121f781d6d610813"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_26.jpg",
+    "source": "hardware_images/内存条/内存条_26.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 489,
+    "md5": "d927a3e8f625973bc7f9c301ca87516b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_28.jpg",
+    "source": "hardware_images/内存条/内存条_28.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 491,
+    "md5": "fa62e7ea1b58ecbf5008dfce8ee75fc1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_29.jpg",
+    "source": "hardware_images/内存条/内存条_29.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 492,
+    "md5": "4d08c4b67cfc4091f4cad96744a77994"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_31.jpg",
+    "source": "hardware_images/内存条/内存条_31.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 495,
+    "md5": "a016fd6daa67fcfb29ccf88d979a9981"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_32.jpg",
+    "source": "hardware_images/内存条/内存条_32.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 496,
+    "md5": "380c21d3ff39d7459c5e91fdae9ab8f2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_33.jpg",
+    "source": "hardware_images/内存条/内存条_33.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 497,
+    "md5": "4959dc1dfd536ec2a836307eab054030"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_34.jpg",
+    "source": "hardware_images/内存条/内存条_34.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 498,
+    "md5": "c57df0401e9980c57dd916ea8b556d9d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_35.jpg",
+    "source": "hardware_images/内存条/内存条_35.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 499,
+    "md5": "adc6782e5b4ef871d22f49befcfb2bec"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_36.jpg",
+    "source": "hardware_images/内存条/内存条_36.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 500,
+    "md5": "3f53ab7bd3fb937860f61e4d6ed17117"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_37.jpg",
+    "source": "hardware_images/内存条/内存条_37.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 501,
+    "md5": "b383049bac7462cd920e6949c237bae3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_40.jpg",
+    "source": "hardware_images/内存条/内存条_40.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 505,
+    "md5": "3ca82671bffa9bd21c237e5be830afba"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_41.jpg",
+    "source": "hardware_images/内存条/内存条_41.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 506,
+    "md5": "6d0133b0c50170212a0bc31e0943d0a4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_42.jpg",
+    "source": "hardware_images/内存条/内存条_42.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 507,
+    "md5": "c74880662ece0ac4710b6d7a60a6820c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_43.jpg",
+    "source": "hardware_images/内存条/内存条_43.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 508,
+    "md5": "267ddcf6b305ed17d21b6bcae7d6c5ae"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_44.jpg",
+    "source": "hardware_images/内存条/内存条_44.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 509,
+    "md5": "25dff2b75db1462d7eee654c11b52dd1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_45.jpg",
+    "source": "hardware_images/内存条/内存条_45.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 510,
+    "md5": "13c491f20a21d052883ca277596f3702"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_47.jpg",
+    "source": "hardware_images/内存条/内存条_47.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 512,
+    "md5": "dfac108b9ac19d52e4f5e54e99435613"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_49.jpg",
+    "source": "hardware_images/内存条/内存条_49.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 514,
+    "md5": "0e5ce338119197e2f5b3676e1ecd41be"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_5.jpg",
+    "source": "hardware_images/内存条/内存条_5.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 515,
+    "md5": "210a66150e00646fb1a7c3230ef8f25c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_50.jpg",
+    "source": "hardware_images/内存条/内存条_50.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 516,
+    "md5": "15a88a933381b8d9ef06a8808c89f980"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_51.jpg",
+    "source": "hardware_images/内存条/内存条_51.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 517,
+    "md5": "f14f230b17d081545381c6db2a1522c3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_53.jpg",
+    "source": "hardware_images/内存条/内存条_53.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 519,
+    "md5": "c4d5aa3a17b225ad057954c7e4e3e4b8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_54.jpg",
+    "source": "hardware_images/内存条/内存条_54.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 520,
+    "md5": "feb1b1cddb3188d5a3f20e501f107909"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_55.jpg",
+    "source": "hardware_images/内存条/内存条_55.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 521,
+    "md5": "2b760576127ce361fc33d8d3d6ae1912"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_56.jpg",
+    "source": "hardware_images/内存条/内存条_56.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 522,
+    "md5": "fa9d90a7a3e22b262c2072f378dbfea2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_57.jpg",
+    "source": "hardware_images/内存条/内存条_57.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 523,
+    "md5": "9b5e4ce7e9ae6175f8d78b8ba704d3a4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_58.jpg",
+    "source": "hardware_images/内存条/内存条_58.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 524,
+    "md5": "cd977594e8d154b03b0e6e0a8730277e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_59.jpg",
+    "source": "hardware_images/内存条/内存条_59.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 525,
+    "md5": "c51992d71693d286a894f2e6ccdedd68"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_6.jpg",
+    "source": "hardware_images/内存条/内存条_6.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 526,
+    "md5": "6922446b6261b885a6dad8f447524bc2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_60.jpg",
+    "source": "hardware_images/内存条/内存条_60.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 527,
+    "md5": "ff4b27967345912658d8f5f4b08a8ae8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_61.jpg",
+    "source": "hardware_images/内存条/内存条_61.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 528,
+    "md5": "316aab157739cf109d3afd2dba397d8d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_62.jpg",
+    "source": "hardware_images/内存条/内存条_62.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 529,
+    "md5": "081216bcba24b68e101317e91c6902e1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_63.jpg",
+    "source": "hardware_images/内存条/内存条_63.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 530,
+    "md5": "705666e6de021cc5847fdca686636803"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_64.jpg",
+    "source": "hardware_images/内存条/内存条_64.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 531,
+    "md5": "ed6f0f7e57064dafa01ca7ec5c3a726f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_67.jpg",
+    "source": "hardware_images/内存条/内存条_67.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 534,
+    "md5": "008407c050cbe9b30dbd19df8a07deac"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_68.jpg",
+    "source": "hardware_images/内存条/内存条_68.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 535,
+    "md5": "a7fe7fbafc91514b3ae1fcc7a308846c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_69.jpg",
+    "source": "hardware_images/内存条/内存条_69.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 536,
+    "md5": "a64ed53f8a2f9aa98901fdb962e8474d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_70.jpg",
+    "source": "hardware_images/内存条/内存条_70.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 538,
+    "md5": "f76bf3cd21733c473d95f95ba4b4efeb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_72.jpg",
+    "source": "hardware_images/内存条/内存条_72.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 540,
+    "md5": "84e96045b90dec109fe1e084177620e7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_74.jpg",
+    "source": "hardware_images/内存条/内存条_74.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 542,
+    "md5": "0ca204a59a08fb011fd87afbbfb60538"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_75.jpg",
+    "source": "hardware_images/内存条/内存条_75.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 543,
+    "md5": "15bdca3060eb29dc8418a4b6377cb4c0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_76.jpg",
+    "source": "hardware_images/内存条/内存条_76.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 544,
+    "md5": "e556dcd3d4129be26b36f3941103c513"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_78.jpg",
+    "source": "hardware_images/内存条/内存条_78.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 546,
+    "md5": "ac5ea5792b3d65f5257df11e0e78003e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_79.jpg",
+    "source": "hardware_images/内存条/内存条_79.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 547,
+    "md5": "c1b473cd1f1f87a40de5f906fb735678"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_80.jpg",
+    "source": "hardware_images/内存条/内存条_80.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 549,
+    "md5": "5c1cb4cdbb2fdd8fec33e6475e25726e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_81.jpg",
+    "source": "hardware_images/内存条/内存条_81.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 550,
+    "md5": "cd4622b7ef2b4a880e523c90aaa8a05e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_82.jpg",
+    "source": "hardware_images/内存条/内存条_82.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 551,
+    "md5": "68bea4df9adb4acaa7fb1643185d0b29"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_83.jpg",
+    "source": "hardware_images/内存条/内存条_83.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 552,
+    "md5": "ebe48e30d3db2103a8db25469d43cf67"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_85.jpg",
+    "source": "hardware_images/内存条/内存条_85.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 554,
+    "md5": "3fa002ed94c9a24aa2d6bf6d8771a8a5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_87.jpg",
+    "source": "hardware_images/内存条/内存条_87.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 556,
+    "md5": "cfde29da299951eb3db81c8ed864ddb9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_90.jpg",
+    "source": "hardware_images/内存条/内存条_90.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 560,
+    "md5": "5e55d3b3042776fb70cb822df29e3211"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_92.jpg",
+    "source": "hardware_images/内存条/内存条_92.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 562,
+    "md5": "eaf56349a91406d6b3671ec107a1ca76"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_95.jpg",
+    "source": "hardware_images/内存条/内存条_95.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 565,
+    "md5": "d0886b01e569b3a4767eca0cb221edc9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_96.jpg",
+    "source": "hardware_images/内存条/内存条_96.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 566,
+    "md5": "6fba1b144824d23c0d68a88310c95cc0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_97.jpg",
+    "source": "hardware_images/内存条/内存条_97.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 567,
+    "md5": "8282f05fbddc97f4c6ac2fd39e74cf31"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/内存条/内存条_99.jpg",
+    "source": "hardware_images/内存条/内存条_99.jpg",
+    "class": "内存条",
+    "split": "train",
+    "group": 569,
+    "md5": "cf9b9820aeeacf89b3e5e0ef5f6df334"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_1.jpg",
+    "source": "hardware_images/水冷/水冷_1.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 570,
+    "md5": "e7ae21e77beea64ff063f7938d7c06b6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_100.jpg",
+    "source": "hardware_images/水冷/水冷_100.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 572,
+    "md5": "411e88c7364dd5e8fbb280172115fd92"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_101.jpg",
+    "source": "hardware_images/水冷/水冷_101.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 573,
+    "md5": "c24b46da5b5d236180c6c359cd13808b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_102.jpg",
+    "source": "hardware_images/水冷/水冷_102.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 574,
+    "md5": "5a04ab698477d62852250dc4abf179c7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_104.jpg",
+    "source": "hardware_images/水冷/水冷_104.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 576,
+    "md5": "e0fc32b7ad1f0cc0887ecdf7ded3b396"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_106.jpg",
+    "source": "hardware_images/水冷/水冷_106.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 578,
+    "md5": "cc3bb340d8baec91b029bc414fe00d1e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_109.jpg",
+    "source": "hardware_images/水冷/水冷_109.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 581,
+    "md5": "76e5792687d07b1732f109c26e4d38ed"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_11.jpg",
+    "source": "hardware_images/水冷/水冷_11.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 582,
+    "md5": "02ed3bde45715b8d7c4609b0ea851288"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_110.jpg",
+    "source": "hardware_images/水冷/水冷_110.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 583,
+    "md5": "7d1cd18e8dbc6e1e91c7efd1731d7109"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_111.jpg",
+    "source": "hardware_images/水冷/水冷_111.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 584,
+    "md5": "9d761f6aebd4111d4adf84771e2aa038"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_112.jpg",
+    "source": "hardware_images/水冷/水冷_112.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 585,
+    "md5": "34c4f7af2de525839afc04115934cdc4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_113.jpg",
+    "source": "hardware_images/水冷/水冷_113.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 586,
+    "md5": "271918183f2851a666fd03b1a7ccf13e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_115.jpg",
+    "source": "hardware_images/水冷/水冷_115.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 588,
+    "md5": "887d3f6f407f9ffa6ab2700e79c68eff"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_118.jpg",
+    "source": "hardware_images/水冷/水冷_118.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 591,
+    "md5": "c08151f08d310e754ef0dae19f7cf67f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_12.jpg",
+    "source": "hardware_images/水冷/水冷_12.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 593,
+    "md5": "64a2b4651d6f39f8910b1ed305603ffd"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_120.jpg",
+    "source": "hardware_images/水冷/水冷_120.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 594,
+    "md5": "8987f502011dc2bcbbca9b5c64468e6f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_122.jpg",
+    "source": "hardware_images/水冷/水冷_122.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 596,
+    "md5": "362f7369da1a14f6e33d42b38d31b6f7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_123.jpg",
+    "source": "hardware_images/水冷/水冷_123.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 597,
+    "md5": "8ed8026d6f33ddc846c8bb9a0b4e27b9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_124.jpg",
+    "source": "hardware_images/水冷/水冷_124.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 598,
+    "md5": "2058e44072c78764197c0f545b2e290a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_125.jpg",
+    "source": "hardware_images/水冷/水冷_125.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 32,
+    "md5": "e33ce9fa9df82f6086ba399fd044f3ae"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_126.jpg",
+    "source": "hardware_images/水冷/水冷_126.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 600,
+    "md5": "79e05447d7a4b7dc2b55de72be9947f6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_127.jpg",
+    "source": "hardware_images/水冷/水冷_127.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 601,
+    "md5": "12d4763663946e67b8621c14f25e2093"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_129.jpg",
+    "source": "hardware_images/水冷/水冷_129.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 603,
+    "md5": "5311c2d54f95d4c7319158ace9d5f032"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_13.jpg",
+    "source": "hardware_images/水冷/水冷_13.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 604,
+    "md5": "3e5ccaa4d5801a4cf9f6fd484994a120"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_130.jpg",
+    "source": "hardware_images/水冷/水冷_130.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 605,
+    "md5": "3591bb8aa7b16ceec3b36edd1eac6fe0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_131.jpg",
+    "source": "hardware_images/水冷/水冷_131.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 606,
+    "md5": "f4dcfd783b9d65d5afc454427fd2c69d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_132.jpg",
+    "source": "hardware_images/水冷/水冷_132.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 607,
+    "md5": "85c9a6178d50a0c2958e46830858a361"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_133.jpg",
+    "source": "hardware_images/水冷/水冷_133.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 30,
+    "md5": "67db92ea9b3abaef218e9a1679e1528a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_134.jpg",
+    "source": "hardware_images/水冷/水冷_134.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 609,
+    "md5": "1019ca0d69144c5a36d5955fb6506188"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_137.jpg",
+    "source": "hardware_images/水冷/水冷_137.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 612,
+    "md5": "8958f93da121a46b0fc67770784d3d79"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_138.jpg",
+    "source": "hardware_images/水冷/水冷_138.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 33,
+    "md5": "d2880c47579a5b28831f5b3957727034"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_140.jpg",
+    "source": "hardware_images/水冷/水冷_140.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 616,
+    "md5": "7a92d5c27b5e3301b0c25a9d69bde793"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_141.jpg",
+    "source": "hardware_images/水冷/水冷_141.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 617,
+    "md5": "29891cce2b26b5d07d065f305474d204"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_142.jpg",
+    "source": "hardware_images/水冷/水冷_142.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 618,
+    "md5": "a61e59a56aad9cb25b899b22c02a07e1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_143.jpg",
+    "source": "hardware_images/水冷/水冷_143.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 619,
+    "md5": "ceeaea268ef953478294949ce1efa87b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_146.jpg",
+    "source": "hardware_images/水冷/水冷_146.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 622,
+    "md5": "6c3d51985fcb74ff85c07a8cb8574618"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_148.jpg",
+    "source": "hardware_images/水冷/水冷_148.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 624,
+    "md5": "295fdaa59b4b6301b33246ac800fbf47"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_149.jpg",
+    "source": "hardware_images/水冷/水冷_149.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 625,
+    "md5": "cd102bf1d4704b1e4cd87c3b7a4ffbea"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_15.jpg",
+    "source": "hardware_images/水冷/水冷_15.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 626,
+    "md5": "6cecc1dac66ad7f64eba81d58498503d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_152.jpg",
+    "source": "hardware_images/水冷/水冷_152.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 629,
+    "md5": "93692cf86b8048d518cf2df77789876d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_154.jpg",
+    "source": "hardware_images/水冷/水冷_154.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 631,
+    "md5": "f74e74e3a6033237e104b33c1ab58525"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_155.jpg",
+    "source": "hardware_images/水冷/水冷_155.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 632,
+    "md5": "14688010ffd5c068d36d973ad30d9057"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_158.jpg",
+    "source": "hardware_images/水冷/水冷_158.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 635,
+    "md5": "0375cb2031875f6dcd601f5f8d150336"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_159.jpg",
+    "source": "hardware_images/水冷/水冷_159.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 34,
+    "md5": "1530f867ccaf46567104d752b036eaca"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_16.jpg",
+    "source": "hardware_images/水冷/水冷_16.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 637,
+    "md5": "6343fc80d1776d4bb87de13462f35c22"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_161.jpg",
+    "source": "hardware_images/水冷/水冷_161.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 639,
+    "md5": "5df9747b7f2b88603f788afc5f2417c3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_162.jpg",
+    "source": "hardware_images/水冷/水冷_162.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 640,
+    "md5": "e3aa2e33028d7da77de0ac767ee213f7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_163.jpg",
+    "source": "hardware_images/水冷/水冷_163.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 641,
+    "md5": "cb90288cc7517d2319b0109eeb1fabce"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_164.jpg",
+    "source": "hardware_images/水冷/水冷_164.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 642,
+    "md5": "16d3362f45ec75668f302a854fe60434"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_165.jpg",
+    "source": "hardware_images/水冷/水冷_165.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 643,
+    "md5": "1647b010823578faf10802f88d57148a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_168.jpg",
+    "source": "hardware_images/水冷/水冷_168.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 646,
+    "md5": "29b80f996daad5593034a27b941b9593"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_169.jpg",
+    "source": "hardware_images/水冷/水冷_169.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 647,
+    "md5": "439636e0f57a7cdcf39abcc5f12c72d5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_17.jpg",
+    "source": "hardware_images/水冷/水冷_17.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 648,
+    "md5": "9f65dcc2c64f6fed39a33e6db5efa156"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_170.jpg",
+    "source": "hardware_images/水冷/水冷_170.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 649,
+    "md5": "7f37a388c664ba2071d07336828b1408"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_172.jpg",
+    "source": "hardware_images/水冷/水冷_172.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 651,
+    "md5": "076fafbdbd2fe4f7ed6c27c110c8b110"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_173.jpg",
+    "source": "hardware_images/水冷/水冷_173.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 652,
+    "md5": "83d74b99c85826a7e44be319d26cf0f4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_174.jpg",
+    "source": "hardware_images/水冷/水冷_174.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 653,
+    "md5": "49d4e57c2b2108a6d0c9a360531c6e19"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_176.jpg",
+    "source": "hardware_images/水冷/水冷_176.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 655,
+    "md5": "072b22a9947cedaf81b3f11aa293d18c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_177.jpg",
+    "source": "hardware_images/水冷/水冷_177.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 656,
+    "md5": "1d2bef4d3a48a4fbd78281814971201d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_179.jpg",
+    "source": "hardware_images/水冷/水冷_179.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 658,
+    "md5": "12cefae2a0ba6bab084648e01208407b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_180.jpg",
+    "source": "hardware_images/水冷/水冷_180.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 660,
+    "md5": "4129c6e1d0aecbc81dcf583859cdee86"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_19.jpg",
+    "source": "hardware_images/水冷/水冷_19.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 661,
+    "md5": "250a3a3a4d5be72bd4c383fafd554f24"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_2.jpg",
+    "source": "hardware_images/水冷/水冷_2.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 662,
+    "md5": "d453790dc37a8073bfaab4756d28ed3c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_20.jpg",
+    "source": "hardware_images/水冷/水冷_20.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 663,
+    "md5": "bf2d9546d0aca65a58a4dcde03bc7d08"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_21.jpg",
+    "source": "hardware_images/水冷/水冷_21.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 664,
+    "md5": "20957501ff4987e528e7da548b36de17"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_22.jpg",
+    "source": "hardware_images/水冷/水冷_22.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 665,
+    "md5": "b837a111f61311d60bd826d4ace8b035"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_23.jpg",
+    "source": "hardware_images/水冷/水冷_23.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 666,
+    "md5": "a3761352392f0c9e4f92e6c66b82b3b6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_25.jpg",
+    "source": "hardware_images/水冷/水冷_25.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 668,
+    "md5": "41069e5d3a953c024d28d8afa980b631"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_29.jpg",
+    "source": "hardware_images/水冷/水冷_29.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 672,
+    "md5": "4a8c9acbbfe0f8b105bb96c00ba3cb52"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_30.jpg",
+    "source": "hardware_images/水冷/水冷_30.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 674,
+    "md5": "1c70ee713a6a57739830f394f37c52bc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_32.jpg",
+    "source": "hardware_images/水冷/水冷_32.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 676,
+    "md5": "1200aaa8e1cc10b806e0ecfd4a54fcaf"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_34.jpg",
+    "source": "hardware_images/水冷/水冷_34.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 678,
+    "md5": "6a229c0ea27abd44ad0df7c940c56276"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_36.jpg",
+    "source": "hardware_images/水冷/水冷_36.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 680,
+    "md5": "4d3abb381a75db8c2907dd6a981b9de3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_37.jpg",
+    "source": "hardware_images/水冷/水冷_37.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 681,
+    "md5": "64da9bab3578bd9b5de66476640d4f4f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_38.jpg",
+    "source": "hardware_images/水冷/水冷_38.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 682,
+    "md5": "22266863852c55997b5d01b7ce221e0b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_39.jpg",
+    "source": "hardware_images/水冷/水冷_39.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 683,
+    "md5": "83e6918160b9f7f0e33db6c3cc60eab6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_42.jpg",
+    "source": "hardware_images/水冷/水冷_42.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 687,
+    "md5": "6d323b14739b3a33a70a9495e0b670ee"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_44.jpg",
+    "source": "hardware_images/水冷/水冷_44.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 689,
+    "md5": "c0ca089f40356795cfe743ff33b5cf2b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_45.jpg",
+    "source": "hardware_images/水冷/水冷_45.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 690,
+    "md5": "87847307b4416ca3bf8beaac458822e5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_46.jpg",
+    "source": "hardware_images/水冷/水冷_46.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 691,
+    "md5": "f40bcdfff61ab21c4ccd247f370268a8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_48.jpg",
+    "source": "hardware_images/水冷/水冷_48.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 693,
+    "md5": "e084b19ad6706a1afe6045dfe92499f3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_49.jpg",
+    "source": "hardware_images/水冷/水冷_49.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 694,
+    "md5": "9d74f4713dbbedd32a99819bd055eaad"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_5.jpg",
+    "source": "hardware_images/水冷/水冷_5.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 695,
+    "md5": "b1260ab0afb5b6640daf022c9e661d9a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_50.jpg",
+    "source": "hardware_images/水冷/水冷_50.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 696,
+    "md5": "0b7c0cc3da128bb770aa7efc6cff8016"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_51.jpg",
+    "source": "hardware_images/水冷/水冷_51.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 697,
+    "md5": "81239f6e1b4cf4d6c4bbb0ecf0ef8b5f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_53.jpg",
+    "source": "hardware_images/水冷/水冷_53.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 699,
+    "md5": "f73156af2d5da71aac6d4fe49ee1f58c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_55.jpg",
+    "source": "hardware_images/水冷/水冷_55.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 701,
+    "md5": "d1678a6888ef7405b9fd9485b080f392"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_56.jpg",
+    "source": "hardware_images/水冷/水冷_56.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 702,
+    "md5": "a6363e76262f6ce4e3f34db431908ea1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_58.jpg",
+    "source": "hardware_images/水冷/水冷_58.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 704,
+    "md5": "70bfee123e89fdc17de7308d9a6d91ed"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_59.jpg",
+    "source": "hardware_images/水冷/水冷_59.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 705,
+    "md5": "03c4720b94c180e806cb3b4c842cc030"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_6.jpg",
+    "source": "hardware_images/水冷/水冷_6.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 706,
+    "md5": "72f84efa1c3df1dc68695d20b0dbcd47"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_61.jpg",
+    "source": "hardware_images/水冷/水冷_61.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 708,
+    "md5": "72783f02478cf4f93ca5d07eda7e2bf0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_63.jpg",
+    "source": "hardware_images/水冷/水冷_63.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 710,
+    "md5": "6fdf2368cc2f101dea0d77e80323c978"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_64.jpg",
+    "source": "hardware_images/水冷/水冷_64.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 711,
+    "md5": "dc53d2af50f857bd256d8cd3b240448d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_65.jpg",
+    "source": "hardware_images/水冷/水冷_65.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 712,
+    "md5": "ede9b61330125a19781432690d03eda8"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_68.jpg",
+    "source": "hardware_images/水冷/水冷_68.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 715,
+    "md5": "1efb55e729bf82a50684b0c7b99dbc4d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_7.jpg",
+    "source": "hardware_images/水冷/水冷_7.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 717,
+    "md5": "0dbf7e76606626992de81e11694f6ad1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_73.jpg",
+    "source": "hardware_images/水冷/水冷_73.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 721,
+    "md5": "f279278f6c1376c0bf9a8dbd1921f469"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_77.jpg",
+    "source": "hardware_images/水冷/水冷_77.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 725,
+    "md5": "8cc5bdd50a5d3f286009a9013bcbb69c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_78.jpg",
+    "source": "hardware_images/水冷/水冷_78.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 726,
+    "md5": "1598089ec818140df65e18738715680d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_79.jpg",
+    "source": "hardware_images/水冷/水冷_79.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 727,
+    "md5": "3e4f0d7576a737016619122a307af599"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_80.jpg",
+    "source": "hardware_images/水冷/水冷_80.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 729,
+    "md5": "e9f8e04651c3fa9c13058dd1a057c759"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_83.jpg",
+    "source": "hardware_images/水冷/水冷_83.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 732,
+    "md5": "6249978d05b9d2c2c6528a43c92204dc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_84.jpg",
+    "source": "hardware_images/水冷/水冷_84.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 733,
+    "md5": "e22dc3c55c5cb90b23689253eb7cefd7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_85.jpg",
+    "source": "hardware_images/水冷/水冷_85.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 734,
+    "md5": "91f1ead40d368e57d2036a6f020eba63"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_86.jpg",
+    "source": "hardware_images/水冷/水冷_86.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 735,
+    "md5": "192eae5a052ccacd1a16a2086fefb4d5"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_87.jpg",
+    "source": "hardware_images/水冷/水冷_87.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 736,
+    "md5": "46ec89cdeaec87f8431e2c742fdb8614"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_88.jpg",
+    "source": "hardware_images/水冷/水冷_88.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 737,
+    "md5": "a2c11a5e173a7b3380913a2dee0eb2da"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_89.jpg",
+    "source": "hardware_images/水冷/水冷_89.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 738,
+    "md5": "dd0539310b55741a5a5f68febad67256"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_9.jpg",
+    "source": "hardware_images/水冷/水冷_9.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 739,
+    "md5": "34f03c0915da5fa4732824127e092a92"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_92.jpg",
+    "source": "hardware_images/水冷/水冷_92.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 742,
+    "md5": "5a873f59a708c9e85b10dc3f0b9905d1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_94.jpg",
+    "source": "hardware_images/水冷/水冷_94.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 744,
+    "md5": "ebc614ee11371d05e3d44442309da1a3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_97.jpg",
+    "source": "hardware_images/水冷/水冷_97.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 747,
+    "md5": "bc7f409eeb76cfc57a80c3dfbddee025"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/水冷/水冷_99.jpg",
+    "source": "hardware_images/水冷/水冷_99.jpg",
+    "class": "水冷",
+    "split": "train",
+    "group": 749,
+    "md5": "b2438a52cdcaed78124af1fc2d927882"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/CPU_109.jpg",
+    "source": "hardware_images/CPU/CPU_109.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 11,
+    "md5": "23970f5e3a15dfc3e26ea9a7326296f9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/CPU_89.jpg",
+    "source": "hardware_images/CPU/CPU_89.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 198,
+    "md5": "a9630391dc88d9fe28f8886f60f336cb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/内存条_4.jpg",
+    "source": "hardware_images/内存条/内存条_4.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 504,
+    "md5": "cbe942625ded8e450ca52bc1855a096d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/水冷_160.jpg",
+    "source": "hardware_images/水冷/水冷_160.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 638,
+    "md5": "6ca6e2e6d94762089226b7bb05afffdd"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_1.jpg",
+    "source": "hardware_images/风冷/风冷_1.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 750,
+    "md5": "39c1c01ce9f63d3619c2754ebedd656a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_10.jpg",
+    "source": "hardware_images/风冷/风冷_10.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 751,
+    "md5": "ee91b6d0ef4c36866bfbbc5756bb3c6e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_100.jpg",
+    "source": "hardware_images/风冷/风冷_100.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 752,
+    "md5": "11e2ef287ef7868ce13dd18b07454bbb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_101.jpg",
+    "source": "hardware_images/风冷/风冷_101.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 753,
+    "md5": "8d96a6e2f5e20f7036ee1ae91db6913e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_102.jpg",
+    "source": "hardware_images/风冷/风冷_102.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 754,
+    "md5": "9f409ad942c882f450ddbfc444be0028"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_11.jpg",
+    "source": "hardware_images/风冷/风冷_11.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 762,
+    "md5": "d1e220c3c8a0a6ce84c9dca2717b51ae"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_110.jpg",
+    "source": "hardware_images/风冷/风冷_110.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 763,
+    "md5": "3b0d325b5937b2fcd0fcdd63ab831a4f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_113.jpg",
+    "source": "hardware_images/风冷/风冷_113.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 766,
+    "md5": "d7d21e3be7351850d661672ca930f4f2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_115.jpg",
+    "source": "hardware_images/风冷/风冷_115.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 768,
+    "md5": "84509239751a55598fdeaa9985b16316"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_129.jpg",
+    "source": "hardware_images/风冷/风冷_129.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 783,
+    "md5": "213108bd1962c294df8c571fc2c4e46b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_13.jpg",
+    "source": "hardware_images/风冷/风冷_13.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 784,
+    "md5": "d1e384b2e8fe2bbe6e57d4ac71a8c873"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_133.jpg",
+    "source": "hardware_images/风冷/风冷_133.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 788,
+    "md5": "3c73ad9f528ed98481ed35e4453122bd"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_134.jpg",
+    "source": "hardware_images/风冷/风冷_134.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 789,
+    "md5": "0ab7d48354d98c6ebd3dd0c3be0c801b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_137.jpg",
+    "source": "hardware_images/风冷/风冷_137.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 792,
+    "md5": "5dd2d98f572675f6e56d6ee1346cd54d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_139.jpg",
+    "source": "hardware_images/风冷/风冷_139.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 794,
+    "md5": "fa8d7665a6bf7685983de773f181dbeb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_140.jpg",
+    "source": "hardware_images/风冷/风冷_140.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 796,
+    "md5": "c1a48a91d5a68e9b2a1a05107f3deab4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_142.jpg",
+    "source": "hardware_images/风冷/风冷_142.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 798,
+    "md5": "8a2e70d26c19f828c0f83033dcf97963"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_144.jpg",
+    "source": "hardware_images/风冷/风冷_144.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 800,
+    "md5": "1a5dc24032a8d91c4845a44d6659a793"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_148.jpg",
+    "source": "hardware_images/风冷/风冷_148.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 804,
+    "md5": "634fd0f1e7b348f25a4054b701902272"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_15.jpg",
+    "source": "hardware_images/风冷/风冷_15.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 806,
+    "md5": "38efffd0eeab4b430795db5523d91b34"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_152.jpg",
+    "source": "hardware_images/风冷/风冷_152.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 809,
+    "md5": "bf1fdd48fb5ca1dd2605016426372e17"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_16.jpg",
+    "source": "hardware_images/风冷/风冷_16.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 817,
+    "md5": "6eef7c8aa76949b492d105362c9838b1"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_162.jpg",
+    "source": "hardware_images/风冷/风冷_162.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 820,
+    "md5": "3ec18cb780c92bed394c50b08bdfd9d0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_163.jpg",
+    "source": "hardware_images/风冷/风冷_163.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 821,
+    "md5": "f7026d56b86e3d5e053559a6363d5932"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_164.jpg",
+    "source": "hardware_images/风冷/风冷_164.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 822,
+    "md5": "706d05fb9aa3785a1d6ab5f0c7dcc9c7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_165.jpg",
+    "source": "hardware_images/风冷/风冷_165.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 823,
+    "md5": "7eb856a47507964be8ddcaeb7f0fb544"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_166.jpg",
+    "source": "hardware_images/风冷/风冷_166.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 824,
+    "md5": "e85805af3e31ba2b8509d0fe1cd1d542"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_167.jpg",
+    "source": "hardware_images/风冷/风冷_167.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 825,
+    "md5": "b21f0ea69c3b3e69d06948d1b6a5b952"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_168.jpg",
+    "source": "hardware_images/风冷/风冷_168.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 826,
+    "md5": "4e9e6cf3d48fc6668246684ab70fed89"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_17.jpg",
+    "source": "hardware_images/风冷/风冷_17.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 828,
+    "md5": "91185195b4539729f0c2b19c21a4bce9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_174.jpg",
+    "source": "hardware_images/风冷/风冷_174.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 833,
+    "md5": "cd95aa98e3abd128152297631dd279d3"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_176.jpg",
+    "source": "hardware_images/风冷/风冷_176.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 835,
+    "md5": "d479f7c40efb20590593f366416bd589"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_179.jpg",
+    "source": "hardware_images/风冷/风冷_179.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 838,
+    "md5": "a6b7f725297fec117f3736e84ca87058"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_20.jpg",
+    "source": "hardware_images/风冷/风冷_20.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 843,
+    "md5": "cfeeb7c6945832e78c692d865940e8b2"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_21.jpg",
+    "source": "hardware_images/风冷/风冷_21.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 844,
+    "md5": "ac0fc29a09eb21ef014ae27c84b38d7d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_22.jpg",
+    "source": "hardware_images/风冷/风冷_22.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 845,
+    "md5": "9e23ce9fb656237442654a0a506ae8fa"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_23.jpg",
+    "source": "hardware_images/风冷/风冷_23.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 846,
+    "md5": "ced654d8955dc746abf7e3fc3cb2863e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_26.jpg",
+    "source": "hardware_images/风冷/风冷_26.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 849,
+    "md5": "92aa5fcb2b990dee215ff7a7979e1651"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_27.jpg",
+    "source": "hardware_images/风冷/风冷_27.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 850,
+    "md5": "5393049d1d15253b00970f33bac7c48b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_29.jpg",
+    "source": "hardware_images/风冷/风冷_29.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 852,
+    "md5": "3b9bba45153ef57f99d33adc63539919"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_3.jpg",
+    "source": "hardware_images/风冷/风冷_3.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 853,
+    "md5": "b3e58253b683873c1fc975002107b8d6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_30.jpg",
+    "source": "hardware_images/风冷/风冷_30.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 854,
+    "md5": "9868f4075874d38bb8686da39793dd3c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_31.jpg",
+    "source": "hardware_images/风冷/风冷_31.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 855,
+    "md5": "369d41198c91c0c9da396cc3d1c77d7f"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_33.jpg",
+    "source": "hardware_images/风冷/风冷_33.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 857,
+    "md5": "6fe551a73c27d04bb5201ad81054cd60"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_35.jpg",
+    "source": "hardware_images/风冷/风冷_35.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 859,
+    "md5": "a6a1a3592697735b7bde40ce91fbdf01"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_36.jpg",
+    "source": "hardware_images/风冷/风冷_36.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 860,
+    "md5": "60bb0d753c2ee9207a407d0a47bbfe4e"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_37.jpg",
+    "source": "hardware_images/风冷/风冷_37.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 861,
+    "md5": "dee1e03f4132b88bb5ab0248fe69b8ab"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_38.jpg",
+    "source": "hardware_images/风冷/风冷_38.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 862,
+    "md5": "b666cedb38737280a674a57fcede37fb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_39.jpg",
+    "source": "hardware_images/风冷/风冷_39.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 863,
+    "md5": "857e767ebb092800e44736368b18a814"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_40.jpg",
+    "source": "hardware_images/风冷/风冷_40.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 865,
+    "md5": "88394bd585faca974a14a9b0bf5faacb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_42.jpg",
+    "source": "hardware_images/风冷/风冷_42.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 867,
+    "md5": "e3bd8a2e9602af269c4eba3e22a2a8cc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_43.jpg",
+    "source": "hardware_images/风冷/风冷_43.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 868,
+    "md5": "e320ff1c35948da2ceda1a19438d0c4b"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_45.jpg",
+    "source": "hardware_images/风冷/风冷_45.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 870,
+    "md5": "46a070f75446c42e5cb0e33f086504e4"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_47.jpg",
+    "source": "hardware_images/风冷/风冷_47.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 872,
+    "md5": "d066bdb04a4296ae477ec525e3cef73c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_48.jpg",
+    "source": "hardware_images/风冷/风冷_48.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 873,
+    "md5": "4445037079de156c546efa3d8b1d291a"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_50.jpg",
+    "source": "hardware_images/风冷/风冷_50.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 876,
+    "md5": "e81d97c1a2c4cffc24f14d94c24fbadc"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_51.jpg",
+    "source": "hardware_images/风冷/风冷_51.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 877,
+    "md5": "3060d6ccf580e8370aa0c1b8ce05987c"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_52.jpg",
+    "source": "hardware_images/风冷/风冷_52.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 878,
+    "md5": "666e745771bdda28d01d0aaf7fe548f7"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_54.jpg",
+    "source": "hardware_images/风冷/风冷_54.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 880,
+    "md5": "55f595a21bec772c0c2478bbd81b1b14"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_57.jpg",
+    "source": "hardware_images/风冷/风冷_57.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 883,
+    "md5": "525b65f7a9e90c0690b490710555a5aa"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_58.jpg",
+    "source": "hardware_images/风冷/风冷_58.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 884,
+    "md5": "6784976263e99f72b76859896ff54789"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_59.jpg",
+    "source": "hardware_images/风冷/风冷_59.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 885,
+    "md5": "bfb55b12bbce2d83e48ead6b28720101"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_6.jpg",
+    "source": "hardware_images/风冷/风冷_6.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 886,
+    "md5": "ad33613a1aa635a45c2ffee82fb63058"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_60.jpg",
+    "source": "hardware_images/风冷/风冷_60.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 887,
+    "md5": "5191265da044720906beeb636adc23ad"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_61.jpg",
+    "source": "hardware_images/风冷/风冷_61.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 888,
+    "md5": "02e9b92be44ef02e14a5a58ebb4c53da"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_63.jpg",
+    "source": "hardware_images/风冷/风冷_63.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 890,
+    "md5": "349e8de4a391b1400fdabf729ba1e16d"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_65.jpg",
+    "source": "hardware_images/风冷/风冷_65.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 892,
+    "md5": "ea024448bb9a70aaac139edce057c5de"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_66.jpg",
+    "source": "hardware_images/风冷/风冷_66.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 893,
+    "md5": "2b89b0731ce4d71d5d5e2d83cf75f313"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_68.jpg",
+    "source": "hardware_images/风冷/风冷_68.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 895,
+    "md5": "e92fea16e4cee7a8da5be82094e3f1b0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_7.jpg",
+    "source": "hardware_images/风冷/风冷_7.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 897,
+    "md5": "e6ff043a6dffb399fb40e87d4e61e4c0"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_71.jpg",
+    "source": "hardware_images/风冷/风冷_71.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 899,
+    "md5": "2ae632b673219cc75931687f74419306"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_74.jpg",
+    "source": "hardware_images/风冷/风冷_74.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 902,
+    "md5": "66a4455c42d427a1ea8aa53fc85c4293"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_75.jpg",
+    "source": "hardware_images/风冷/风冷_75.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 903,
+    "md5": "bb8a879646d17d879a7feed1d1472c97"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_76.jpg",
+    "source": "hardware_images/风冷/风冷_76.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 904,
+    "md5": "b140c33fa22de2c35236b09aa7095499"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_8.jpg",
+    "source": "hardware_images/风冷/风冷_8.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 908,
+    "md5": "5b6ff27fa0baadbc993ac3c3007992c9"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_81.jpg",
+    "source": "hardware_images/风冷/风冷_81.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 910,
+    "md5": "8181df1c330f961e615427b81c4481d6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_82.jpg",
+    "source": "hardware_images/风冷/风冷_82.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 911,
+    "md5": "76c5d07f1f7c9638fbcb1795d4e7b0d6"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_83.jpg",
+    "source": "hardware_images/风冷/风冷_83.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 912,
+    "md5": "b7a6de542f799a198e2dbc98eac37c76"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_87.jpg",
+    "source": "hardware_images/风冷/风冷_87.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 916,
+    "md5": "da85643a0f50b733cfd1a33d88b80466"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_88.jpg",
+    "source": "hardware_images/风冷/风冷_88.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 917,
+    "md5": "1ee4eda7aed486f8149fe96e68ffa016"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_89.jpg",
+    "source": "hardware_images/风冷/风冷_89.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 918,
+    "md5": "54d08382415bbe6517680cfe2cd2e868"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_9.jpg",
+    "source": "hardware_images/风冷/风冷_9.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 919,
+    "md5": "805ab2412f37972e186a59826a821a66"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_90.jpg",
+    "source": "hardware_images/风冷/风冷_90.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 920,
+    "md5": "790712062d0a796f917e37bfb11a54eb"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_93.jpg",
+    "source": "hardware_images/风冷/风冷_93.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 923,
+    "md5": "c4d6135c03e34db50eab02fe64dbfc64"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_95.jpg",
+    "source": "hardware_images/风冷/风冷_95.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 925,
+    "md5": "da4fa94e0154eda9c1a0a65ad0cf4666"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_96.jpg",
+    "source": "hardware_images/风冷/风冷_96.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 926,
+    "md5": "87d9b4fa7ec98167068982b57586ca76"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_98.jpg",
+    "source": "hardware_images/风冷/风冷_98.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 928,
+    "md5": "9f7b06e8a24a4ccf1aabb15a921f9527"
+  },
+  {
+    "path": "./hardware_images_split_v2/train/风冷/风冷_99.jpg",
+    "source": "hardware_images/风冷/风冷_99.jpg",
+    "class": "风冷",
+    "split": "train",
+    "group": 929,
+    "md5": "f93f9dfb450108b4e25588f9ce1a5c93"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_1.jpg",
+    "source": "hardware_images/CPU/CPU_1.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 0,
+    "md5": "644e7ce6f10eebaf8f1454197f481712"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_142.jpg",
+    "source": "hardware_images/CPU/CPU_142.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 48,
+    "md5": "0b2e8556e5d337c4aa30c9a21e8d69ed"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_148.jpg",
+    "source": "hardware_images/CPU/CPU_148.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 54,
+    "md5": "8bed93637df9a521c9331a8e95bfc584"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_150.jpg",
+    "source": "hardware_images/CPU/CPU_150.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 57,
+    "md5": "9d2b9c95dd45856aca811807e26ff98a"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_174.jpg",
+    "source": "hardware_images/CPU/CPU_174.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 83,
+    "md5": "cbdfe0b938e373cc085e8c95e7edbf53"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_20.jpg",
+    "source": "hardware_images/CPU/CPU_20.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 12,
+    "md5": "aa6394f03da2945697e08d711293a2b9"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_208.jpg",
+    "source": "hardware_images/CPU/CPU_208.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 121,
+    "md5": "718105d9289884948e673246cce9cb83"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_34.jpg",
+    "source": "hardware_images/CPU/CPU_34.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 24,
+    "md5": "dd04ff82778d468c3d83fdbbeaea70b1"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_36.jpg",
+    "source": "hardware_images/CPU/CPU_36.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 26,
+    "md5": "1e9c055ef972684112423ab883b5b4b2"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_62.jpg",
+    "source": "hardware_images/CPU/CPU_62.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 169,
+    "md5": "aa0ae29fbd3459d9052ffea696b1c0c1"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_78.jpg",
+    "source": "hardware_images/CPU/CPU_78.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 186,
+    "md5": "1da4bfbf1eeca729bdc4b5652328da22"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/CPU/CPU_93.jpg",
+    "source": "hardware_images/CPU/CPU_93.jpg",
+    "class": "CPU",
+    "split": "val",
+    "group": 203,
+    "md5": "dc41e3d6bbe65505d1155f7ef535c42d"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_127.jpg",
+    "source": "hardware_images/GPU/GPU_127.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 241,
+    "md5": "229458d8407e67bef95e71f22c513613"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_143.jpg",
+    "source": "hardware_images/GPU/GPU_143.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 259,
+    "md5": "76a2043c334dc044e4c6dc1fb2397397"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_153.jpg",
+    "source": "hardware_images/GPU/GPU_153.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 270,
+    "md5": "fc2b59a1e27d89946840824c3a520c6b"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_156.jpg",
+    "source": "hardware_images/GPU/GPU_156.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 273,
+    "md5": "5f72db681682f540e9641d077b5aff0a"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_161.jpg",
+    "source": "hardware_images/GPU/GPU_161.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 279,
+    "md5": "3d967055f34ec10d97bafcb483aa3bf4"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_166.jpg",
+    "source": "hardware_images/GPU/GPU_166.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 284,
+    "md5": "fb8cad93f0cac281f70b4ec82d4d3f85"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_172.jpg",
+    "source": "hardware_images/GPU/GPU_172.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 291,
+    "md5": "c93d0ac76c9b3bd7e8d47fd841b728a7"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_23.jpg",
+    "source": "hardware_images/GPU/GPU_23.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 306,
+    "md5": "e1c810f4add40bebeafceeca30ad6967"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_59.jpg",
+    "source": "hardware_images/GPU/GPU_59.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 345,
+    "md5": "02a9fae8fcaa150e4579708d5613e6f9"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_60.jpg",
+    "source": "hardware_images/GPU/GPU_60.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 347,
+    "md5": "e9c92b1344e3a20c25322da0436dfb7c"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_62.jpg",
+    "source": "hardware_images/GPU/GPU_62.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 349,
+    "md5": "f9d0df216e20b0ac09220b503bb2ab59"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_68.jpg",
+    "source": "hardware_images/GPU/GPU_68.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 355,
+    "md5": "5a34acb13118f13ab1db2d96cfe6602e"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_7.jpg",
+    "source": "hardware_images/GPU/GPU_7.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 357,
+    "md5": "2c976d195a5f1be5d7cc4e12a4cc9ac2"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_81.jpg",
+    "source": "hardware_images/GPU/GPU_81.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 370,
+    "md5": "0bc22e2075ee3a270be1546ec605b3ab"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/GPU/GPU_88.jpg",
+    "source": "hardware_images/GPU/GPU_88.jpg",
+    "class": "GPU",
+    "split": "val",
+    "group": 377,
+    "md5": "9c0b6056afcc97715a057cb2800e45bc"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_119.jpg",
+    "source": "hardware_images/内存条/内存条_119.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 412,
+    "md5": "e3de0158bbd36c5710d7c4622d988de2"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_133.jpg",
+    "source": "hardware_images/内存条/内存条_133.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 428,
+    "md5": "5ed92174fa6d992ca3a572a885faa9b4"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_148.jpg",
+    "source": "hardware_images/内存条/内存条_148.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 444,
+    "md5": "e9e85584ecf69f40165f90c8dab73210"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_149.jpg",
+    "source": "hardware_images/内存条/内存条_149.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 445,
+    "md5": "400c349434987b708129d30cbc3f6a8d"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_165.jpg",
+    "source": "hardware_images/内存条/内存条_165.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 463,
+    "md5": "2cee96e5eac097090c19594596f8ad55"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_172.jpg",
+    "source": "hardware_images/内存条/内存条_172.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 471,
+    "md5": "d5d83a7c92a94bd381123426179c8b35"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_22.jpg",
+    "source": "hardware_images/内存条/内存条_22.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 485,
+    "md5": "210e5536f7e625ee19fa407eb772af70"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_25.jpg",
+    "source": "hardware_images/内存条/内存条_25.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 488,
+    "md5": "f1477ae2e600d5cef8c42fa9ca5498ed"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_27.jpg",
+    "source": "hardware_images/内存条/内存条_27.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 490,
+    "md5": "85e11b5785b9f88a5585f9dcc28c735d"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_38.jpg",
+    "source": "hardware_images/内存条/内存条_38.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 502,
+    "md5": "008a3aa895fbd3429ef06894987e5ccc"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_65.jpg",
+    "source": "hardware_images/内存条/内存条_65.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 532,
+    "md5": "337cefe0aa86880d0737f96e158a520d"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_77.jpg",
+    "source": "hardware_images/内存条/内存条_77.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 545,
+    "md5": "96ac05cd1127fcf38cfd3344dca05c20"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_89.jpg",
+    "source": "hardware_images/内存条/内存条_89.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 558,
+    "md5": "03b528760482091cc95438baea0a3aee"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_9.jpg",
+    "source": "hardware_images/内存条/内存条_9.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 559,
+    "md5": "11a269e0ae05fc01ad68dcd5a6aab98f"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/内存条/内存条_91.jpg",
+    "source": "hardware_images/内存条/内存条_91.jpg",
+    "class": "内存条",
+    "split": "val",
+    "group": 561,
+    "md5": "fda69a8e3189849c5594ebd36ac2487d"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_103.jpg",
+    "source": "hardware_images/水冷/水冷_103.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 575,
+    "md5": "0c96359bcdd50c055ffb91bf738a3e9e"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_105.jpg",
+    "source": "hardware_images/水冷/水冷_105.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 577,
+    "md5": "dd5fe29e828fea7f7f37625c9d9b9a35"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_107.jpg",
+    "source": "hardware_images/水冷/水冷_107.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 579,
+    "md5": "ecf97d39827c13c826c2fda19d06b950"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_108.jpg",
+    "source": "hardware_images/水冷/水冷_108.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 580,
+    "md5": "bb937a10dfd83ac70ce78701cd44cccc"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_135.jpg",
+    "source": "hardware_images/水冷/水冷_135.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 610,
+    "md5": "96bbebf724893376e1e7d1050a74877f"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_156.jpg",
+    "source": "hardware_images/水冷/水冷_156.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 633,
+    "md5": "2b66dd2bfb47a5387bc7ac502e421812"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_167.jpg",
+    "source": "hardware_images/水冷/水冷_167.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 645,
+    "md5": "8b9ef4db39cb5537c56c28aadb9d4f81"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_171.jpg",
+    "source": "hardware_images/水冷/水冷_171.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 650,
+    "md5": "07535bbb0dc3f59af7ed729bc58f4e90"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_31.jpg",
+    "source": "hardware_images/水冷/水冷_31.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 675,
+    "md5": "13a35ecd0f5fc660e395efae43a6e134"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_47.jpg",
+    "source": "hardware_images/水冷/水冷_47.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 692,
+    "md5": "10abbc9b62f4d90637c450426684e519"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_57.jpg",
+    "source": "hardware_images/水冷/水冷_57.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 703,
+    "md5": "3db6401044c8e35334304e95120ad58f"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_66.jpg",
+    "source": "hardware_images/水冷/水冷_66.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 713,
+    "md5": "41b7c0fbd4541cc5b8dad5e5c2791e9c"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_70.jpg",
+    "source": "hardware_images/水冷/水冷_70.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 718,
+    "md5": "ae8d28d30449e010d5d1fbb4d025b60c"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_72.jpg",
+    "source": "hardware_images/水冷/水冷_72.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 720,
+    "md5": "a68d768684817663f92efd19609e8f6d"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_74.jpg",
+    "source": "hardware_images/水冷/水冷_74.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 722,
+    "md5": "8ea695f6140319d626be62bc52717dad"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/水冷/水冷_98.jpg",
+    "source": "hardware_images/水冷/水冷_98.jpg",
+    "class": "水冷",
+    "split": "val",
+    "group": 748,
+    "md5": "a7df0f1a7b21239f99fa6f2761b033d2"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_119.jpg",
+    "source": "hardware_images/风冷/风冷_119.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 772,
+    "md5": "76b5442e688830f771855e2233d43c41"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_120.jpg",
+    "source": "hardware_images/风冷/风冷_120.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 774,
+    "md5": "17c188b98f0d0dd562190fcc69a9e0e7"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_126.jpg",
+    "source": "hardware_images/风冷/风冷_126.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 780,
+    "md5": "634a48d921c1cdacf5a81ae0d98507fd"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_14.jpg",
+    "source": "hardware_images/风冷/风冷_14.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 795,
+    "md5": "7d4611ca3d46523f7b27b7768db39d58"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_161.jpg",
+    "source": "hardware_images/风冷/风冷_161.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 819,
+    "md5": "2ba9b3f5ce43b5d621274f6d06515de8"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_173.jpg",
+    "source": "hardware_images/风冷/风冷_173.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 832,
+    "md5": "c265ec0e38b41ebec7d55f2d9a84e284"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_46.jpg",
+    "source": "hardware_images/风冷/风冷_46.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 871,
+    "md5": "8db82c4945ceda512dda0e988a982c83"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_49.jpg",
+    "source": "hardware_images/风冷/风冷_49.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 874,
+    "md5": "c35499750f338bc6ee9fb944d60bce11"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_69.jpg",
+    "source": "hardware_images/风冷/风冷_69.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 896,
+    "md5": "03fcf1bd05392e2c04f8a8c16de81dbc"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_72.jpg",
+    "source": "hardware_images/风冷/风冷_72.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 900,
+    "md5": "00ce8378a784949c48be2df23bdc0d81"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_77.jpg",
+    "source": "hardware_images/风冷/风冷_77.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 905,
+    "md5": "334cf2bff1439aac25851d1c6d94c677"
+  },
+  {
+    "path": "./hardware_images_split_v2/val/风冷/风冷_85.jpg",
+    "source": "hardware_images/风冷/风冷_85.jpg",
+    "class": "风冷",
+    "split": "val",
+    "group": 914,
+    "md5": "8424f0954a88b99e5afc5c892723a628"
+  }
+]
