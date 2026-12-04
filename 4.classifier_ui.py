@@ -13,12 +13,13 @@
     python 4.classifier_ui.py
 """
 
+import json
 import os
 import queue
 import threading
 import time
 import tkinter as tk
-from tkinter import filedialog, messagebox
+from tkinter import filedialog, messagebox, ttk
 
 import cv2
 import numpy as np
@@ -29,24 +30,57 @@ from PIL import Image, ImageTk
 from hw_common import Preprocess, build_student_by_arch, load_image
 
 MODEL_PATH = './models/hardware_classification_model.pth'
+REGISTRY_PATH = './models/model_registry.json'
 FALLBACK_CLASSES = ['CPU', 'GPU', '内存条', '水冷', '风冷']
 
 DISPLAY_W, DISPLAY_H = 640, 360
 CAMERA_W, CAMERA_H = 640, 360
 
 
-def load_model():
-    """加载模型；模型缺失时只警告，界面仍可运行
+def available_models():
+    """读取模型注册表，返回可选模型（文件存在且已启用）。
+
+    注册表由 Web 端「模型管理」维护；没有注册表时退化为原部署模型，
+    保持旧使用方式完全不变。
+    """
+    entries = []
+    if os.path.exists(REGISTRY_PATH):
+        try:
+            with open(REGISTRY_PATH, 'r', encoding='utf-8-sig') as fh:
+                data = json.load(fh)
+            deployed = data.get('deployed_key')
+            for item in data.get('models', []):
+                path = item.get('path') or ''
+                if not os.path.isabs(path):
+                    path = os.path.join('.', path)
+                if not item.get('enabled', True) or not os.path.exists(path):
+                    continue
+                entries.append({
+                    'key': item.get('key'),
+                    'name': item.get('name') or item.get('key'),
+                    'path': path,
+                    'deployed': item.get('key') == deployed,
+                })
+        except Exception as exc:
+            print(f'读取模型注册表失败（回退默认模型）：{exc}')
+    if not entries:
+        entries = [{'key': 'deployed', 'name': '部署模型', 'path': MODEL_PATH,
+                    'deployed': True}]
+    return entries
+
+
+def load_model(path=MODEL_PATH):
+    """加载指定 checkpoint；模型缺失时只警告，界面仍可运行
 
     checkpoint 里有 img_size / preprocess 元信息，界面按训练时的尺寸和预处理走，
     不再硬编码 128（兼容旧 checkpoint：没有这些字段时按 128 + Resize 挤压处理）。
     """
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-    if not os.path.exists(MODEL_PATH):
+    if not os.path.exists(path):
         return None, device, FALLBACK_CLASSES, Preprocess(128, 'squash')
 
     try:
-        checkpoint = torch.load(MODEL_PATH, map_location=device,
+        checkpoint = torch.load(path, map_location=device,
                                 weights_only=False)   # 本地训练产物，含类别名等元信息
         class_names = checkpoint.get('class_names', FALLBACK_CLASSES)
         pre = Preprocess.from_checkpoint(checkpoint)
@@ -56,7 +90,7 @@ def load_model():
         model.load_state_dict(checkpoint['model_state_dict'])
         model.to(device)
         model.eval()
-        print(f"模型结构：{arch}")
+        print(f"模型结构：{arch} | 文件：{path}")
         return model, device, class_names, pre
     except Exception as e:
         print(f"模型加载失败：{e}")
@@ -85,18 +119,22 @@ class HardwareRecognizerApp:
     def __init__(self, root):
         self.root = root
         self.root.title('电脑硬件图像识别系统')
-        self.root.geometry('740x650')
+        self.root.geometry('740x700')
         self.root.resizable(False, False)
 
-        self.model, self.device, self.class_names, self.pre = load_model()
+        self.model_entries = available_models()
+        self.model_entry = next((item for item in self.model_entries
+                                 if item.get('deployed')), self.model_entries[0])
+        self.model, self.device, self.class_names, self.pre = load_model(
+            self.model_entry['path'])
         if self.model is None:
             messagebox.showwarning('提示',
-                                   f'未找到模型文件：{MODEL_PATH}\n'
+                                   f'未找到模型文件：{self.model_entry["path"]}\n'
                                    '界面仍可打开，但无法进行识别。\n'
                                    '请先运行 python 7.train_teacher.py 与 8.distill_student.py')
         else:
-            print(f"模型加载成功，类别：{self.class_names}，输入尺寸：{self.pre.img_size}px，"
-                  f"预处理：{self.pre.mode}")
+            print(f"模型加载成功：{self.model_entry['name']}，类别：{self.class_names}，"
+                  f"输入尺寸：{self.pre.img_size}px，预处理：{self.pre.mode}")
 
         # 预处理与训练 / 评估脚本共用同一套定义（hw_common.build_eval_transform）
         self.transform = self.pre.transform
@@ -120,6 +158,20 @@ class HardwareRecognizerApp:
         title = tk.Label(self.root, text='电脑硬件图像识别系统',
                          font=('Microsoft YaHei', 20, 'bold'))
         title.pack(pady=12)
+
+        # 模型选择（新增）：读取 Web 端「模型管理」维护的注册表
+        model_frame = tk.Frame(self.root)
+        model_frame.pack(pady=(0, 6))
+        tk.Label(model_frame, text='识别模型：',
+                 font=('Microsoft YaHei', 11)).pack(side=tk.LEFT)
+        self.model_combo = ttk.Combobox(
+            model_frame, state='readonly', width=46,
+            values=[self._entry_label(item) for item in self.model_entries])
+        self.model_combo.current(self.model_entries.index(self.model_entry))
+        self.model_combo.pack(side=tk.LEFT, padx=6)
+        self.model_combo.bind('<<ComboboxSelected>>', self.on_model_selected)
+        tk.Button(model_frame, text='重载模型列表', command=self.reload_model,
+                  font=('Microsoft YaHei', 10)).pack(side=tk.LEFT, padx=4)
 
         self.image_frame = tk.Frame(self.root, width=DISPLAY_W, height=DISPLAY_H,
                                     bg='#f0f0f0', relief=tk.GROOVE, borderwidth=2)
@@ -166,6 +218,43 @@ class HardwareRecognizerApp:
         self.status_label.pack(side=tk.BOTTOM, pady=4)
 
         self.root.protocol('WM_DELETE_WINDOW', self.on_close)
+
+    def _entry_label(self, entry):
+        return f"{entry['name']}（{entry['key']}）"
+
+    def on_model_selected(self, event=None):
+        index = self.model_combo.current()
+        if index < 0:
+            return
+        self._switch_model(self.model_entries[index])
+
+    def _switch_model(self, entry):
+        model, device, class_names, pre = load_model(entry['path'])
+        if model is None:
+            messagebox.showerror(
+                '模型加载失败',
+                f'无法加载模型文件：\n{entry["path"]}\n\n'
+                '请确认文件存在且与当前模型架构匹配。')
+            self.model_combo.current(self.model_entries.index(self.model_entry))
+            return
+        self.model_entry = entry
+        self.model, self.device = model, device
+        self.class_names, self.pre = class_names, pre
+        self.transform = pre.transform
+        self.status_label.config(
+            text=f"已切换模型：{entry['name']} · {pre.img_size}px · {pre.mode}")
+        print(f"已切换模型：{entry['name']}（{entry['key']}）"
+              f" | 输入 {pre.img_size}px | 预处理 {pre.mode}")
+
+    def reload_model(self):
+        current_key = self.model_entry['key']
+        self.model_entries = available_models()
+        self.model_combo['values'] = [self._entry_label(item)
+                                      for item in self.model_entries]
+        index = next((i for i, item in enumerate(self.model_entries)
+                      if item['key'] == current_key), 0)
+        self.model_combo.current(index)
+        self._switch_model(self.model_entries[index])
 
     def _show_pil_image(self, image):
         """在显示区展示 PIL 图片（必须持有 PhotoImage 引用）"""

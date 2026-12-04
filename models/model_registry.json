@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "deployed_key": "student_kd_mnv3",
+  "updated_at": "2026-12-04 16:25:12",
+  "models": [
+    {
+      "key": "student_kd_mnv3",
+      "name": "蒸馏模型 · MobileNetV3（原部署）",
+      "label": "DEPLOYED · KD-MobileNetV3",
+      "family": "distill",
+      "arch": "mobilenet_v3_small",
+      "img_size": 224,
+      "path": "models/hardware_classification_model.pth",
+      "note": "原项目部署模型：知识蒸馏 MobileNetV3-Small（224px）",
+      "built_in": true,
+      "enabled": true
+    },
+    {
+      "key": "student_basic_cnn",
+      "name": "基础卷积神经网络",
+      "label": "BASIC CNN · HardwareCNN",
+      "family": "basic_cnn",
+      "arch": "hardware_cnn",
+      "img_size": 128,
+      "path": "models/student_basic_cnn.pth",
+      "note": "4 层卷积 + 2 层全连接的轻量 CNN，从零训练（128px）",
+      "built_in": true,
+      "enabled": true
+    },
+    {
+      "key": "student_distill_mnv3",
+      "name": "蒸馏模型",
+      "label": "DISTILLED · MobileNetV3",
+      "family": "distill",
+      "arch": "mobilenet_v3_small",
+      "img_size": 224,
+      "path": "models/student_distill_mnv3.pth",
+      "note": "ResNet18 教师蒸馏到 MobileNetV3-Small（224px）",
+      "built_in": true,
+      "enabled": true
+    },
+    {
+      "key": "alexnet_hardware",
+      "name": "AlexNet",
+      "label": "ALEXNET · HW-CLASSIFIER",
+      "family": "alexnet",
+      "arch": "alexnet",
+      "img_size": 224,
+      "path": "models/alexnet_hardware.pth",
+      "note": "按实验指导书结构，在自爬取硬件数据集上训练（224px）",
+      "built_in": true,
+      "enabled": true
+    },
+    {
+      "key": "student_ce_mnv3",
+      "name": "MobileNetV3 · 无蒸馏对照",
+      "label": "CE-MobileNetV3",
+      "family": "distill",
+      "arch": "mobilenet_v3_small",
+      "img_size": 224,
+      "path": "models/student_ce_mnv3.pth",
+      "note": "无蒸馏对照组（224px）",
+      "built_in": true,
+      "enabled": true
+    },
+    {
+      "key": "teacher_resnet18",
+      "name": "教师模型 · ResNet18",
+      "label": "TEACHER · ResNet18",
+      "family": "teacher",
+      "arch": "resnet18",
+      "img_size": 224,
+      "path": "models/teacher_resnet18.pth",
+      "note": "知识蒸馏教师模型（224px）",
+      "built_in": true,
+      "enabled": true
+    },
+    {
+      "key": "student_ce128",
+      "name": "原架构 CNN · 128px 对照",
+      "label": "CE-HardwareCNN · 128px",
+      "family": "basic_cnn",
+      "arch": "hardware_cnn",
+      "img_size": 128,
+      "path": "models/student_ce128.pth",
+      "note": "原架构无蒸馏对照（128px）",
+      "built_in": true,
+      "enabled": true
+    }
+  ]
+}

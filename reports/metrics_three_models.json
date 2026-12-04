@@ -1,0 +1,289 @@
+{
+  "test_dir": "./hardware_images_split_v2\\test",
+  "generated_at": "2026-12-04 16:24:44",
+  "scope": "新增三模型（基础 CNN / 蒸馏 / AlexNet）",
+  "results": [
+    {
+      "name": "基础卷积神经网络（HardwareCNN·128px）",
+      "key": "student_basic_cnn",
+      "path": "./models/student_basic_cnn.pth",
+      "arch": "HardwareCNN",
+      "img_size": 128,
+      "params": 2339525,
+      "latency_ms": 1.52,
+      "accuracy": 0.5764,
+      "macro_f1": 0.574,
+      "ece": 0.1038,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.5,
+          "recall": 0.3871,
+          "f1": 0.4364,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.6667,
+          "recall": 0.7742,
+          "f1": 0.7164,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.4483,
+          "recall": 0.4062,
+          "f1": 0.4262,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.6333,
+          "recall": 0.76,
+          "f1": 0.6909,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          1,
+          5,
+          3,
+          1
+        ],
+        [
+          5,
+          12,
+          5,
+          8,
+          1
+        ],
+        [
+          1,
+          1,
+          24,
+          3,
+          2
+        ],
+        [
+          3,
+          7,
+          2,
+          13,
+          7
+        ],
+        [
+          1,
+          3,
+          0,
+          2,
+          19
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    },
+    {
+      "name": "蒸馏模型（KD·MobileNetV3·224px）",
+      "key": "student_distill_mnv3",
+      "path": "./models/student_distill_mnv3.pth",
+      "arch": "mobilenet_v3_small",
+      "img_size": 224,
+      "params": 1522981,
+      "latency_ms": 6.11,
+      "accuracy": 0.875,
+      "macro_f1": 0.8764,
+      "ece": 0.1389,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.92,
+          "recall": 0.92,
+          "f1": 0.92,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.8125,
+          "recall": 0.8387,
+          "f1": 0.8254,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.9062,
+          "recall": 0.9355,
+          "f1": 0.9206,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.92,
+          "recall": 0.7188,
+          "f1": 0.807,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.8333,
+          "recall": 1.0,
+          "f1": 0.9091,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          26,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          29,
+          0,
+          2
+        ],
+        [
+          0,
+          6,
+          0,
+          23,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          25
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    },
+    {
+      "name": "AlexNet（自爬取数据集·224px）",
+      "key": "alexnet_hardware",
+      "path": "./models/alexnet_hardware.pth",
+      "arch": "alexnet",
+      "img_size": 224,
+      "params": 58302181,
+      "latency_ms": 6.97,
+      "accuracy": 0.5903,
+      "macro_f1": 0.5937,
+      "ece": 0.1063,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.5,
+          "recall": 0.6,
+          "f1": 0.5455,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.5,
+          "recall": 0.4839,
+          "f1": 0.4918,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.7407,
+          "recall": 0.6452,
+          "f1": 0.6897,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.5517,
+          "recall": 0.5,
+          "f1": 0.5246,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.6786,
+          "recall": 0.76,
+          "f1": 0.717,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          15,
+          1,
+          3,
+          5,
+          1
+        ],
+        [
+          6,
+          15,
+          4,
+          4,
+          2
+        ],
+        [
+          4,
+          4,
+          20,
+          2,
+          1
+        ],
+        [
+          4,
+          7,
+          0,
+          16,
+          5
+        ],
+        [
+          1,
+          3,
+          0,
+          2,
+          19
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    }
+  ]
+}

@@ -146,13 +146,13 @@ export async function apiBlob(path, params) {
   return response.blob()
 }
 
-export async function postFrame(blob, mode = 'detect') {
+export async function postFrame(blob, mode = 'detect', modelKey = '') {
   const token = getToken()
   const headers = { 'Content-Type': blob.type || 'image/jpeg' }
   if (token) headers.Authorization = `Bearer ${token}`
   let response
   try {
-    response = await fetch(buildUrl('/predict/frame', { mode }), {
+    response = await fetch(buildUrl('/predict/frame', { mode, model_key: modelKey }), {
       method: 'POST',
       headers,
       body: blob,

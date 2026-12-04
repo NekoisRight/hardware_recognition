@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+web/frontend/node_modules/
+web/frontend/dist/
+
+# 运行时数据与密钥（不要提交）
+web/backend/data/
+.env
+
+# 超过 GitHub 100MB 单文件限制的模型权重
+# 建议改用 GitHub Release 或 Git LFS 单独存放
+models/alexnet_hardware.pth
+
+# 系统文件
+Thumbs.db
+.DS_Store

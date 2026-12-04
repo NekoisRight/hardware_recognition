@@ -9,8 +9,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from . import config, db, quiz as quiz_service, samples
-from .routers import admin, auth, camera, knowledge, predict, quiz as quiz_router
+from . import config, db, model_registry as mr, quiz as quiz_service, samples
+from .routers import admin, auth, camera, knowledge, models as models_router, predict, quiz as quiz_router
 
 logging.basicConfig(level=logging.INFO,
                     format='%(asctime)s | %(levelname)-7s | %(name)s | %(message)s')
@@ -59,7 +59,7 @@ app.add_middleware(
 app.mount(config.MEDIA_PREFIX, StaticFiles(directory=str(config.MEDIA_DIR)),
           name='media')
 
-for router in (auth.router, predict.router, knowledge.router,
+for router in (auth.router, predict.router, models_router.router, knowledge.router,
                quiz_router.router, camera.router, admin.router):
     app.include_router(router, prefix=config.API_PREFIX)
 
@@ -84,6 +84,8 @@ def health():
         'engine': f'ENGINE v{config.APP_VERSION}',
         'model_file': config.MODEL_PATH.name,
         'model_exists': config.MODEL_PATH.exists(),
+        'deployed_key': mr.deployed_key(),
+        'models_total': len(mr.public_list()),
         'test_split': str(config.TEST_SPLIT_DIR.relative_to(config.ROOT_DIR)),
         'accounts': [{'username': u['username'], 'role': u['role']} for u in config.SEED_USERS],
     }

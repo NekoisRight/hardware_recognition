@@ -407,6 +407,63 @@ def build_student(num_classes: int, img_size: int = 128) -> HardwareCNN:
     return HardwareCNN(num_classes=num_classes, img_size=img_size)
 
 
+class AlexNetHW(nn.Module):
+    """AlexNet 卷积神经网络（按实验指导书 3.2 节结构实现）
+
+    结构（5 个卷积层 + 3 个全连接层，深度 8 层）：
+        Conv1: 96 个 11x11 卷积核，步长 4 + ReLU + BN + MaxPool(3x3, 2)
+        Conv2: 256 个 5x5 卷积核，步长 1 + ReLU + BN + MaxPool(3x3, 2)
+        Conv3: 384 个 3x3 卷积核，步长 1 + ReLU
+        Conv4: 384 个 3x3 卷积核，步长 1 + ReLU
+        Conv5: 256 个 3x3 卷积核，步长 1 + ReLU + MaxPool(3x3, 2)
+        Fc6: 4096 + Dropout    Fc7: 4096 + Dropout    Fc8: num_classes
+
+    说明：指导书以 Keras 描述；本项目统一使用 PyTorch，这里按同一结构
+    逐层等价实现，并加入 AdaptiveAvgPool(6x6) 以兼容 128 / 224 / 227 输入。
+    """
+
+    def __init__(self, num_classes: int = 5, dropout: float = 0.5):
+        super().__init__()
+        self.features = nn.Sequential(
+            nn.Conv2d(3, 96, kernel_size=11, stride=4, padding=2, bias=False),
+            nn.ReLU(inplace=True),
+            nn.BatchNorm2d(96),
+            nn.MaxPool2d(kernel_size=3, stride=2),
+            nn.Conv2d(96, 256, kernel_size=5, stride=1, padding=2, bias=False),
+            nn.ReLU(inplace=True),
+            nn.BatchNorm2d(256),
+            nn.MaxPool2d(kernel_size=3, stride=2),
+            nn.Conv2d(256, 384, kernel_size=3, stride=1, padding=1),
+            nn.ReLU(inplace=True),
+            nn.Conv2d(384, 384, kernel_size=3, stride=1, padding=1),
+            nn.ReLU(inplace=True),
+            nn.Conv2d(384, 256, kernel_size=3, stride=1, padding=1),
+            nn.ReLU(inplace=True),
+            nn.MaxPool2d(kernel_size=3, stride=2),
+        )
+        self.avgpool = nn.AdaptiveAvgPool2d((6, 6))
+        self.classifier = nn.Sequential(
+            nn.Dropout(p=dropout),
+            nn.Linear(256 * 6 * 6, 4096),
+            nn.ReLU(inplace=True),
+            nn.Dropout(p=dropout),
+            nn.Linear(4096, 4096),
+            nn.ReLU(inplace=True),
+            nn.Dropout(p=dropout),
+            nn.Linear(4096, num_classes),
+        )
+
+    def forward(self, x):
+        x = self.features(x)
+        x = self.avgpool(x)
+        x = torch.flatten(x, 1)
+        return self.classifier(x)
+
+
+def build_alexnet(num_classes: int, dropout: float = 0.5) -> AlexNetHW:
+    return AlexNetHW(num_classes=num_classes, dropout=dropout)
+
+
 PRETRAINED_DIR = './models/pretrained'
 RESNET18_FILE = 'resnet18-f37072fd.pth'
 MOBILENET_FILE = 'mobilenet_v3_small-047dcff4.pth'
@@ -415,6 +472,7 @@ MOBILENET_FILE = 'mobilenet_v3_small-047dcff4.pth'
 STUDENT_ARCHS = {
     'hardware_cnn': '原项目轻量 CNN（2.34M 参数，从零训练）',
     'mobilenet_v3_small': 'MobileNetV3-Small（预训练，2.54M 参数）',
+    'alexnet': 'AlexNet（58.3M 参数，按实验指导书结构）',
 }
 
 
@@ -478,6 +536,8 @@ def build_student_by_arch(arch: str, num_classes: int, img_size: int = 128,
         return build_student(num_classes, img_size)
     if arch == 'mobilenet_v3_small':
         return build_mobilenet_student(num_classes, pretrained)
+    if arch in ('alexnet', 'AlexNet'):
+        return build_alexnet(num_classes)
     raise ValueError(f'未知的学生架构：{arch}')
 
 

@@ -98,6 +98,7 @@ const adminNav = [
   { to: '/admin/overview', label: '[ 数据概览 ]' },
   { to: '/admin/users', label: '[ 用户管理 ]' },
   { to: '/admin/scores', label: '[ 成绩记录 ]' },
+  { to: '/admin/models', label: '[ 模型管理 ]' },
   { to: '/detect', label: '[ 返回前端 ]' },
 ]
 

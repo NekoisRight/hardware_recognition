@@ -9,14 +9,14 @@
             与<em>目标检测</em>实验台
           </h1>
           <p class="hero-lede">
-            把一张硬件照片送入部署模型，读取类别、置信度与区域提议框；切换 OCR / 轮廓分割观察不同视觉管线，
-            或让四个 checkpoint 对同一张图投票。所有数字都来自真实推理，不做演示性伪造。
+            把一张硬件照片送入所选模型，读取类别、置信度与区域提议框；切换 OCR / 轮廓分割观察不同视觉管线，
+            或让多个 checkpoint 对同一张图投票。所有数字都来自真实推理，不做演示性伪造。
           </p>
           <div class="hero-meta">
-            <span><span class="crosshair"></span> MODEL {{ modelInfo?.model?.name || 'KD-MobileNetV3' }}</span>
-            <span>INPUT {{ modelInfo?.model?.img_size || 224 }}PX</span>
-            <span>TEST ACC {{ modelInfo?.model?.accuracy != null ? pct(modelInfo.model.accuracy) : '87.50%' }}</span>
-            <span>LATENCY {{ modelInfo?.model?.latency_ms ?? '4.3' }}MS</span>
+            <span><span class="crosshair"></span> MODEL {{ activeModelMeta?.name || 'KD-MobileNetV3' }}</span>
+            <span>INPUT {{ activeModelMeta?.img_size || 224 }}PX</span>
+            <span>TEST ACC {{ activeModelMeta?.accuracy != null ? pct(activeModelMeta.accuracy) : '87.50%' }}</span>
+            <span>LATENCY {{ activeModelMeta?.latency_ms ?? '4.3' }}MS</span>
           </div>
         </div>
 
@@ -243,7 +243,7 @@
                 </div>
                 <div class="frame-meta__row">
                   <span>MODEL INPUT</span>
-                  <b>{{ modelInfo?.model?.img_size || 224 }} × {{ modelInfo?.model?.img_size || 224 }}</b>
+                  <b>{{ activeModelMeta?.img_size || 224 }} × {{ activeModelMeta?.img_size || 224 }}</b>
                 </div>
                 <div class="frame-meta__row">
                   <span>SOURCE</span><b>{{ sourceLabel }}</b>
@@ -270,6 +270,27 @@
             <span class="panel-head__index">02</span>
             <span>PARAMETERS · OUTPUT</span>
             <span class="panel-head__meta"><span>CONF-FILTER</span><span>RAW JSON</span></span>
+          </div>
+
+          <div class="control-block">
+            <div class="control-title">
+              <span>识别模型 / MODEL SELECT</span>
+              <b>{{ activeModelMeta?.arch || '—' }}</b>
+            </div>
+            <select
+              v-model="selectedModelKey"
+              class="select"
+              :disabled="!modelOptions.length"
+              @change="onModelChange"
+            >
+              <option v-for="row in modelOptions" :key="row.key" :value="row.key">
+                {{ row.name }} · {{ row.img_size }}px ·
+                {{ row.metrics?.accuracy != null ? pct(row.metrics.accuracy, 2) : '未评估' }}
+              </option>
+            </select>
+            <div class="label" style="margin-top: 8px; line-height: 1.7">
+              {{ activeModelMeta?.note || '当前部署模型；模型管理与部署切换见后台「模型管理」' }}
+            </div>
           </div>
 
           <div class="control-block">
@@ -354,7 +375,7 @@
                 <span>CLASS <b>{{ result.primary.class }}</b></span>
                 <span>INFER <b>{{ result.inference_ms?.toFixed(1) }} ms</b></span>
                 <span>TOTAL <b>{{ result.latency_ms?.toFixed(1) }} ms</b></span>
-                <span>ECE <b>0.139</b></span>
+                <span>ECE <b>{{ activeModelMeta?.ece != null ? Number(activeModelMeta.ece).toFixed(3) : '—' }}</b></span>
               </div>
             </div>
           </div>
@@ -376,7 +397,7 @@
               </div>
               <div class="primary__foot">
                 <span class="stamp stamp--pass">CONSENSUS</span>
-                <span>4 CHECKPOINTS · REAL INFERENCE</span>
+                <span>{{ result.models?.length || 0 }} CHECKPOINTS · REAL INFERENCE</span>
                 <span>TOTAL <b>{{ result.latency_ms?.toFixed(1) }} ms</b></span>
               </div>
             </div>
@@ -512,6 +533,14 @@ const loading = ref(false)
 const error = ref('')
 const samples = ref([])
 const modelInfo = ref(null)
+const selectedModelKey = ref('')
+const modelOptions = computed(() => (modelInfo.value?.models || []).filter((row) => row.exists))
+const activeModelMeta = computed(
+  () =>
+    modelOptions.value.find((row) => row.key === selectedModelKey.value) ||
+    modelInfo.value?.model ||
+    null,
+)
 const knowledgeClasses = ref([])
 const activeSample = ref('')
 const source = ref('idle')
@@ -605,7 +634,7 @@ const liveLatencyText = computed(() =>
 )
 
 const specRows = computed(() => {
-  const model = modelInfo.value?.model
+  const model = activeModelMeta.value
   return [
     { label: 'SUPPORTED FORMAT', value: 'JPEG / PNG / WEBP / BMP' },
     { label: 'MAX RESOLUTION', value: '4096 PX (SIDE)' },
@@ -679,6 +708,7 @@ async function predictUpload(file) {
   const form = new FormData()
   form.append('file', file, file.name || 'upload.jpg')
   form.append('mode', mode.value)
+  form.append('model_key', selectedModelKey.value)
   await runRequest(() => api('/predict', { method: 'POST', body: form }), 'upload')
 }
 
@@ -700,7 +730,11 @@ async function runSample(row) {
     () =>
       api('/predict/sample', {
         method: 'POST',
-        body: { sample_id: row.id, mode: mode.value },
+        body: {
+          sample_id: row.id,
+          mode: mode.value,
+          model_key: selectedModelKey.value,
+        },
       }),
     'sample',
   )
@@ -758,6 +792,19 @@ async function setMode(next) {
     await predictUpload(uploadedFile.value)
   } else if (cameraActive.value) {
     toastOk(`摄像头下一帧将使用「${modeMeta.value.cn}」模式`)
+  }
+}
+
+async function onModelChange() {
+  const meta = activeModelMeta.value
+  pushLog(`MODEL → ${meta?.name || selectedModelKey.value} · ${meta?.arch || '—'} · ${meta?.img_size || '—'}px`)
+  if (activeSample.value) {
+    const row = samples.value.find((item) => item.id === activeSample.value)
+    if (row) await runSample(row)
+  } else if (uploadedFile.value) {
+    await predictUpload(uploadedFile.value)
+  } else if (cameraActive.value) {
+    toastOk(`摄像头下一帧将使用「${meta?.name || selectedModelKey.value}」模型`)
   }
 }
 
@@ -926,7 +973,7 @@ async function cameraTick() {
   if (!cameraMode.value) return
   try {
     const blob = await captureBlob()
-    const data = await postFrame(blob, mode.value)
+    const data = await postFrame(blob, mode.value, selectedModelKey.value)
     if (!cameraMode.value) return
     result.value = data
     liveFrames.value += 1
@@ -966,9 +1013,11 @@ async function loadMetadata() {
   if (info.status === 'fulfilled') {
     modelInfo.value = info.value
     const model = info.value?.model || {}
+    selectedModelKey.value = info.value?.deployed_key || model.key || ''
     pushLog(
       `ENGINE READY · ${model.name || 'KD-MobileNetV3-Small'} · ` +
-        `${model.img_size || 224}px · ${model.params_human || '1.52M'} · CPU`,
+        `${model.img_size || 224}px · ${model.params_human || '1.52M'} · CPU · ` +
+        `${(info.value?.models || []).length} MODELS`,
     )
   }
   if (sampleData.status === 'fulfilled') samples.value = sampleData.value.samples || []

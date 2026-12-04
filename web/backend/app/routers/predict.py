@@ -5,7 +5,7 @@ from typing import Optional
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
 
-from .. import config, db, knowledge, samples as samples_service, vision
+from .. import config, db, knowledge, model_registry as mr, samples as samples_service, vision
 from ..deps import get_current_user
 from ..schemas import SamplePredictRequest
 from ..utils import format_bytes
@@ -62,6 +62,9 @@ def model_info():
                                   if p.is_file()]) if folder.is_dir() else 0
     return {
         'model': meta,
+        'deployed_key': vision.registry.deployed_key(),
+        'models': mr.public_list(enabled_only=True),
+        'architectures': mr.ARCH_CHOICES,
         'classes': [
             {'name': name, 'label': config.CLASS_LABELS.get(name, name),
              'accent': config.CLASS_ACCENTS.get(name, '#18181B')}
@@ -79,7 +82,7 @@ def model_info():
         },
         'metrics_table': {
             spec['key']: vision.registry.metric_for(spec['key'])
-            for spec in config.COMPARE_MODELS
+            for spec in mr.specs()
         },
         'limits': {
             'supports': ['JPEG', 'PNG', 'WEBP', 'BMP'],
@@ -101,6 +104,7 @@ def list_samples():
 @router.post('/predict')
 async def predict_upload(file: UploadFile = File(...),
                          mode: str = Form('detect'),
+                         model_key: str = Form(''),
                          user=Depends(get_current_user)):
     mode = _check_mode(mode)
     raw = await _read_upload(file)
@@ -109,7 +113,10 @@ async def predict_upload(file: UploadFile = File(...),
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     try:
-        result = vision.predict(payload, mode=mode, source='upload')
+        result = vision.predict(payload, mode=mode, source='upload',
+                                model_key=model_key or None)
+    except KeyError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
     except FileNotFoundError as exc:
         raise HTTPException(status_code=503, detail=str(exc))
     except Exception as exc:
@@ -122,6 +129,7 @@ async def predict_upload(file: UploadFile = File(...),
 @router.post('/predict/frame')
 async def predict_frame(request: Request,
                         mode: str = Query('detect'),
+                        model_key: str = Query(''),
                         user=Depends(get_current_user)):
     mode = _check_mode(mode)
     raw = await request.body()
@@ -131,7 +139,10 @@ async def predict_frame(request: Request,
         raise HTTPException(status_code=413, detail='帧过大')
     try:
         payload = vision.read_image(raw, 'camera-frame.jpg')
-        result = vision.predict(payload, mode=mode, source='camera')
+        result = vision.predict(payload, mode=mode, source='camera',
+                                model_key=model_key or None)
+    except KeyError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     except Exception as exc:
@@ -152,7 +163,10 @@ def predict_sample(body: SamplePredictRequest, user=Depends(get_current_user)):
         raise HTTPException(status_code=404, detail='样本文件缺失，请重新生成样本')
     try:
         payload = vision.open_image_path(path)
-        result = vision.predict(payload, mode=mode, source='sample')
+        result = vision.predict(payload, mode=mode, source='sample',
+                                model_key=body.model_key or None)
+    except KeyError as exc:
+        raise HTTPException(status_code=400, detail=str(exc))
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     except Exception as exc:

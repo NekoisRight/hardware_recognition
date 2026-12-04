@@ -4,6 +4,69 @@
 
 当前部署模型：**MobileNetV3-Small + 知识蒸馏**，清洗后无泄漏测试集 **87.50%**，1.52M 参数，CPU 单张约 4.3 ms。
 
+## 三模型与模型管理（本次新增）
+
+在原有系统之上新增三个可训练、可评估、可切换的模型，并加入 Web 端「模型管理」：
+
+| 模型 | 架构 | 输入 | 训练脚本 | 产物 |
+|---|---|---|---|---|
+| 基础卷积神经网络 | HardwareCNN（4 卷积 + 2 全连接） | 128px | `8.distill_student.py --mode ce --arch hardware_cnn` | `models/student_basic_cnn.pth` |
+| 蒸馏模型 | ResNet18 教师 → MobileNetV3-Small 学生（KD） | 224px | `8.distill_student.py --mode kd --arch mobilenet_v3_small` | `models/student_distill_mnv3.pth` |
+| AlexNet | 5 卷积 + 3 全连接（按实验指导书结构，PyTorch 实现） | 224px | `10.train_alexnet.py` | `models/alexnet_hardware.pth` |
+
+> AlexNet 实验参考 `基于AlexNet的cifar100图片分类实验.docx`：Conv1 96@11×11/s4 + ReLU + BN + MaxPool、Conv2 256@5×5 + ReLU + BN + MaxPool、Conv3/4 384@3×3 + ReLU、Conv5 256@3×3 + ReLU + MaxPool、FC6/FC7 4096 + Dropout、FC8=类别数；模型训练在**自爬取硬件数据集**（`hardware_images/` → 清洗划分 `hardware_images_split_v2/`）上完成。
+
+### 训练与评估
+
+```powershell
+# 基础 CNN（128px，CE 对照模式，40 epochs）
+python 8.distill_student.py --mode ce --arch hardware_cnn --img-size 128 --epochs 40 --tag basic_cnn
+
+# 蒸馏模型（ResNet18 教师 -> MobileNetV3-Small 学生）
+python 8.distill_student.py --mode kd --arch mobilenet_v3_small --img-size 224 --epochs 30 --tag distill_mnv3
+
+# AlexNet（自爬取数据集，40 epochs；可用 --predict 图片路径做 Top-5 识别演示）
+python 10.train_alexnet.py --epochs 40
+python 10.train_alexnet.py --predict test/example.jpg
+
+# 三模型统一评估（同一清洗测试集 144 张）
+python 11.evaluate_three_models.py
+```
+
+本次实测结果（清洗后无泄漏测试集 144 张，CPU）：
+
+| 模型 | 准确率 | Macro F1 | ECE | 参数量 | 单张延迟 | 输入 |
+|---|---|---|---|---|---|---|
+| 基础卷积神经网络 | 57.64% | 57.40% | 0.104 | 2.34M | 1.6 ms | 128px |
+| 蒸馏模型（KD MobileNetV3） | 87.50% | 87.64% | 0.139 | 1.52M | 6.3 ms | 224px |
+| AlexNet（自爬取数据集） | 59.03% | 59.37% | 0.106 | 58.30M | 7.0 ms | 224px |
+| 教师 ResNet18（参照） | 85.42% | 86.06% | — | 11.18M | 11.3 ms | 224px |
+
+> 数据集仅 516 张训练图，AlexNet（58.3M 参数）从零训练容易过拟合，测试精度明显低于蒸馏模型属于小样本下的正常现象；蒸馏模型在相同数据上达到 87.50%，体现了教师知识迁移的效果。完整指标见 `reports/metrics_three_models.json`。
+
+### 模型管理（Web 后台）
+
+- 页面：后台管理控制台 → `[ 模型管理 ]`（`/admin/models`）
+- 能力：模型清单、部署切换、启用/停用、上传 `.pth/.pt`（自动校验架构与 5 类 class_names）、删除上传模型、重载注册表
+- 持久化：`models/model_registry.json`（首次启动自动生成；原部署模型仍为 `student_kd_mnv3`，默认行为不变）
+- 识别页新增模型下拉选择，请求携带 `model_key`；缺省使用当前部署模型
+- 模型对比模式自动纳入全部已启用模型（含新增三模型）
+
+接口（前缀 `/api`）：
+
+| 方法 | 路径 | 权限 | 说明 |
+|---|---|---|---|
+| GET | `/models` | 登录用户 | 模型清单 + 部署指针 + 架构选项 |
+| GET | `/models/{key}` | 登录用户 | 模型详情（每类指标 / 混淆矩阵 / checkpoint 元信息） |
+| POST | `/admin/models/{key}/deploy` | 管理员 | 切换部署模型 |
+| PATCH | `/admin/models/{key}` | 管理员 | 启用/停用、修改名称/备注 |
+| POST | `/admin/models/upload` | 管理员 | 上传 checkpoint 并校验登记 |
+| DELETE | `/admin/models/{key}` | 管理员 | 删除上传模型（内置/部署中不可删） |
+| POST | `/admin/models/reload` | 管理员 | 重载注册表与推理缓存 |
+
+验证：`python web/backend/model_smoke_test.py`（模型管理 27 项）与
+`python web/model_ui_check.py`（模型管理 / 模型选择 UI 22 项，需先启动后端与前端静态服务）。
+
 ## Web 版（前后端分离）
 
 - **系统名**：`OPTIC-ARCHIVE // 视觉识别评测终端`
@@ -29,7 +92,7 @@ python web\start_all.py --open      # 后端 :8000 + 前端 :5173
 
 ### Web 页面展示
 
-> 截图由真实 Chrome（headless + CDP）在本地运行的页面上生成：`web/ui_check.py`（38 项）与 `web/upload_check.py`（上传链路），全部 0 失败、0 控制台错误。
+> 截图由真实 Chrome（headless + CDP）在本地运行的页面上生成：`web/ui_check.py`（38 项）、`web/upload_check.py`（上传链路）与 `web/model_ui_check.py`（模型管理 / 模型选择 22 项），全部 0 失败、0 控制台错误。
 
 | 登录与角色分流 | 用户端 · 图像检测 |
 |---|---|
@@ -58,6 +121,10 @@ python web\start_all.py --open      # 后端 :8000 + 前端 :5173
 | 管理端 · 数据概览 | 管理端 · 用户管理 |
 |---|---|
 | ![后台数据概览](web/screenshots/02-admin-overview.png) | ![用户管理](web/screenshots/03-admin-users.png) |
+
+| 模型管理 · 注册表 | 识别页 · 模型切换 |
+|---|---|
+| ![模型管理](web/screenshots/17-admin-models.png) | ![模型选择](web/screenshots/18-user-model-select.png) |
 
 | 新建用户弹窗 | 管理端 · 成绩记录 |
 |---|---|
@@ -102,7 +169,9 @@ hardware_recognition/
 ├── 7.train_teacher.py      # ⑦ 教师 ResNet18 训练 / K 折 OOF 标签筛查
 ├── 8.distill_student.py    # ⑧ 学生训练：CE 对照 或 知识蒸馏（--mode ce|kd）
 ├── 9.evaluate.py           # ⑨ 统一评估：同一测试集重测全部模型 + 对比图
-├── hw_common.py            # 共享工具：数据 / 模型 / 预处理 / 指标 / 绘图
+├── 10.train_alexnet.py     # ⑩ AlexNet 实验：构建 / 训练 / Top-5 识别（参考 docx）
+├── 11.evaluate_three_models.py  # ⑪ 新增三模型统一评估（写入 metrics_three_models.json）
+├── hw_common.py            # 共享工具：数据 / 模型（含 AlexNet）/ 预处理 / 指标 / 绘图
 ├── requirements.txt
 ├── hardware_images/                # 原始 930 张（按类别分文件夹）
 ├── hardware_images_split/          # 旧 8:2 划分（186 张测试集，仅用于复现旧口径）
@@ -111,6 +180,9 @@ hardware_recognition/
 ├── models/
 │   ├── hardware_classification_model.pth   # ★ 界面默认读取（当前 = KD·MobileNetV3）
 │   ├── student_kd_mnv3.pth                 # 部署模型的副本（87.50%）
+│   ├── student_basic_cnn.pth               # ★ 新增：基础 CNN（128px，57.64%）
+│   ├── student_distill_mnv3.pth            # ★ 新增：蒸馏 MobileNetV3（224px，87.50%）
+│   ├── alexnet_hardware.pth                # ★ 新增：AlexNet（224px，59.03%）
 │   ├── student_ce_mnv3.pth                 # 无蒸馏对照（86.11%）
 │   ├── teacher_resnet18.pth                # 教师 ResNet18（85.42%）
 │   ├── student_ce128.pth / student_kd128.pth  # 原架构 CE/KD 对照（60.42% / 56.25%）
@@ -118,23 +190,28 @@ hardware_recognition/
 │   └── pretrained/                         # ImageNet 预训练权重（离线可用，无需联网）
 └── reports/                        # 审计、评估、图表、日志
     ├── metrics_comparison.json     # 全模型统一评估结果（唯一权威口径）
+    ├── metrics_three_models.json   # ★ 新增三模型统一评估（含每类指标 / 混淆矩阵）
     ├── comparison_table.md         # 上面结果的 Markdown 表格
+    ├── comparison_three_models.md  # ★ 新增三模型对比表
+    ├── model_comparison_three.png  # ★ 新增三模型准确率对比图
     ├── audit.json / clean_manifest.json
     └── figures/                    # 混淆矩阵、训练曲线、准确率-延迟散点
 
 web/                              # ★ 前后端分离 Web 版（FastAPI + Vue 3）
 ├── backend/
-│   ├── app/                        # 路由 / 模型服务 / 知识库 / 测试 / 管理
+│   ├── app/                        # 路由 / 模型服务 / 模型注册表 / 知识库 / 测试 / 管理
 │   ├── data/                       # SQLite / 密钥 / 样本与题目图片（可删除重建）
 │   ├── prepare_assets.py           # 样本图 / 类别缩略图
-│   ├── smoke_test.py               # 后端端到端测试（45 项）
+│   ├── smoke_test.py               # 后端端到端测试（47 项）
+│   ├── model_smoke_test.py         # ★ 模型管理 / 三模型识别测试（27 项）
 │   └── run.py                      # 单独启动 API（:8000）
 ├── frontend/                       # Vue 3 + Vite + Vue Router + Tailwind
 │   └── src/                        # views / components / lib / style.css
-├── screenshots/                    # 19 张 Web 页面截图 + report.json
+├── screenshots/                    # Web 页面截图 + report.json
 ├── start_all.py                    # 一键启动前后端（:8000 + :5173）
 ├── ui_check.py                     # 无头 Chrome UI 验证（38 项）
 ├── upload_check.py                 # 上传识别链路验证
+├── model_ui_check.py               # ★ 模型管理 / 模型选择 UI 验证（22 项）
 └── README.md                       # Web 版完整技术文档
 
 web_plan.md                       # Web 任务计划书与执行结果

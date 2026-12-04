@@ -5,7 +5,7 @@
 - **后端**：FastAPI + SQLite + PyTorch（复用 `hw_common.py` 与 `models/hardware_classification_model.pth`）
 - **前端**：Vue 3 + Vite + Vue Router + Tailwind CSS
 - **视觉**：古典测绘档案 × 硬朗终端粗野主义（Classical Archival & Technical Terminal Brutalism）
-- **内容**：图像检测（上传 / 摄像头）、OCR 候选区与轮廓分割、四模型对比、硬件知识库、硬件辨识段位测试、用户端与管理端分权
+- **内容**：图像检测（上传 / 摄像头）、OCR 候选区与轮廓分割、全模型对比、硬件知识库、硬件辨识段位测试、用户端与管理端分权、模型管理
 
 > 对应的任务计划、规范与偏差说明见项目根目录 [`web_goal.md`](../web_goal.md)、[`web_plan.md`](../web_plan.md)。
 
@@ -52,7 +52,7 @@
   - Top-5 类别概率条、RAW JSON 折叠框与一键复制；
   - **浏览器摄像头**实时抽帧识别（约 1 FPS），并可切换到**服务端摄像头**（OpenCV，无设备时返回可读错误）。
 - **OCR / 轮廓分割**：诚实标注“OCR 引擎未部署”，OCR 模式只输出文本行候选区域；轮廓分割输出多边形与面积占比。
-- **模型对比**：部署模型 / CE-MobileNetV3 / 教师 ResNet18 / CE-原架构四个 checkpoint 对同一张图真实推理，展示 Top-1、置信度、准确率、延迟和共识票数。
+- **模型对比**：对「模型管理」中启用的全部 checkpoint（默认 7 个：部署 KD-MobileNetV3、基础 CNN、蒸馏 MobileNetV3、AlexNet、CE-MobileNetV3、教师 ResNet18、CE-原架构）在同一张图上真实推理，展示 Top-1、置信度、准确率、延迟和共识票数。
 - **硬件知识科普**：置信率下方直接引用当前硬件摘要；独立知识库包含 5 类 × 4 条 = 20 条 wiki，支持类别切换与关键词检索。
 - **段位测试**：随机抽取 5 张图片（每类一张）四选一，交卷后显示分数、S/A/B/C/D 等级、随机极客评价、等级阶梯和逐题复盘；成绩写入个人记录。
 - **我的记录**：历史成绩、最佳段位、平均分、逐题明细。
@@ -204,14 +204,20 @@ python web\backend\prepare_assets.py
 | POST | `/auth/login` | 登录，返回 token、用户、角色跳转地址 |
 | GET | `/auth/me` | 当前用户 + 统计 |
 | POST | `/auth/password` | 修改自己的密码 |
-| GET | `/model/info` | 部署模型、类别、可对比模型、数据集与限制 |
+| GET | `/model/info` | 部署模型、模型清单、类别、数据集与限制 |
+| GET | `/models` / `/models/{key}` | 模型清单 / 模型详情（登录用户） |
 | GET | `/samples` | 3 个预设样本 |
 | GET | `/knowledge` / `/knowledge/{class}` | 知识库概览 / 分类详情 |
 | GET | `/knowledge/search?q=` | 关键词检索 |
 | POST | `/predict` | multipart 上传识别（`mode=detect/ocr/segment/compare`） |
 | POST | `/predict/frame` | 原始 JPEG 帧识别（摄像头） |
 | POST | `/predict/sample` | 预设样本识别 |
-| POST | `/predict/compare` | 上传图片做四模型对比 |
+| POST | `/predict/compare` | 上传图片做全模型对比 |
+| POST | `/admin/models/{key}/deploy` | 切换部署模型（管理员） |
+| PATCH | `/admin/models/{key}` | 启用/停用、修改名称/备注（管理员） |
+| POST | `/admin/models/upload` | 上传 checkpoint 并校验登记（管理员） |
+| DELETE | `/admin/models/{key}` | 删除上传模型（管理员；内置/部署中不可删） |
+| POST | `/admin/models/reload` | 重载注册表与推理缓存（管理员） |
 | GET | `/camera/status` / `/camera/frame` | 服务端摄像头状态 / JPEG 帧 |
 | POST | `/camera/open` / `/camera/close` | 开关服务端摄像头 |
 | GET | `/quiz/meta` | 等级阶梯与规则 |
@@ -243,15 +249,18 @@ python web\backend\prepare_assets.py
 - 界面显示的是**分类器真实 softmax 置信度**；ECE≈0.139，置信度整体偏乐观（平均高估约 14 个百分点），不要直接拿它做低置信拒识；
 - 识别框 = 分类器 + OpenCV 启发式区域提议，**不是训练过的检测头**；框内标签/置信度是对框内裁剪重新推理的真实结果；
 - OCR 模式**没有部署 OCR 引擎**，页面明确提示，只输出文本行候选区域；接入 tesseract / easyocr 后可扩展转录；
-- 模型对比的准确率来自 `reports/metrics_comparison.json`，同一 144 张测试集口径。
+- 模型对比的准确率来自 `reports/metrics_comparison.json` 与 `reports/metrics_three_models.json`，同一 144 张测试集口径。
 
 ---
 
 ## 7. 验证与自测
 
 ```powershell
-# 后端：登录、识别、知识库、测试、管理 CRUD、权限隔离、摄像头降级（45 项）
+# 后端：登录、识别、知识库、测试、管理 CRUD、权限隔离、摄像头降级（47 项）
 python web\backend\smoke_test.py
+
+# 模型管理：清单、三模型推理、对比、权限、部署切换、启停、上传校验、删除、重载（27 项）
+python web\backend\model_smoke_test.py
 
 # 前端：真实 Chrome（headless）走完登录 → 后台 → 识别 → 对比 → OCR → 分割
 #       → 滑块 → 测试全流程 → 记录 → 知识库检索 → 暗房主题 → 未登录守卫 → 移动端（38 项）
@@ -259,12 +268,17 @@ python web\ui_check.py
 
 # 上传链路：真实浏览器注入本地文件，验证预览 / 推理 / 文件名 / 识别框 / 表格 / RAW JSON
 python web\upload_check.py
+
+# 模型管理 / 模型选择：后台注册表页、上传弹窗、识别页下拉切换（22 项）
+python web\model_ui_check.py
 ```
 
 最近一次结果：
 
-- `smoke_test.py`：**45 通过 / 0 失败**
+- `smoke_test.py`：**47 通过 / 0 失败**
+- `model_smoke_test.py`：**27 通过 / 0 失败**
 - `ui_check.py`：**38 通过 / 0 失败 / 0 控制台错误**
+- `model_ui_check.py`：**22 通过 / 0 失败 / 0 控制台错误**
 - `upload_check.py`：**PASS**（`内存条_107.jpg` → 内存条 64.9%，识别框与表格在阈值下调后正常出现）
 - 截图与明细：`web/screenshots/`（含 `16-upload-check.png`），报告：`web/screenshots/report.json`
 

@@ -22,7 +22,7 @@ import numpy as np
 import torch
 from PIL import Image, ImageOps
 
-from . import config
+from . import config, model_registry as mr
 from .utils import clamp, format_bytes, utcnow_iso
 
 if str(config.ROOT_DIR) not in sys.path:
@@ -55,6 +55,9 @@ FALLBACK_METRICS = {
     'teacher_resnet18': {'accuracy': 0.8542, 'macro_f1': 0.861, 'latency_ms': 7.2},
     'student_ce128': {'accuracy': 0.6042, 'macro_f1': 0.609, 'latency_ms': 1.3},
     'student_kd128': {'accuracy': 0.5625, 'macro_f1': 0.554, 'latency_ms': 1.3},
+    'student_basic_cnn': {'accuracy': None, 'macro_f1': None, 'latency_ms': None},
+    'student_distill_mnv3': {'accuracy': None, 'macro_f1': None, 'latency_ms': None},
+    'alexnet_hardware': {'accuracy': None, 'macro_f1': None, 'latency_ms': None},
 }
 
 
@@ -111,18 +114,20 @@ def open_image_path(path) -> ImagePayload:
 
 # ---------------------------------------------------------------- 模型注册表
 class _Model:
-    def __init__(self, key: str, label: str, path: str, note: str,
-                 model, class_names: List[str], pre, ckpt: dict, params: int):
-        self.key = key
-        self.label = label
-        self.path = path
-        self.note = note
+    def __init__(self, spec: dict, model, class_names: List[str], pre, ckpt: dict,
+                 params: int):
+        self.key = spec['key']
+        self.label = spec.get('label') or spec['key']
+        self.name = spec.get('name') or self.label
+        self.family = spec.get('family') or 'custom'
+        self.note = spec.get('note') or ''
+        self.path = str(spec['path'])
         self.model = model
         self.class_names = class_names
         self.pre = pre
         self.ckpt = ckpt
         self.params = params
-        self.arch = ckpt.get('arch', 'HardwareCNN')
+        self.arch = ckpt.get('arch', spec.get('arch') or 'HardwareCNN')
         self.img_size = int(pre.img_size)
         self.preprocess = pre.to_dict()
 
@@ -139,10 +144,13 @@ class ModelRegistry:
     # --- 指标 ---
     @staticmethod
     def _read_metrics() -> dict:
-        try:
-            with open(config.METRICS_PATH, 'r', encoding='utf-8-sig') as fh:
-                data = json.load(fh)
-            out = {}
+        out = {}
+        for path in (config.METRICS_PATH, config.THREE_MODEL_METRICS_PATH):
+            try:
+                with open(path, 'r', encoding='utf-8-sig') as fh:
+                    data = json.load(fh)
+            except Exception:
+                continue
             for row in data.get('results', []):
                 out[row.get('key', '')] = {
                     'accuracy': row.get('accuracy'),
@@ -151,10 +159,12 @@ class ModelRegistry:
                     'latency_ms': row.get('latency_ms'),
                     'params': row.get('params'),
                     'img_size': row.get('img_size'),
+                    'test_size': row.get('test_size'),
                 }
-            return out
-        except Exception:
-            return {}
+        return out
+
+    def reload_metrics(self) -> None:
+        self._metrics = self._read_metrics()
 
     def metric_for(self, key: str) -> dict:
         base = dict(FALLBACK_METRICS.get(key, {}))
@@ -163,16 +173,16 @@ class ModelRegistry:
         return base
 
     # --- 加载 ---
-    def _load(self, key: str, label: str, path, note: str) -> _Model:
+    def _load(self, spec: dict) -> _Model:
         if _HW_IMPORT_ERROR is not None:
             raise RuntimeError(f'无法导入 hw_common：{_HW_IMPORT_ERROR}')
-        path = str(path)
+        path = str(spec['path'])
         if not os.path.exists(path):
             raise FileNotFoundError(f'模型文件不存在：{path}')
         ckpt = torch.load(path, map_location='cpu', weights_only=False)
         class_names = ckpt.get('class_names') or config.CLASS_NAMES
-        arch = ckpt.get('arch', 'HardwareCNN')
-        img_size = int(ckpt.get('img_size', 128))
+        arch = ckpt.get('arch', spec.get('arch') or 'HardwareCNN')
+        img_size = int(ckpt.get('img_size', spec.get('img_size') or 128))
         if arch == 'resnet18':
             model = hw.build_teacher(len(class_names), pretrained=False)
         else:
@@ -182,51 +192,59 @@ class ModelRegistry:
         model.to('cpu').eval()
         pre = hw.Preprocess.from_checkpoint(ckpt)
         n_params = int(sum(p.numel() for p in model.parameters()))
-        return _Model(key, label, path, note, model, class_names, pre, ckpt, n_params)
+        return _Model(spec, model, class_names, pre, ckpt, n_params)
 
     def get(self, key: str) -> _Model:
         with self._lock:
             cached = self._cache.get(key)
             if cached is not None:
                 return cached
-            spec = next((s for s in config.COMPARE_MODELS if s['key'] == key), None)
-            if spec is None:
-                raise KeyError(f'未知模型：{key}')
-            loaded = self._load(spec['key'], spec['label'], spec['path'], spec['note'])
+            spec = mr.get_spec(key)
+            loaded = self._load(spec)
             self._cache[key] = loaded
             return loaded
 
+    def model_for(self, key: Optional[str] = None) -> _Model:
+        """按 key 取模型；key 为空时用当前部署模型。"""
+        return self.get(key) if key else self.deployed()
+
+    def deployed_key(self) -> str:
+        key = mr.deployed_key()
+        try:
+            spec = mr.get_spec(key)
+        except KeyError:
+            key = 'student_kd_mnv3'
+            spec = mr.get_spec(key)
+        if not os.path.exists(str(spec['path'])):
+            # 部署文件被移除时回退到原部署模型，避免整个系统不可用
+            key = 'student_kd_mnv3'
+        return key
+
     def deployed(self) -> _Model:
-        return self.get('student_kd_mnv3')
+        return self.get(self.deployed_key())
 
     def available_specs(self) -> List[dict]:
         return [dict(s, exists=os.path.exists(str(s['path'])))
-                for s in config.COMPARE_MODELS]
+                for s in mr.specs()]
+
+    def enabled_specs(self) -> List[dict]:
+        return [dict(s, exists=os.path.exists(str(s['path'])))
+                for s in mr.specs(enabled_only=True)]
+
+    def clear_cache(self) -> None:
+        with self._lock:
+            self._cache.clear()
+        self.reload_metrics()
 
     # --- 元信息 ---
-    def deployed_meta(self) -> dict:
-        try:
-            m = self.deployed()
-        except Exception as exc:
-            return {
-                'key': 'student_kd_mnv3',
-                'name': 'KD·MobileNetV3-Small',
-                'arch': 'mobilenet_v3_small',
-                'img_size': 224,
-                'class_names': config.CLASS_NAMES,
-                'params': 0,
-                'params_human': 'n/a',
-                'accuracy': FALLBACK_METRICS['student_kd_mnv3']['accuracy'],
-                'latency_ms': FALLBACK_METRICS['student_kd_mnv3']['latency_ms'],
-                'device': 'cpu',
-                'status': 'unavailable',
-                'error': str(exc),
-                'file': config.MODEL_PATH.name,
-            }
+    def meta_for(self, m: _Model) -> dict:
         metric = self.metric_for(m.key)
         return {
             'key': m.key,
-            'name': 'KD·MobileNetV3-Small',
+            'name': m.name,
+            'label': m.label,
+            'family': m.family,
+            'note': m.note,
             'arch': m.arch,
             'img_size': m.img_size,
             'preprocess': m.preprocess,
@@ -242,7 +260,38 @@ class ModelRegistry:
             'status': 'ready',
             'file': os.path.basename(m.path),
             'framework': f'PyTorch {torch.__version__} / CPU',
+            'deployed': m.key == self.deployed_key(),
         }
+
+    def deployed_meta(self) -> dict:
+        key = self.deployed_key()
+        try:
+            m = self.get(key)
+        except Exception as exc:
+            spec = next((s for s in mr.specs() if s['key'] == key), None) or {}
+            metric = self.metric_for(key)
+            return {
+                'key': key,
+                'name': spec.get('name') or 'DELIVERED MODEL',
+                'label': spec.get('label') or key,
+                'family': spec.get('family') or 'custom',
+                'note': spec.get('note') or '',
+                'arch': spec.get('arch') or 'mobilenet_v3_small',
+                'img_size': spec.get('img_size') or 224,
+                'class_names': config.CLASS_NAMES,
+                'params': 0,
+                'params_human': 'n/a',
+                'accuracy': metric.get('accuracy'),
+                'macro_f1': metric.get('macro_f1'),
+                'ece': metric.get('ece'),
+                'latency_ms': metric.get('latency_ms'),
+                'device': 'cpu',
+                'status': 'unavailable',
+                'error': str(exc),
+                'file': os.path.basename(str(spec.get('path') or '')),
+                'deployed': True,
+            }
+        return self.meta_for(m)
 
     # --- 推理 ---
     def classify(self, model: _Model, image: Image.Image) -> Tuple[List[dict], float]:
@@ -375,9 +424,10 @@ def _base_payload(payload: ImagePayload, mode: str, source: str,
     }
 
 
-def predict_detect(payload: ImagePayload, source: str = 'upload') -> dict:
-    model = registry.deployed()
-    meta = registry.deployed_meta()
+def predict_detect(payload: ImagePayload, source: str = 'upload',
+                   model_key: Optional[str] = None) -> dict:
+    model = registry.model_for(model_key)
+    meta = registry.meta_for(model)
     total_started = time.perf_counter()
 
     distribution, full_latency = registry.classify(model, payload.image)
@@ -448,8 +498,9 @@ def predict_detect(payload: ImagePayload, source: str = 'upload') -> dict:
     return out
 
 
-def predict_segment(payload: ImagePayload, source: str = 'upload') -> dict:
-    model_meta = registry.deployed_meta()
+def predict_segment(payload: ImagePayload, source: str = 'upload',
+                    model_key: Optional[str] = None) -> dict:
+    model_meta = registry.meta_for(registry.model_for(model_key))
     started = time.perf_counter()
     regions = []
     if cv2 is not None:
@@ -518,8 +569,9 @@ def predict_segment(payload: ImagePayload, source: str = 'upload') -> dict:
     return out
 
 
-def predict_ocr(payload: ImagePayload, source: str = 'upload') -> dict:
-    model_meta = registry.deployed_meta()
+def predict_ocr(payload: ImagePayload, source: str = 'upload',
+                model_key: Optional[str] = None) -> dict:
+    model_meta = registry.meta_for(registry.model_for(model_key))
     started = time.perf_counter()
     regions = []
     if cv2 is not None:
@@ -592,14 +644,17 @@ def predict_ocr(payload: ImagePayload, source: str = 'upload') -> dict:
     return out
 
 
-def predict_compare(payload: ImagePayload, source: str = 'upload') -> dict:
+def predict_compare(payload: ImagePayload, source: str = 'upload',
+                    model_key: Optional[str] = None) -> dict:
     started_all = time.perf_counter()
+    deployment = registry.deployed_key()
     rows = []
-    for spec in config.COMPARE_MODELS:
+    for spec in registry.enabled_specs():
         if not os.path.exists(str(spec['path'])):
             rows.append({
-                'key': spec['key'], 'label': spec['label'], 'note': spec['note'],
-                'status': 'missing', 'error': 'checkpoint 不存在',
+                'key': spec['key'], 'label': spec['label'], 'name': spec.get('name'),
+                'note': spec.get('note', ''), 'status': 'missing',
+                'error': 'checkpoint 不存在',
             })
             continue
         try:
@@ -610,7 +665,9 @@ def predict_compare(payload: ImagePayload, source: str = 'upload') -> dict:
             rows.append({
                 'key': spec['key'],
                 'label': spec['label'],
-                'note': spec['note'],
+                'name': spec.get('name') or spec['label'],
+                'note': spec.get('note', ''),
+                'family': spec.get('family'),
                 'arch': model.arch,
                 'img_size': model.img_size,
                 'params': model.params,
@@ -623,12 +680,13 @@ def predict_compare(payload: ImagePayload, source: str = 'upload') -> dict:
                 'confidence_pct': top['confidence_pct'],
                 'latency_ms': latency,
                 'top3': distribution[:3],
+                'deployed': spec['key'] == deployment,
                 'status': 'MATCH' if top['prob'] >= 0.75 else 'REVIEW',
             })
         except Exception as exc:
             rows.append({
-                'key': spec['key'], 'label': spec['label'], 'note': spec['note'],
-                'status': 'error', 'error': str(exc),
+                'key': spec['key'], 'label': spec['label'], 'name': spec.get('name'),
+                'note': spec.get('note', ''), 'status': 'error', 'error': str(exc),
             })
     out = {
         'request_id': uuid.uuid4().hex[:12],
@@ -638,15 +696,16 @@ def predict_compare(payload: ImagePayload, source: str = 'upload') -> dict:
         'filename': payload.meta.get('filename'),
         'image': payload.meta,
         'models': rows,
-        'deployed_key': 'student_kd_mnv3',
+        'deployed_key': deployment,
         'consensus': _consensus(rows),
         'latency_ms': round((time.perf_counter() - started_all) * 1000, 2),
         'engine': f'ENGINE v{config.APP_VERSION}',
         'generated_at': utcnow_iso(),
         'threshold_default': 0.75,
         'notes': [
-            '同一张图依次通过 4 个 checkpoint，类别与置信度均为真实推理。',
-            '准确率取自 reports/metrics_comparison.json（清洗后无泄漏测试集 144 张）。',
+            f'同一张图依次通过 {len(rows)} 个已启用 checkpoint，类别与置信度均为真实推理。',
+            '准确率取自 reports/metrics_comparison.json 与 metrics_three_models.json'
+            '（清洗后无泄漏测试集 144 张）。',
         ],
     }
     return out
@@ -661,11 +720,12 @@ def _consensus(rows: List[dict]) -> dict:
     return {'class': top_class, 'agreement': count, 'total': len(votes)}
 
 
-def predict(payload: ImagePayload, mode: str = 'detect', source: str = 'upload') -> dict:
+def predict(payload: ImagePayload, mode: str = 'detect', source: str = 'upload',
+            model_key: Optional[str] = None) -> dict:
     if mode == 'segment':
-        return predict_segment(payload, source)
+        return predict_segment(payload, source, model_key)
     if mode == 'ocr':
-        return predict_ocr(payload, source)
+        return predict_ocr(payload, source, model_key)
     if mode == 'compare':
-        return predict_compare(payload, source)
-    return predict_detect(payload, source)
+        return predict_compare(payload, source, model_key)
+    return predict_detect(payload, source, model_key)

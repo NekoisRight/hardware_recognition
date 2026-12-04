@@ -64,6 +64,12 @@ const routes = [
         component: () => import('./views/admin/AdminScores.vue'),
         meta: { title: '成绩记录' },
       },
+      {
+        path: 'models',
+        name: 'admin-models',
+        component: () => import('./views/admin/ModelAdminView.vue'),
+        meta: { title: '模型管理' },
+      },
     ],
   },
   { path: '/:pathMatch(.*)*', redirect: '/detect' },

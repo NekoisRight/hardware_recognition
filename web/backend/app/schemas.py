@@ -33,6 +33,13 @@ class UserUpdate(BaseModel):
 class SamplePredictRequest(BaseModel):
     sample_id: str = Field(..., max_length=16)
     mode: str = Field('detect', pattern='^(detect|ocr|segment|compare)$')
+    model_key: str = Field('', max_length=48)
+
+
+class ModelUpdate(BaseModel):
+    enabled: Optional[bool] = None
+    name: Optional[str] = Field(None, max_length=48)
+    note: Optional[str] = Field(None, max_length=200)
 
 
 class QuizAnswer(BaseModel):

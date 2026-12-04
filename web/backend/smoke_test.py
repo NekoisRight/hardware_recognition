@@ -116,7 +116,7 @@ def main():
             check('detect 返回知识摘要', ok and bool(data.get('knowledge')),
                   str(data.get('knowledge'))[:200])
         elif mode == 'compare':
-            check('compare 返回 4 个模型', ok and len(data.get('models', [])) == 4,
+            check('compare 返回全部启用模型', ok and len(data.get('models', [])) >= 4,
                   r.text[:300])
             print('    对比:', [(m.get('label'), m.get('top1'), m.get('confidence'))
                               for m in data.get('models', [])])
