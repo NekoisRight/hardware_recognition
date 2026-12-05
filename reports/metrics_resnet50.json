@@ -1,0 +1,102 @@
+{
+  "model": "ResNet50",
+  "source_pdf": "基于Resnet50的cifar100图片分类.pdf",
+  "dataset": "hardware_images_split_v2/test",
+  "generated_at": "2026-12-05 10:26:15",
+  "results": [
+    {
+      "name": "ResNet50（ImageNet 预训练微调·224px）",
+      "key": "resnet50_hardware",
+      "path": "./models/resnet50_hardware.pth",
+      "arch": "resnet50",
+      "img_size": 224,
+      "params": 23518277,
+      "latency_ms": 22.43,
+      "accuracy": 0.8681,
+      "macro_f1": 0.8701,
+      "ece": 0.0753,
+      "per_class": [
+        {
+          "class": "CPU",
+          "precision": 0.9167,
+          "recall": 0.88,
+          "f1": 0.898,
+          "support": 25
+        },
+        {
+          "class": "GPU",
+          "precision": 0.8571,
+          "recall": 0.7742,
+          "f1": 0.8136,
+          "support": 31
+        },
+        {
+          "class": "内存条",
+          "precision": 0.8529,
+          "recall": 0.9355,
+          "f1": 0.8923,
+          "support": 31
+        },
+        {
+          "class": "水冷",
+          "precision": 0.8235,
+          "recall": 0.875,
+          "f1": 0.8485,
+          "support": 32
+        },
+        {
+          "class": "风冷",
+          "precision": 0.9167,
+          "recall": 0.88,
+          "f1": 0.898,
+          "support": 25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          22,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          24,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          29,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          28,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          22
+        ]
+      ],
+      "test_size": 144,
+      "class_names": [
+        "CPU",
+        "GPU",
+        "内存条",
+        "水冷",
+        "风冷"
+      ]
+    }
+  ]
+}

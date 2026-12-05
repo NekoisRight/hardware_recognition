@@ -145,7 +145,8 @@ class ModelRegistry:
     @staticmethod
     def _read_metrics() -> dict:
         out = {}
-        for path in (config.METRICS_PATH, config.THREE_MODEL_METRICS_PATH):
+        for path in (config.METRICS_PATH, config.THREE_MODEL_METRICS_PATH,
+                     config.RESNET50_METRICS_PATH):
             try:
                 with open(path, 'r', encoding='utf-8-sig') as fh:
                     data = json.load(fh)
@@ -704,8 +705,8 @@ def predict_compare(payload: ImagePayload, source: str = 'upload',
         'threshold_default': 0.75,
         'notes': [
             f'同一张图依次通过 {len(rows)} 个已启用 checkpoint，类别与置信度均为真实推理。',
-            '准确率取自 reports/metrics_comparison.json 与 metrics_three_models.json'
-            '（清洗后无泄漏测试集 144 张）。',
+            '准确率取自 reports/metrics_comparison.json、metrics_three_models.json '
+            '与 metrics_resnet50.json（清洗后无泄漏测试集 144 张）。',
         ],
     }
     return out

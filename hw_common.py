@@ -466,6 +466,7 @@ def build_alexnet(num_classes: int, dropout: float = 0.5) -> AlexNetHW:
 
 PRETRAINED_DIR = './models/pretrained'
 RESNET18_FILE = 'resnet18-f37072fd.pth'
+RESNET50_FILE = 'resnet50-0676ba61.pth'
 MOBILENET_FILE = 'mobilenet_v3_small-047dcff4.pth'
 
 # 可选的学生架构：arch 名称 -> 说明
@@ -473,6 +474,7 @@ STUDENT_ARCHS = {
     'hardware_cnn': '原项目轻量 CNN（2.34M 参数，从零训练）',
     'mobilenet_v3_small': 'MobileNetV3-Small（预训练，2.54M 参数）',
     'alexnet': 'AlexNet（58.3M 参数，按实验指导书结构）',
+    'resnet50': 'ResNet50（ImageNet 预训练迁移，23.5M 参数）',
 }
 
 
@@ -528,6 +530,21 @@ def build_mobilenet_student(num_classes: int, pretrained: bool = True) -> nn.Mod
     return model
 
 
+def build_resnet50(num_classes: int, pretrained: bool = True) -> nn.Module:
+    """ResNet50 迁移学习模型：3+4+6+3 个残差块，替换为当前类别数。
+
+    与独立训练脚本 resnet50_supplement/train_resnet50.py 的结构一致，
+    推理时以 pretrained=False 构建后加载 checkpoint。
+    """
+    from torchvision import models
+    model = models.resnet50(weights=None)
+    if pretrained:
+        _load_local_weights(model, RESNET50_FILE,
+                            models.ResNet50_Weights.DEFAULT, 'ResNet50 迁移模型')
+    model.fc = nn.Linear(model.fc.in_features, num_classes)
+    return model
+
+
 def build_student_by_arch(arch: str, num_classes: int, img_size: int = 128,
                           pretrained: bool = True) -> nn.Module:
     """按 checkpoint 里的 arch 字段构建学生模型（训练 / 评估 / 界面共用）"""
@@ -538,6 +555,8 @@ def build_student_by_arch(arch: str, num_classes: int, img_size: int = 128,
         return build_mobilenet_student(num_classes, pretrained)
     if arch in ('alexnet', 'AlexNet'):
         return build_alexnet(num_classes)
+    if arch in ('resnet50', 'ResNet50'):
+        return build_resnet50(num_classes, pretrained)
     raise ValueError(f'未知的学生架构：{arch}')
 
 

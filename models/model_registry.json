@@ -1,7 +1,7 @@
 {
   "version": 1,
   "deployed_key": "student_kd_mnv3",
-  "updated_at": "2026-12-04 16:25:12",
+  "updated_at": "2026-12-05 11:05:18",
   "models": [
     {
       "key": "student_kd_mnv3",
@@ -84,6 +84,18 @@
       "img_size": 128,
       "path": "models/student_ce128.pth",
       "note": "原架构无蒸馏对照（128px）",
+      "built_in": true,
+      "enabled": true
+    },
+    {
+      "key": "resnet50_hardware",
+      "name": "ResNet50 · 迁移学习",
+      "label": "RESNET50 · HW-CLASSIFIER",
+      "family": "resnet",
+      "arch": "resnet50",
+      "img_size": 224,
+      "path": "models/resnet50_hardware.pth",
+      "note": "参考《基于Resnet50的cifar100图片分类》，ImageNet 预训练迁移到硬件 5 类（224px）",
       "built_in": true,
       "enabled": true
     }

@@ -37,6 +37,7 @@ ARCH_CHOICES = [
     {'value': 'mobilenet_v3_small', 'label': 'MobileNetV3-Small · 蒸馏/轻量模型'},
     {'value': 'alexnet', 'label': 'AlexNet · 5 卷积 + 3 全连接'},
     {'value': 'resnet18', 'label': 'ResNet18 · 教师模型'},
+    {'value': 'resnet50', 'label': 'ResNet50 · 预训练迁移模型'},
 ]
 
 # 内置模型：路径相对项目根目录；built_in 模型不可删除
@@ -122,6 +123,18 @@ DEFAULT_MODELS = [
         'img_size': 128,
         'path': 'models/student_ce128.pth',
         'note': '原架构无蒸馏对照（128px）',
+        'built_in': True,
+        'enabled': True,
+    },
+    {
+        'key': 'resnet50_hardware',
+        'name': 'ResNet50 · 迁移学习',
+        'label': 'RESNET50 · HW-CLASSIFIER',
+        'family': 'resnet',
+        'arch': 'resnet50',
+        'img_size': 224,
+        'path': 'models/resnet50_hardware.pth',
+        'note': '参考《基于Resnet50的cifar100图片分类》，ImageNet 预训练迁移到硬件 5 类（224px）',
         'built_in': True,
         'enabled': True,
     },
@@ -230,9 +243,10 @@ def arch_label(arch: str) -> str:
 
 
 def _metrics() -> Dict[str, dict]:
-    """合并两个评估报告，key -> 指标行"""
+    """合并评估报告（含追加的 ResNet50），key -> 指标行"""
     out: Dict[str, dict] = {}
-    for path in (config.METRICS_PATH, config.THREE_MODEL_METRICS_PATH):
+    for path in (config.METRICS_PATH, config.THREE_MODEL_METRICS_PATH,
+                 config.RESNET50_METRICS_PATH):
         try:
             with open(path, 'r', encoding='utf-8-sig') as fh:
                 data = json.load(fh)

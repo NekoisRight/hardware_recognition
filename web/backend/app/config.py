@@ -25,6 +25,8 @@ TEST_SPLIT_DIR = ROOT_DIR / 'hardware_images_split_v2' / 'test'
 REPORTS_DIR = ROOT_DIR / 'reports'
 METRICS_PATH = ROOT_DIR / 'reports' / 'metrics_comparison.json'
 THREE_MODEL_METRICS_PATH = ROOT_DIR / 'reports' / 'metrics_three_models.json'
+# 追加的 ResNet50 指标（独立训练产物复制到原项目 reports/ 下）
+RESNET50_METRICS_PATH = ROOT_DIR / 'reports' / 'metrics_resnet50.json'
 MODEL_REGISTRY_PATH = MODELS_DIR / 'model_registry.json'
 KNOWLEDGE_PATH = APP_DIR / 'knowledge.json'
 SAMPLES_MANIFEST = DATA_DIR / 'samples.json'

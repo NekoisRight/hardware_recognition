@@ -91,7 +91,7 @@ web/backend/
 - `quiz_attempts(id, user_id FK, score, total, level_code, level_title, verdict, duration_ms, detail_json, created_at)`，`ON DELETE CASCADE`
 - `detection_logs(id, user_id, mode, source, top1, confidence, latency_ms, created_at)`（用于后台统计）
 
-种子账号：`admin / admin123`（管理员）、`user / user123`、`guest / guest123`（普通用户）。
+种子账号由 `web/backend/app/config.py` 的 `SEED_USERS` 定义，首次启动自动创建；文档不展示密码。
 
 ### 3.3 接口（前缀 `/api`）
 
@@ -129,7 +129,7 @@ web/backend/
 - 识别框：OpenCV 梯度形态学 + 轮廓提议 1~3 个区域，对每个区域裁剪后再分类，标签 / 置信度来自真实推理；
 - `ocr` 模式：文本行候选区域检测（形态学 + 投影），响应中明确 `OCR_ENGINE not deployed`，只输出候选框，不伪造文字；
 - `segment` 模式：轮廓分割，返回多边形点集与面积占比；
-- `compare` 模式：部署模型 / CE-MobileNetV3 / 教师 ResNet18 / CE-原架构 四模型真实推理 + 延迟；
+- `compare` 模式：对全部已启用模型做真实推理 + 延迟（当前 8 个模型）；
 - 所有响应含：类别分布、bbox、图像尺寸、推理耗时、模型元信息、原始 JSON。
 
 ---
@@ -163,7 +163,7 @@ web/backend/
 
 1. `python web/backend/run.py` 启动 API，`/docs` 可访问；`npm run build` 前端零错误；
 2. `python web/start_all.py` 同时拉起后端 :8000 与前端 :5173，浏览器访问登录页；
-3. `admin/admin123` → 后台；`user/user123` → 用户端；未登录访问受限路由跳登录；
+3. 管理员账号 → 后台；普通用户账号 → 用户端；未登录访问受限路由跳登录；
 4. 上传 `hardware_images_split_v2/test/*` 任一图片，返回真实类别与置信度，表格 / 识别框 / RAW JSON 一致，滑块可过滤；
 5. 摄像头：浏览器拒绝授权时可切「服务端摄像头」（无设备时给出明确错误，不崩溃）；
 6. 5 题测试：提交后出分、等级、极客评价、复盘，刷新「我的记录」可见，后台可查同一成绩并可删除；
@@ -188,7 +188,7 @@ web/backend/
 |---|---|---|
 | M1 计划书 / 骨架 / 依赖 | ✅ | `web_plan.md`、`web/backend`、`web/frontend` |
 | M2 后端基础 | ✅ | FastAPI + SQLite + PBKDF2 / HMAC + 种子账号 |
-| M3 模型服务 | ✅ | 分类 / 区域提议 / OCR 候选 / 轮廓分割 / 四模型对比 / 服务端摄像头 |
+| M3 模型服务 | ✅ | 分类 / 区域提议 / OCR 候选 / 轮廓分割 / 全部模型对比 / 服务端摄像头 |
 | M4 业务接口 | ✅ | 知识库 20 条、5 题测试、成绩、用户 CRUD、概览 |
 | M5 前端设计系统 | ✅ | 亮/暗双主题、零圆角、1px 网格、硬阴影、取景器装饰 |
 | M6 用户端 | ✅ | 上传 / 样本 / 摄像头 / 滑块 / 表格 / RAW JSON / 知识 / 测试 / 记录 |
@@ -207,6 +207,6 @@ web/backend/
 ```powershell
 python web\start_all.py --open
 # 前端 http://127.0.0.1:5173/#/login · 后端 http://127.0.0.1:8000/docs
-# admin/admin123 · user/user123 · guest/guest123
+# 演示账号见 web/backend/app/config.py 的 SEED_USERS
 ```
 

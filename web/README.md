@@ -13,7 +13,7 @@
 
 ## 1. 页面预览
 
-> 根目录 [`README.md`](../README.md) 的「Web 页面展示」已合并全部 19 张页面截图；本节保留精简预览，详细文档继续见下文。
+> 根目录 [`README.md`](../README.md) 提供项目级精简预览；完整页面截图见本目录 `screenshots/`，详细技术文档继续见下文。
 
 | 登录 / 角色分流 | 用户端 · 图像检测 |
 |---|---|
@@ -52,7 +52,7 @@
   - Top-5 类别概率条、RAW JSON 折叠框与一键复制；
   - **浏览器摄像头**实时抽帧识别（约 1 FPS），并可切换到**服务端摄像头**（OpenCV，无设备时返回可读错误）。
 - **OCR / 轮廓分割**：诚实标注“OCR 引擎未部署”，OCR 模式只输出文本行候选区域；轮廓分割输出多边形与面积占比。
-- **模型对比**：对「模型管理」中启用的全部 checkpoint（默认 7 个：部署 KD-MobileNetV3、基础 CNN、蒸馏 MobileNetV3、AlexNet、CE-MobileNetV3、教师 ResNet18、CE-原架构）在同一张图上真实推理，展示 Top-1、置信度、准确率、延迟和共识票数。
+- **模型对比**：对「模型管理」中启用的全部 checkpoint（默认 8 个：部署 KD-MobileNetV3、基础 CNN、蒸馏 MobileNetV3、AlexNet、CE-MobileNetV3、教师 ResNet18、CE-原架构、ResNet50）在同一张图上真实推理，展示 Top-1、置信度、准确率、延迟和共识票数。
 - **硬件知识科普**：置信率下方直接引用当前硬件摘要；独立知识库包含 5 类 × 4 条 = 20 条 wiki，支持类别切换与关键词检索。
 - **段位测试**：随机抽取 5 张图片（每类一张）四选一，交卷后显示分数、S/A/B/C/D 等级、随机极客评价、等级阶梯和逐题复盘；成绩写入个人记录。
 - **我的记录**：历史成绩、最佳段位、平均分、逐题明细。
@@ -96,7 +96,7 @@ web/
 │   │   └── utils.py
 │   ├── data/                       # 运行时数据（SQLite、密钥、媒体，可删除重建）
 │   ├── prepare_assets.py           # 生成样本图 / 类别缩略图 / samples.json
-│   ├── smoke_test.py               # 后端端到端冒烟测试（45 项）
+│   ├── smoke_test.py               # 后端端到端冒烟测试（47 项）
 │   ├── requirements.txt
 │   └── run.py                      # python web/backend/run.py
 ├── frontend/                       # Vue 3 前端
@@ -128,14 +128,15 @@ web/
 
 ### 环境
 
-- Windows（本机实测）+ Python 3.8 / 3.12（项目原有环境）
-- Node.js 16+（实测 16.17.0 + npm 8.15.0）
+- Windows 10/11（实测）+ Python 3.10+
+- Node.js 18+ / npm 9+
 - PyTorch CPU（项目根目录已安装/已有 `models/` 权重）
 
 ```powershell
-cd C:\hardware_recognition
+cd hardware_recognition
 
-# 1) 后端依赖（FastAPI / Uvicorn / multipart）
+# 1) Python 依赖（PyTorch / FastAPI / Uvicorn / multipart）
+python -m pip install -r requirements.txt
 python -m pip install -r web\backend\requirements.txt
 
 # 2) 前端依赖 + 构建
@@ -152,13 +153,7 @@ python web\start_all.py --open
 
 **演示账号**
 
-| 账号 | 密码 | 角色 | 登录后 |
-|---|---|---|---|
-| `admin` | `admin123` | 管理员 | `/admin/overview` 后台 |
-| `user` | `user123` | 普通用户 | `/detect` 用户端 |
-| `guest` | `guest123` | 普通用户 | `/detect` 用户端 |
-
-首次启动会自动建库并写入以上账号（可在后台修改密码/角色/状态）。
+首次启动会自动建库，并按 `web/backend/app/config.py` 的 `SEED_USERS` 创建演示账号；账号密码不在文档中展示。登录后请及时修改密码、角色或状态。
 
 ### 手动分别启动（开发）
 
@@ -249,7 +244,7 @@ python web\backend\prepare_assets.py
 - 界面显示的是**分类器真实 softmax 置信度**；ECE≈0.139，置信度整体偏乐观（平均高估约 14 个百分点），不要直接拿它做低置信拒识；
 - 识别框 = 分类器 + OpenCV 启发式区域提议，**不是训练过的检测头**；框内标签/置信度是对框内裁剪重新推理的真实结果；
 - OCR 模式**没有部署 OCR 引擎**，页面明确提示，只输出文本行候选区域；接入 tesseract / easyocr 后可扩展转录；
-- 模型对比的准确率来自 `reports/metrics_comparison.json` 与 `reports/metrics_three_models.json`，同一 144 张测试集口径。
+- 模型对比的准确率来自 `reports/metrics_comparison.json`、`reports/metrics_three_models.json` 与 `reports/metrics_resnet50.json`，同一 144 张测试集口径。
 
 ---
 
@@ -259,7 +254,7 @@ python web\backend\prepare_assets.py
 # 后端：登录、识别、知识库、测试、管理 CRUD、权限隔离、摄像头降级（47 项）
 python web\backend\smoke_test.py
 
-# 模型管理：清单、三模型推理、对比、权限、部署切换、启停、上传校验、删除、重载（27 项）
+# 模型管理：清单、新增模型推理、对比、权限、部署切换、启停、上传校验、删除、重载（27 项）
 python web\backend\model_smoke_test.py
 
 # 前端：真实 Chrome（headless）走完登录 → 后台 → 识别 → 对比 → OCR → 分割
@@ -282,7 +277,7 @@ python web\model_ui_check.py
 - `upload_check.py`：**PASS**（`内存条_107.jpg` → 内存条 64.9%，识别框与表格在阈值下调后正常出现）
 - 截图与明细：`web/screenshots/`（含 `16-upload-check.png`），报告：`web/screenshots/report.json`
 
-> UI 验证依赖本机 Chrome（`C:\Program Files (x86)\Google\Chrome\Application\chrome.exe`），使用 CDP 真实渲染，不是 jsdom。
+> UI 验证依赖本机已安装的 Chrome 或 Edge，使用 CDP 真实渲染，不是 jsdom。
 
 ---
 
